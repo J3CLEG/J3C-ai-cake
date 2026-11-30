@@ -1827,7 +1827,7 @@
   },
   "AMD": {
    "cik": "0000002488",
-   "entity": "ADVANCED MICRO DEVICES, INC",
+   "entity": "ADVANCED MICRO DEVICES INC",
    "stale": false,
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000002488&type=10-K&dateb=&owner=include&count=40",
    "revenue": {
@@ -2252,7 +2252,7 @@
   },
   "MU": {
    "cik": "0000723125",
-   "entity": "Micron Technology, Inc.",
+   "entity": "Micron Technology,\u00a0Inc.",
    "stale": false,
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723125&type=10-K&dateb=&owner=include&count=40",
    "revenue": {
@@ -5881,7 +5881,7 @@
   },
   "ARCC": {
    "cik": "0001287750",
-   "entity": "ARES CAPITAL CORPORATION",
+   "entity": "ARES CAPITAL CORP",
    "stale": false,
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001287750&type=10-K&dateb=&owner=include&count=40",
    "revenue": {
@@ -6033,5 +6033,5 @@
   "9984.T",
   "ALV.DE"
  ],
- "generated": "2026-11-22T23:56:01+00:00"
+ "generated": "2026-11-29T23:55:44+00:00"
 }

@@ -2,7 +2,7 @@
   "meta": {
     "title": "J3C AI Cake",
     "seeded": "2026-10-15",
-    "last_verified": "2026-11-22",
+    "last_verified": "2026-11-29",
     "framework_origin": "Jensen Huang (NVIDIA): CSIS Dec 2025, Davos Jan 2026, NVIDIA blog 'AI Is a 5-Layer Cake' Mar 10, 2026",
     "disclaimer": "Personal learning tool. Education only, not investment advice. Figures carry a source tier; check the source before acting on any number.",
     "tiers": {
@@ -470,6 +470,66 @@
     "cellcog_openai": {
       "title": "CellCog: OpenAI funding target cut, first close (updated Nov 12, 2026)",
       "url": "https://cellcog.ai/blog/openai-funding-target-cut/",
+      "tier": 3
+    },
+    "nvda_8k_reinstate": {
+      "title": "NVIDIA Form 8-K: Board reinstates Jensen Huang as President, CEO and director (Nov 23, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+      "tier": 1
+    },
+    "zs_425_crwd": {
+      "title": "Zscaler Form 8-K/425: Merger agreement with CrowdStrike (Nov 22–23, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471217/d115803d425.htm",
+      "tier": 1
+    },
+    "cnbc_crwd_zs": {
+      "title": "CNBC: CrowdStrike to buy Zscaler in $44 billion deal (Nov 23, 2026)",
+      "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html",
+      "tier": 2
+    },
+    "csdive_crwd_zs": {
+      "title": "Cybersecurity Dive: CrowdStrike to acquire Zscaler for $43.9 billion",
+      "url": "https://www.cybersecuritydive.com/news/crowdstrike-acquire-zscaler-439-billion-turbulent-threat/875477/",
+      "tier": 3
+    },
+    "bbg_asia_dc_curbs": {
+      "title": "Bloomberg via Swissinfo: Billions in data center deals grind to halt after chip curbs (Nov 26, 2026)",
+      "url": "https://www.swissinfo.ch/eng/billions-in-data-center-deals-grind-to-halt-after-chip-curbs/92440076",
+      "tier": 2
+    },
+    "yahoo_chip_rule_1116": {
+      "title": "Yahoo Finance: AMD, Broadcom sink on tighter US chip rules; CoreWeave, Nebius drop (Nov 16, 2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/article/amd-broadcom-stocks-sink-on-tighter-us-chips-rules-coreweave-drops-143342994.html",
+      "tier": 3
+    },
+    "stocktwits_chip_rule_1116": {
+      "title": "Stocktwits via Yahoo: Chip stocks ease after selloff on new US chip restrictions (Nov 16, 2026)",
+      "url": "https://finance.yahoo.com/technology/articles/amd-mu-skhy-avgo-chip-040420540.html",
+      "tier": 3
+    },
+    "stockanalysis_ant_1127": {
+      "title": "StockAnalysis: Anthropic jumps 11% to $91.88 (Nov 27, 2026)",
+      "url": "https://stockanalysis.com/news/anthropic-jumps-11-percent-back-above-ipo-price/",
+      "tier": 3
+    },
+    "w247_ant_1127": {
+      "title": "24/7 Wall St.: Anthropic climbs back above $83 IPO price (Nov 27, 2026)",
+      "url": "https://247wallst.com/investing/2026/11/27/anthropic-gains-4-climbs-back-above-83-ipo-price-as-cathie-wood-keeps-buying-spacex-rises-3-nebius-advances-2/",
+      "tier": 3
+    },
+    "stocktwits_ant_1127": {
+      "title": "Stocktwits: ANT ends first full week ~11% above IPO price; lockup and Nasdaq 100 loom (Nov 27, 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-ends-first-full-week-of-trading-around-11-above-ipo-price-lockup-expiry-nasdaq-100-entry-loom/cNb6Tp0R9VW",
+      "tier": 3
+    },
+    "bbg_ant_week": {
+      "title": "Bloomberg via Yahoo: Anthropic shares jump after volatile first week (Nov 27, 2026)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-jump-volatile-first-170808947.html",
+      "tier": 2
+    },
+    "adhoc_nbis_hpe": {
+      "title": "ad-hoc-news: Nebius, HPE's lending stance and a revenue shift to 2027 (Nov 25, 2026)",
+      "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nebius-stock-hpe-s-lending-stance-and-a-revenue-shift-to-2027-collide-with-a-27-billion-build-out/70552057",
       "tier": 3
     }
   },
@@ -1054,7 +1114,7 @@
         "as_of": "2026-09-30"
       },
       {
-        "text": "NVIDIA's board accepted Jensen Huang's resignation as President, CEO and director on Nov 11, 2026, effective immediately. CFO Colette Kress is interim CEO while a search runs; Harvey C. Jones is the new board chair (8-K, Nov 12). Press reports tie the exit to an admitted affair with a former Megaspeed executive.",
+        "text": "NVIDIA's board accepted Jensen Huang's resignation as President, CEO and director on Nov 11, 2026, effective immediately. CFO Colette Kress is interim CEO while a search runs; Harvey C. Jones is the new board chair (8-K, Nov 12). Press reports tie the exit to an admitted affair with a former Megaspeed executive. Reversed on Nov 23 (see reinstatement).",
         "source": "nvda_8k_huang",
         "tier": 1,
         "as_of": "2026-11-11"
@@ -1118,6 +1178,36 @@
         "source": "fred_hy",
         "tier": 1,
         "as_of": "2026-11-19"
+      },
+      {
+        "text": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, 2026, effective immediately, 12 days after accepting his resignation. Colette Kress returns to CFO only; Harvey C. Jones stays chair. The board's investigation into reported foreign-intelligence targeting of Huang continues, a new export-control oversight committee was formed, and a Chief Compliance Officer search is under way.",
+        "source": "nvda_8k_reinstate",
+        "tier": 1,
+        "as_of": "2026-11-23"
+      },
+      {
+        "text": "CrowdStrike agreed to buy Zscaler in an all-stock deal: 1.135 CrowdStrike Class A shares per Zscaler share, $1.4B termination fee, outside date Nov 23, 2027 (8-K). Headline value about $43.9–44B (CNBC, Cybersecurity Dive agree). Security consolidation as AI raises attack volume.",
+        "source": "zs_425_crwd",
+        "tier": 1,
+        "as_of": "2026-11-23"
+      },
+      {
+        "text": "The Commerce Department's Nov 16 interim rule requires a licence to sell advanced US AI chips to data center operators in Singapore, Malaysia, Indonesia, Thailand and Brazil, aimed at offshore and remote access by China (Yahoo and Stocktwits agree). The SOX index fell about 5% that day.",
+        "source": "yahoo_chip_rule_1116",
+        "tier": 3,
+        "as_of": "2026-11-16"
+      },
+      {
+        "text": "Anthropic (ANT) closed below its $83 IPO price for the first time on Nov 24, then rebounded about 11% to $91.88 on Nov 27 (two sources agree). Up to 303M more insider shares can be sold from Dec 15 (two sources, citing the 424B4).",
+        "source": "stockanalysis_ant_1127",
+        "tier": 3,
+        "as_of": "2026-11-27"
+      },
+      {
+        "text": "High-yield spreads widened to 3.77% on Nov 26, from 3.52% on Nov 19 and 3.20% on Nov 12 (FRED): +57bp in two weeks. The 10-year Treasury fell to 4.85% on Nov 25 from 5.04%.",
+        "source": "fred_hy",
+        "tier": 1,
+        "as_of": "2026-11-26"
       }
     ],
     "deals": [
@@ -1208,6 +1298,17 @@
         "date": "2026-11-18",
         "source": "stocktitan_ant",
         "tier": 3
+      },
+      {
+        "name": "CrowdStrike–Zscaler",
+        "value_b": 43.9,
+        "type": "M&A (all stock)",
+        "buyers": "CrowdStrike",
+        "layer": "applications",
+        "buyer_type": "Strategic",
+        "date": "2026-11-23",
+        "source": "zs_425_crwd",
+        "tier": 1
       }
     ],
     "contested": [
@@ -1262,9 +1363,13 @@
           "Priced $83 x 980M shares = ~$81.3B gross (StockTitan, Admirals, Forbes agree); greenshoe up to 147M more",
           "Value at $83: ~$1.10T basic (~13.2B shares incl. Class N) vs ~$1.5T fully diluted (Reuters via Admirals)",
           "Value at the $97.17 first-day close: ~$1.28T basic vs ~$1.76T (CNN) or ~$1.8T (CNBC) fully diluted",
-          "Day high $114.99 (StockTitan) vs $115.10 (CNN via Admirals)"
+          "Day high $114.99 (StockTitan) vs $115.10 (CNN via Admirals)",
+          "Post-IPO low $73.85 intraday on Nov 25 (StockAnalysis only); Nov 25 close $82.79",
+          "Week gain +3.3% (StockAnalysis) vs about +2.5% (Stocktwits)",
+          "Nasdaq 100 entry Dec 21 (StockAnalysis) vs 'later in December' (Stocktwits)",
+          "Value at $91.88: ~$1.26T on shares outstanding vs ~$1.7T with reserved stock"
         ],
-        "why": "Deal size now agrees across sources; the final 424B4 prospectus was not opened. Valuation headlines still differ by basic vs fully diluted share count.",
+        "why": "Deal size agrees across sources; the final 424B4 was not opened. Valuation still splits on share count, and the post-IPO low and index date rest on one source each.",
         "source": "ant_s1a2",
         "tier": 1
       },
@@ -1353,7 +1458,9 @@
         "topic": "Neocloud 2027 capex",
         "values": [
           "Nebius 2027 capex $40-45B vs $30.4B consensus (Neo Reports)",
-          "Nebius 2026 revenue at the low end of $3.0-3.4B; $5.75B new convertibles (24/7 Wall St.)"
+          "Nebius 2026 revenue at the low end of $3.0-3.4B; $5.75B new convertibles (24/7 Wall St.)",
+          "HPE CEO Antonio Neri: HPE Financial Services has not extended financing to neoclouds or high-risk customers (ad-hoc-news, Nov 24–25)",
+          "Nebius down ~44% and CoreWeave ~24% over the month to Nov 27 (24/7 Wall St.)"
         ],
         "why": "Nebius's release does not carry guidance; the shareholder letter was not read. Each figure rests on one secondary source.",
         "source": "neo_weekly_1115",
@@ -1374,9 +1481,11 @@
         "values": [
           "Commerce reportedly proposed licences for advanced AI chip exports to Malaysia, Thailand, Indonesia, Singapore and Brazil (WSJ via Yahoo, Nov 16)",
           "TSMC told China customers to halt 16nm-and-below orders without licences (Reuters via TrendForce, Nov 19); TSMC and Samsung paused some consumer-chip deliveries (FT)",
-          "Remote access by China blocked; NVIDIA stopped H200 shipments; Treasury's Bessent: 'the proper chip restrictions are in place' (AP, Nov 20)"
+          "Remote access by China blocked; NVIDIA stopped H200 shipments; Treasury's Bessent: 'the proper chip restrictions are in place' (AP, Nov 20)",
+          "Confirmed (Nov 23 sources): Commerce interim rule of Nov 16 makes licences mandatory for advanced AI chips to data centers in the five countries (Yahoo, Stocktwits)",
+          "Bloomberg (Nov 26): data centers already leasing significant compute to Chinese firms need a separate licence within 90 days"
         ],
-        "why": "No Federal Register text or BIS release was read, so the scope and dates rest on wire reports. NVIDIA's own guide assumes no China data center compute revenue.",
+        "why": "The five-country licence rule now has two independent secondary confirmations; the BIS rule text itself still was not read. TSMC order halts and the 90-day window rest on single reports.",
         "source": "trendforce_tsmc_china",
         "tier": 3
       },
@@ -1400,6 +1509,18 @@
         "why": "No dated price or yield from a named data provider; insider purchase is self-reported.",
         "source": "w247_crwv_venturo",
         "tier": 3
+      },
+      {
+        "topic": "Asia data center financing frozen by chip rules",
+        "values": [
+          "Bridge Data Centres (Bain) $6.6B upsized loan delayed by some lenders",
+          "A bank passed on a $372M Digital Halo loan (Malaysia; Alibaba tenant)",
+          "$480M Aolani (Singapore neocloud) loan under review; a fund declined $300M to GMI Cloud (Thai site used by Tencent)",
+          "DayOne put its US listing on hold; APAC data center loans rose from ~0 in 2023 to >$49B"
+        ],
+        "why": "All from one Bloomberg report (syndicated copies trace to the same original). A WSJ report that NVIDIA paused server shipments to four Southeast Asian countries could not be read. Held out of facts until a second independent source confirms.",
+        "source": "bbg_asia_dc_curbs",
+        "tier": 2
       }
     ],
     "groups": [
@@ -1518,12 +1639,12 @@
       ],
       "why": "Chips were the shortage in 2023 and 2024. Now buildings with GPUs on order wait on grid connections, turbines, and transformers."
     },
-    "assessment": "Late build-out, spending past cash flow, and now a key-person shock. Q3 capex ran about $230B a quarter and nobody cut. Demand evidence got stronger this week: CoreWeave beat and raised, and Anthropic's filing shows $33B of nine-month revenue. New risks: NVIDIA's CEO resigned on Nov 11, export controls look set to tighten, and the 10-year yield jumped to 5.10%. High-yield spreads eased to 3.20%.",
+    "assessment": "Late build-out, spending past cash flow, and credit getting pickier. Capex still runs about $230B a quarter and nobody has cut. NVIDIA's key-person shock reversed when the board reinstated Huang on Nov 23. Anthropic briefly traded below its IPO price, then recovered. The warning is in credit: high-yield spreads widened to 3.77%, and policy risk is now hitting data center lenders in Asia. The 10-year yield eased to 4.85%.",
     "signals": [
       {
         "name": "Capex guidance revisions",
         "status": "build",
-        "value": "Still rising: Q3 capex ~$230B/quarter (10-Qs); no big-four change this week; NVIDIA guided Q4 revenue to $130B (+12% q/q); no cuts",
+        "value": "Still rising: Q3 capex ~$230B/quarter (10-Qs); no big-four change since earnings; NVIDIA guided Q4 revenue to $130B; no cuts",
         "source": "nvda_3q27",
         "tier": 1
       },
@@ -1544,7 +1665,7 @@
       {
         "name": "Data center debt issuance",
         "status": "warn",
-        "value": "~$182B in 2025, nearly double 2024",
+        "value": "~$182B in 2025, nearly double 2024 (S&P). New: Bloomberg reports lenders pausing Asian data center loans tied to Chinese tenants after the Nov 16 chip rule (single source, see contested)",
         "source": "sp_dc_2025",
         "tier": 2
       },
@@ -1558,14 +1679,14 @@
       {
         "name": "High-yield credit spreads",
         "status": "warn",
-        "value": "3.52% on 2026-11-19 (FRED), up 32bp in a week from 3.20% and back above 3.50%, as stocks fell six sessions in a row",
+        "value": "3.77% on 2026-11-26 (FRED), up 25bp in a week and 57bp in two weeks; widening even as stocks rebounded into Thanksgiving",
         "source": "fred_hy",
         "tier": 1
       },
       {
         "name": "10-year Treasury yield",
-        "status": "warn",
-        "value": "5.04% on 2026-11-19 (FRED), down from 5.10% but still above 5%; the hurdle rate for leveraged projects stays high",
+        "status": "watch",
+        "value": "4.85% on 2026-11-25 (FRED), back below 5% from 5.04%; eases the hurdle rate for leveraged projects",
         "source": "fred_dgs10",
         "tier": 1
       }
@@ -2455,6 +2576,76 @@
       ],
       "a": 1,
       "why": "If a data center cancels after the utility builds lines and substations, someone pays for idle assets. Minimum-take contracts and collateral make the developer carry that cost, which also filters out speculative requests."
+    },
+    {
+      "id": "q58",
+      "layer": "chips",
+      "level": "Explain",
+      "q": "On Nov 16 the US began requiring licences to sell advanced AI chips to data centers in Singapore, Malaysia, Indonesia, Thailand and Brazil. Why those countries rather than China itself?",
+      "options": [
+        "They make competing GPUs",
+        "Chinese firms were renting US chips in offshore data centers there, so direct China bans could be bypassed",
+        "They have the cheapest power in the world",
+        "They refused to sign trade deals"
+      ],
+      "a": 1,
+      "why": "China was already cut off from buying top chips directly. Remote access to offshore data centers was the gap. Licensing the host countries closes it, at the cost of slowing a fast-growing data center region."
+    },
+    {
+      "id": "q59",
+      "layer": "capital",
+      "level": "Analyze",
+      "q": "After the chip rule, Bloomberg reported lenders pausing loans to Asian data centers that serve ByteDance, Alibaba and Tencent. What risk did the lenders suddenly reprice?",
+      "options": [
+        "Interest-rate risk",
+        "Construction cost overruns",
+        "Policy risk: the tenant may lose legal access to the chips, so the cash flows backing the loan may vanish",
+        "Currency risk from the ringgit"
+      ],
+      "a": 2,
+      "why": "A data center loan is repaid by tenant rent. If a licence is denied, the tenant cannot use the GPUs and the rent stream is at risk. Concentrated exposure to one restricted customer turned a real-estate loan into a geopolitical bet."
+    },
+    {
+      "id": "q60",
+      "layer": "models",
+      "level": "Apply",
+      "q": "ANT closed below its $83 IPO price on Nov 24, recovered to $91.88 on Nov 27, and up to 303M more insider shares unlock on Dec 15. What does a lockup expiry usually do to a new stock?",
+      "options": [
+        "Nothing, since insiders never sell",
+        "Adds potential supply, which often weighs on the price around the date",
+        "Forces the company to buy back stock",
+        "Guarantees index inclusion"
+      ],
+      "a": 1,
+      "why": "Lockups stop insiders selling for a period after an IPO. When they end, many more shares can reach the market. Prices often soften into the date, though strong demand or index buying can offset it."
+    },
+    {
+      "id": "q61",
+      "layer": "applications",
+      "level": "Analyze",
+      "q": "CrowdStrike is buying Zscaler for 1.135 CrowdStrike shares per Zscaler share, with no cash. What does a fixed all-stock ratio mean for Zscaler holders before closing?",
+      "options": [
+        "They get a guaranteed dollar price",
+        "Their deal value rises and falls with CrowdStrike's share price",
+        "They must pay tax immediately",
+        "They keep Zscaler stock forever"
+      ],
+      "a": 1,
+      "why": "With a fixed exchange ratio, the dollar value of the offer moves with the buyer's stock. The ~$44B headline is a snapshot. If CrowdStrike falls before closing, so does what Zscaler holders receive."
+    },
+    {
+      "id": "q62",
+      "layer": "capital",
+      "level": "Explain",
+      "q": "US high-yield spreads widened from 3.20% to 3.77% in two weeks while stocks rebounded. Why does this matter for neoclouds like CoreWeave and Nebius?",
+      "options": [
+        "It lowers their electricity bills",
+        "It means risky borrowers pay more over Treasuries, raising the cost of debt that funds GPU purchases",
+        "It raises GPU rental prices automatically",
+        "It only affects investment-grade companies"
+      ],
+      "a": 1,
+      "why": "The spread is the extra yield investors demand to lend to junk-rated companies. Neoclouds fund growth with debt. Wider spreads make each new loan costlier, and when credit worsens while stocks rally, credit is often the earlier warning."
     }
   ]
 }
