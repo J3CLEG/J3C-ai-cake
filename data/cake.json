@@ -2,7 +2,7 @@
   "meta": {
     "title": "J3C AI Cake",
     "seeded": "2026-10-15",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-06",
     "framework_origin": "Jensen Huang (NVIDIA): CSIS Dec 2025, Davos Jan 2026, NVIDIA blog 'AI Is a 5-Layer Cake' Mar 10, 2026",
     "disclaimer": "Personal learning tool. Education only, not investment advice. Figures carry a source tier; check the source before acting on any number.",
     "tiers": {
@@ -530,6 +530,56 @@
     "adhoc_nbis_hpe": {
       "title": "ad-hoc-news: Nebius, HPE's lending stance and a revenue shift to 2027 (Nov 25, 2026)",
       "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nebius-stock-hpe-s-lending-stance-and-a-revenue-shift-to-2027-collide-with-a-27-billion-build-out/70552057",
+      "tier": 3
+    },
+    "crs_r48642_dec26": {
+      "title": "CRS R48642: U.S. Export Controls and China: Advanced Semiconductors (Dec 2, 2026)",
+      "url": "https://www.everycrsreport.com/files/2026-12-02_R48642_1a712e2dd21a92d8ecae9753b681c2861b1ec6a7.pdf",
+      "tier": 1
+    },
+    "semianalysis_jensen_back": {
+      "title": "SemiAnalysis: No Red Flags, Jensen Is Back, But Things Have Changed (Dec 4, 2026)",
+      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "tier": 3
+    },
+    "tikr_crwv_loan": {
+      "title": "TIKR: CoreWeave rises 5% on cheaper $4.3B loan backed by its Meta contract (Nov 30, 2026)",
+      "url": "https://www.tikr.com/blog/coreweave-rises-5-on-cheaper-4-3-billion-loan-backed-by-its-meta-contract",
+      "tier": 3
+    },
+    "dealroom_crwv_loan": {
+      "title": "Dealroom: CoreWeave launches $4.3B GPU-backed loan for Meta buildout (Nov 30, 2026)",
+      "url": "https://dealroom.co/news/177115-coreweave-launches-4-3b-gpu-backed-loan-for-meta-buildout/",
+      "tier": 3
+    },
+    "finimize_crwv_loan": {
+      "title": "Finimize: CoreWeave lines up a $4.3B chip-backed loan (Dec 2, 2026)",
+      "url": "https://finimize.com/content/coreweave-lines-up-a-43-billion-chip-backed-loan",
+      "tier": 3
+    },
+    "stocktwits_neocloud_dec": {
+      "title": "Stocktwits: Neocloud stocks emerge from bloodbath in December (Dec 4, 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl",
+      "tier": 3
+    },
+    "stocktwits_ant_record": {
+      "title": "Stocktwits: ANT surges over 9% to fresh record high, up 47% from IPO price (Dec 3, 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS",
+      "tier": 3
+    },
+    "insiderfinance_ant": {
+      "title": "InsiderFinance: Anthropic shares close up 15.9% at $106.45 (Dec 1, 2026)",
+      "url": "https://www.insiderfinance.io/news/anthropic-shares-close-up-15-9-at-106-45",
+      "tier": 3
+    },
+    "fool_ant_nov30": {
+      "title": "Motley Fool: Why Anthropic stock is up today (Nov 30, 2026)",
+      "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/",
+      "tier": 3
+    },
+    "tikr_nbis_crwv_bonds": {
+      "title": "TIKR: Nebius grows on customer cash; CoreWeave's bonds yield nearly 18% (Nov 29, 2026)",
+      "url": "https://www.tikr.com/blog/nebius-is-growing-on-zero-cost-customer-cash-coreweaves-bonds-yield-nearly-18",
       "tier": 3
     }
   },
@@ -1208,6 +1258,24 @@
         "source": "fred_hy",
         "tier": 1,
         "as_of": "2026-11-26"
+      },
+      {
+        "text": "High-yield spreads tightened to 3.48% on Dec 3 from 3.77% on Nov 26 (FRED), back below 3.50% as AI and neocloud stocks rallied. The 10-year Treasury rose to 5.08% on Dec 3 from 4.85%.",
+        "source": "fred_hy",
+        "tier": 1,
+        "as_of": "2026-12-03"
+      },
+      {
+        "text": "BIS interim final rule 'Addressing Remote Access to Advanced Semiconductors' (91 Fed. Reg. 74970, Nov 19, 2026): licences now needed for advanced AI chips to Brazil, Indonesia, Malaysia, Singapore and Thailand; remote access to US advanced chips is controlled; US-parented firms are exempt if they file reports; the 2025 AI Diffusion Rule is rescinded. BIS added seven entities, some tied to Megaspeed, effective Nov 23. Existing remote access for Chinese customers must be licensed or cut within 90 days (by about Feb 17, 2027; Bloomberg and SemiAnalysis agree).",
+        "source": "crs_r48642_dec26",
+        "tier": 1,
+        "as_of": "2026-12-02"
+      },
+      {
+        "text": "Anthropic (ANT) set record highs on Dec 3 and Dec 4, about 47-52% above its $83 IPO price, after six straight gains from the Nov 25 low near $74 (two independent T3 reports).",
+        "source": "stocktwits_ant_record",
+        "tier": 3,
+        "as_of": "2026-12-04"
       }
     ],
     "deals": [
@@ -1485,7 +1553,7 @@
           "Confirmed (Nov 23 sources): Commerce interim rule of Nov 16 makes licences mandatory for advanced AI chips to data centers in the five countries (Yahoo, Stocktwits)",
           "Bloomberg (Nov 26): data centers already leasing significant compute to Chinese firms need a separate licence within 90 days"
         ],
-        "why": "The five-country licence rule now has two independent secondary confirmations; the BIS rule text itself still was not read. TSMC order halts and the 90-day window rest on single reports.",
+        "why": "The five-country licence rule now has two independent secondary confirmations; the BIS rule text itself still was not read. TSMC order halts and the 90-day window rest on single reports. Update Dec 6: the rule text is now confirmed by CRS (91 Fed. Reg. 74970); the 90-day remote-access deadline now has a second source (SemiAnalysis) and moved to facts.",
         "source": "trendforce_tsmc_china",
         "tier": 3
       },
@@ -1504,7 +1572,9 @@
         "values": [
           "'Over 17%' earlier in November (24/7 Wall St.)",
           "Above 16% (Nov 7 headline)",
-          "Co-founder Brian Venturo bought $30M of the 2031 notes (LinkedIn, Nov 18; no SEC filing yet)"
+          "Co-founder Brian Venturo bought $30M of the 2031 notes (LinkedIn, Nov 18; no SEC filing yet)",
+          "9.75% notes due 2031 yielded nearly 18% on Nov 25 (TIKR)",
+          "2032 bonds below 75 cents, ~16.7% yield (TIKR, Nov 30)"
         ],
         "why": "No dated price or yield from a named data provider; insider purchase is self-reported.",
         "source": "w247_crwv_venturo",
@@ -1521,6 +1591,29 @@
         "why": "All from one Bloomberg report (syndicated copies trace to the same original). A WSJ report that NVIDIA paused server shipments to four Southeast Asian countries could not be read. Held out of facts until a second independent source confirms.",
         "source": "bbg_asia_dc_curbs",
         "tier": 2
+      },
+      {
+        "topic": "CoreWeave ~$4.3B Meta-backed GPU loan (Nov 30 to Dec 3)",
+        "values": [
+          "Size $4.3B (TIKR, Finimize) vs $4.3-4.5B delayed-draw (Dealroom)",
+          "Pricing talk ~7-7.5% yield (TIKR, Dealroom) vs 3.25pp over a benchmark at 98.5-99 (Finimize)",
+          "'Expected' investment-grade rating vs 'priced' investment-grade with up to $10B of bids (Stocktwits)",
+          "Leads Morgan Stanley and MUFG; collateral is NVIDIA GPUs for the Meta contract (Dalton, Georgia)"
+        ],
+        "why": "Every account traces back to one Bloomberg report, so it counts as one source. No 8-K or press release, and no final pricing. If it priced investment-grade, contract-backed GPU debt is still open even while CoreWeave's own bonds yield 16-18%.",
+        "source": "dealroom_crwv_loan",
+        "tier": 3
+      },
+      {
+        "topic": "AI cloud business lost to the Nov 16 chip rule",
+        "values": [
+          "More than $12.58B of tracked AI cloud business delayed or cancelled (SemiAnalysis)",
+          "Moonshot reportedly cancelled a $150M B300 lease in Indonesia (The Information via JoongAng Daily)",
+          "NVIDIA reportedly told partners to halt server shipments to four SE Asian countries (Chosun Biz, unverified)"
+        ],
+        "why": "Each figure rests on one source. Shows the rule's cost lands on Asian neoclouds and lenders first.",
+        "source": "semianalysis_jensen_back",
+        "tier": 3
       }
     ],
     "groups": [
@@ -1639,7 +1732,7 @@
       ],
       "why": "Chips were the shortage in 2023 and 2024. Now buildings with GPUs on order wait on grid connections, turbines, and transformers."
     },
-    "assessment": "Late build-out, spending past cash flow, and credit getting pickier. Capex still runs about $230B a quarter and nobody has cut. NVIDIA's key-person shock reversed when the board reinstated Huang on Nov 23. Anthropic briefly traded below its IPO price, then recovered. The warning is in credit: high-yield spreads widened to 3.77%, and policy risk is now hitting data center lenders in Asia. The 10-year yield eased to 4.85%.",
+    "assessment": "Late build-out, spending past cash flow, and credit swinging with sentiment. Capex still runs about $230B a quarter and nobody has cut. The week to Dec 4 was risk-on: Anthropic hit record highs about 50% above its IPO price, neoclouds rebounded 20-30%, and high-yield spreads fell back to 3.48%. The 10-year yield rose back above 5% (5.08%). The Nov 16 chip rule is now confirmed in the Federal Register and is costing Asian data center deals.",
     "signals": [
       {
         "name": "Capex guidance revisions",
@@ -1651,7 +1744,7 @@
       {
         "name": "AI revenue vs capex",
         "status": "watch",
-        "value": "Anthropic (~$81B run-rate per S-1/A) is now public at ~$1.1T basic; NVIDIA Data Center revenue $107.6B in one quarter. Downstream revenue still well below ~$230B of quarterly hyperscaler capex",
+        "value": "Anthropic (~$81B run-rate per S-1/A) hit record highs near $126 on Dec 4, roughly $1.6T; NVIDIA Data Center revenue $107.6B in one quarter. Downstream revenue still well below ~$230B of quarterly hyperscaler capex",
         "source": "ant_s1a2",
         "tier": 1
       },
@@ -1665,28 +1758,28 @@
       {
         "name": "Data center debt issuance",
         "status": "warn",
-        "value": "~$182B in 2025, nearly double 2024 (S&P). New: Bloomberg reports lenders pausing Asian data center loans tied to Chinese tenants after the Nov 16 chip rule (single source, see contested)",
+        "value": "~$182B in 2025, nearly double 2024 (S&P). New: Bloomberg reports lenders pausing Asian data center loans tied to Chinese tenants after the Nov 16 chip rule (single source, see contested). Dec: the BIS rule text is confirmed (CRS, T1); SemiAnalysis puts delayed or cancelled AI cloud business above $12.58B (single source)",
         "source": "sp_dc_2025",
         "tier": 2
       },
       {
         "name": "Neocloud leverage",
         "status": "bad",
-        "value": "CoreWeave beat and raised (Q3 revenue $3.66B, capex $37-39B) but net interest expense was $846M against $207M operating income, and the CEO said it will not tap unsecured debt at current yields. Funding leans on ~$9B of customer prepayments",
+        "value": "CoreWeave beat and raised (Q3 revenue $3.66B, capex $37-39B) but net interest expense was $846M against $207M operating income, and the CEO said it will not tap unsecured debt at current yields. Funding leans on ~$9B of customer prepayments. Dec update: CoreWeave is marketing a ~$4.3B Meta-backed GPU loan aimed at an investment-grade rating while its own 2031-32 bonds yield ~16-18% (T3, see contested)",
         "source": "crwv_3q26",
         "tier": 1
       },
       {
         "name": "High-yield credit spreads",
-        "status": "warn",
-        "value": "3.77% on 2026-11-26 (FRED), up 25bp in a week and 57bp in two weeks; widening even as stocks rebounded into Thanksgiving",
+        "status": "watch",
+        "value": "3.48% on 2026-12-03 (FRED), down 29bp in a week from 3.77% and back below 3.50% as AI and neocloud stocks rallied; still 28bp above the Nov 12 low of 3.20%",
         "source": "fred_hy",
         "tier": 1
       },
       {
         "name": "10-year Treasury yield",
-        "status": "watch",
-        "value": "4.85% on 2026-11-25 (FRED), back below 5% from 5.04%; eases the hurdle rate for leveraged projects",
+        "status": "warn",
+        "value": "5.08% on 2026-12-03 (FRED), back above 5% from 4.85%; raises the hurdle rate for leveraged projects again",
         "source": "fred_dgs10",
         "tier": 1
       }
@@ -2646,6 +2739,62 @@
       ],
       "a": 1,
       "why": "The spread is the extra yield investors demand to lend to junk-rated companies. Neoclouds fund growth with debt. Wider spreads make each new loan costlier, and when credit worsens while stocks rally, credit is often the earlier warning."
+    },
+    {
+      "id": "q63",
+      "layer": "capital",
+      "level": "Analyze",
+      "q": "In the week to Dec 3, high-yield spreads fell from 3.77% to 3.48% while the 10-year Treasury yield rose from 4.85% to 5.08%. What happened to the total yield a junk-rated neocloud pays on new bonds?",
+      "options": [
+        "It rose by about 52bp",
+        "It fell by about 6bp, because the tighter spread roughly offset the higher Treasury yield",
+        "It fell by 29bp, the full spread move",
+        "It is unaffected, because spreads and Treasury yields are unrelated"
+      ],
+      "a": 1,
+      "why": "A junk borrower's yield is roughly the Treasury yield plus the spread. Here +23bp on the 10-year and -29bp on the spread net to about -6bp. Better sentiment barely lowered the actual cost of money, because the risk-free rate went up."
+    },
+    {
+      "id": "q64",
+      "layer": "capital",
+      "level": "Explain",
+      "q": "CoreWeave's own bonds yield about 16-18%, yet it is marketing a ~$4.3B loan aimed at an investment-grade rating. How can the same company borrow at such different costs?",
+      "options": [
+        "Investment-grade loans are always cheaper regardless of collateral",
+        "The loan is secured by GPUs and repaid from Meta's committed contract, so lenders rely on Meta's credit and the collateral rather than on CoreWeave",
+        "Bond investors made a pricing error",
+        "The loan has no maturity date"
+      ],
+      "a": 1,
+      "why": "Contract-backed, collateralised debt borrows the credit of the customer (Meta) and the hardware. Unsecured bonds rely on CoreWeave alone. That gap is why neoclouds fund growth with asset-backed and prepaid structures, and why the unsecured market is the stress gauge."
+    },
+    {
+      "id": "q65",
+      "layer": "chips",
+      "level": "Apply",
+      "q": "The Nov 19 BIS rule requires licences for advanced AI chips to Singapore, Malaysia, Indonesia, Thailand and Brazil, but exempts US-parented companies that file reports. Who bears the cost most directly?",
+      "options": [
+        "Hyperscalers building in the US",
+        "Non-US neoclouds and their lenders in Southeast Asia serving Chinese tenants",
+        "NVIDIA's US customers",
+        "US utilities"
+      ],
+      "a": 1,
+      "why": "US-parented firms keep shipping with a reporting duty. Locally owned Asian data centers, especially those renting to Chinese firms, need licences and face a 90-day remote-access deadline. That is why their loans were paused first."
+    },
+    {
+      "id": "q66",
+      "layer": "models",
+      "level": "Analyze",
+      "q": "Anthropic fell below its $83 IPO price on Nov 24-25 and then set record highs near $126 by Dec 4. Which exit rule in the models layer does this test?",
+      "options": [
+        "None: a public share price swing is not a funding round, so the 'down round' rule is not tripped",
+        "The down-round rule tripped on Nov 24",
+        "Token prices falling faster than usage",
+        "Open models matching frontier benchmarks"
+      ],
+      "a": 0,
+      "why": "The exit rule watches for a frontier lab missing a funding round or raising at a lower valuation. Daily trading below the IPO price is a market mark, not a priced round. The rebound shows how fast public marks swing, which is why the rule keys on actual capital raising."
     }
   ]
 }
