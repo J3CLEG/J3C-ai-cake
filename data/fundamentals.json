@@ -1661,8 +1661,8 @@
      "filed": "2026-02-25"
     },
     "ttm": {
-     "end": "2026-07-26",
-     "value": 302969000000
+     "end": "2026-10-25",
+     "value": 361807000000
     }
    },
    "operating_income": {
@@ -1675,8 +1675,8 @@
      "filed": "2026-02-25"
     },
     "ttm": {
-     "end": "2026-07-26",
-     "value": 197579000000
+     "end": "2026-10-25",
+     "value": 239089000000
     }
    },
    "net_income": {
@@ -1689,8 +1689,8 @@
      "filed": "2026-02-25"
     },
     "ttm": {
-     "end": "2026-07-26",
-     "value": 192879000000
+     "end": "2026-10-25",
+     "value": 226256000000
     }
    },
    "operating_cash_flow": {
@@ -1703,8 +1703,8 @@
      "filed": "2026-02-25"
     },
     "ttm": {
-     "end": "2026-07-26",
-     "value": 134360000000
+     "end": "2026-10-25",
+     "value": 158863000000
     }
    },
    "capex": {
@@ -1717,8 +1717,8 @@
      "filed": "2026-02-25"
     },
     "ttm": {
-     "end": "2026-07-26",
-     "value": 7354000000
+     "end": "2026-10-25",
+     "value": 10140000000
     }
    },
    "rnd": {
@@ -1731,8 +1731,8 @@
      "filed": "2026-02-25"
     },
     "ttm": {
-     "end": "2026-07-26",
-     "value": 23592000000
+     "end": "2026-10-25",
+     "value": 26341000000
     }
    },
    "fcf_fy": 96676000000
@@ -2405,87 +2405,69 @@
     "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-26",
-     "value": 28368000000,
+     "end": "2026-10-25",
+     "value": 34446000000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-07-26",
-     "value": 30837000000
-    }
+    "ttm": null
    },
    "operating_income": {
     "tag": "us-gaap:OperatingIncomeLoss",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-26",
-     "value": 8289000000,
+     "end": "2026-10-25",
+     "value": 11087000000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-07-26",
-     "value": 9141000000
-    }
+    "ttm": null
    },
    "net_income": {
     "tag": "us-gaap:NetIncomeLoss",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-26",
-     "value": 6998000000,
+     "end": "2026-10-25",
+     "value": 10088000000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-07-26",
-     "value": 9267000000
-    }
+    "ttm": null
    },
    "operating_cash_flow": {
     "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-26",
-     "value": 7958000000,
+     "end": "2026-10-25",
+     "value": 8868000000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-07-26",
-     "value": 8396000000
-    }
+    "ttm": null
    },
    "capex": {
     "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-26",
-     "value": 2260000000,
+     "end": "2026-10-25",
+     "value": 2672000000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-07-26",
-     "value": 2773000000
-    }
+    "ttm": null
    },
    "rnd": {
     "tag": "us-gaap:ResearchAndDevelopmentExpense",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-26",
-     "value": 3570000000,
+     "end": "2026-10-25",
+     "value": 4184000000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-07-26",
-     "value": 3972000000
-    }
+    "ttm": null
    },
-   "fcf_fy": 5698000000
+   "fcf_fy": 6196000000
   },
   "LRCX": {
    "cik": "0000707549",
@@ -2854,87 +2836,69 @@
     "tag": "us-gaap:Revenues",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-01",
-     "value": 4769507000,
+     "end": "2026-10-31",
+     "value": 6466491000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-08-01",
-     "value": 6020894000
-    }
+    "ttm": null
    },
    "operating_income": {
     "tag": "us-gaap:OperatingIncomeLoss",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-01",
-     "value": 197531000,
+     "end": "2026-10-31",
+     "value": 965486000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-08-01",
-     "value": 738953000
-    }
+    "ttm": null
    },
    "net_income": {
     "tag": "us-gaap:NetIncomeLoss",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-01",
-     "value": 123338000,
+     "end": "2026-10-31",
+     "value": 848611000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-08-01",
-     "value": 654410000
-    }
+    "ttm": null
    },
    "operating_cash_flow": {
     "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-01",
-     "value": 806093000,
+     "end": "2026-10-31",
+     "value": 943882000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-08-01",
-     "value": 1054683000
-    }
+    "ttm": null
    },
    "capex": {
     "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-01",
-     "value": 140801000,
+     "end": "2026-10-31",
+     "value": 259797000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-08-01",
-     "value": 240321000
-    }
+    "ttm": null
    },
    "rnd": {
     "tag": "us-gaap:ResearchAndDevelopmentExpense",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-01",
-     "value": 848329000,
+     "end": "2026-10-31",
+     "value": 944210000,
      "form": "10-K",
-     "filed": "2025-12-12"
+     "filed": "2026-12-11"
     },
-    "ttm": {
-     "end": "2026-08-01",
-     "value": 924936000
-    }
+    "ttm": null
    },
-   "fcf_fy": 665292000
+   "fcf_fy": 684085000
   },
   "CRDO": {
    "cik": "0001807794",
@@ -3735,8 +3699,8 @@
      "filed": "2026-03-16"
     },
     "ttm": {
-     "end": "2026-07-31",
-     "value": 151197000000
+     "end": "2026-10-30",
+     "value": 179129000000
     }
    },
    "operating_income": {
@@ -3749,8 +3713,8 @@
      "filed": "2026-03-16"
     },
     "ttm": {
-     "end": "2026-07-31",
-     "value": 14252000000
+     "end": "2026-10-30",
+     "value": 19575000000
     }
    },
    "net_income": {
@@ -3763,8 +3727,8 @@
      "filed": "2026-03-16"
     },
     "ttm": {
-     "end": "2026-07-31",
-     "value": 11378000000
+     "end": "2026-10-30",
+     "value": 15503000000
     }
    },
    "operating_cash_flow": {
@@ -3777,8 +3741,8 @@
      "filed": "2026-03-16"
     },
     "ttm": {
-     "end": "2026-07-31",
-     "value": 12152000000
+     "end": "2026-10-30",
+     "value": 15439000000
     }
    },
    "capex": {
@@ -3791,8 +3755,8 @@
      "filed": "2026-03-16"
     },
     "ttm": {
-     "end": "2026-07-31",
-     "value": 3592000000
+     "end": "2026-10-30",
+     "value": 3908000000
     }
    },
    "rnd": {
@@ -3805,8 +3769,8 @@
      "filed": "2026-03-16"
     },
     "ttm": {
-     "end": "2026-07-31",
-     "value": 3641000000
+     "end": "2026-10-30",
+     "value": 3862000000
     }
    },
    "fcf_fy": 8552000000
@@ -5988,5 +5952,5 @@
   "9984.T",
   "ALV.DE"
  ],
- "generated": "2026-12-06T23:55:23+00:00"
+ "generated": "2026-12-13T23:55:33+00:00"
 }

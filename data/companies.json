@@ -1824,48 +1824,49 @@
   "AMAT": {
    "t": "AMAT",
    "name": "Applied Materials, Inc.",
-   "fiscal_period": "FY2025 (ended Oct 26, 2025)",
+   "fiscal_period": "FY2026 (ended Oct 25, 2026)",
    "currency": "USD",
-   "revenue_total_b": 28.4,
+   "revenue_total_b": 34.446,
    "segment_basis": "Reported segments",
    "segments": [
     {
      "name": "Semiconductor Systems",
-     "revenue_b": 20.8,
-     "what": "Chipmaking tools for deposition, etch, implant, inspection and packaging, sold to foundry/logic (67%), DRAM (26%) and NAND (7%) makers."
+     "revenue_b": 26.142,
+     "what": "Chipmaking tools for deposition, etch, implant, inspection and packaging, sold to foundry/logic (63%), DRAM (30%) and NAND (7%) makers."
     },
     {
      "name": "Applied Global Services",
-     "revenue_b": 6.39,
+     "revenue_b": 6.901,
      "what": "Spare parts, service contracts, upgrades and refurbished tools for the installed base of Applied equipment."
     },
     {
-     "name": "Corporate and Other",
-     "revenue_b": 1.19,
-     "what": "Mainly display manufacturing equipment for TV and phone screen makers, plus smaller businesses."
+     "name": "Other",
+     "revenue_b": 1.403,
+     "what": "Mainly display manufacturing equipment for TV and phone screen makers, plus waveguides for smart glasses."
     }
    ],
    "how_it_makes_money": "Applied sells the broadest lineup of machines used to build chips, from laying down thin films to etching and measuring them. Chipmakers buy the tools when they add or upgrade fabs, then pay Applied for parts and service for the life of the tool. Gross margin runs near the high 40s percent, with service adding steadier income.",
    "revenue_model": "Capital equipment sales + services",
-   "customers": "Two customers made up about 19% and 15% of FY2025 revenue; by region China was 30%, Taiwan 24% and Korea 20%.",
-   "ai_exposure": "AI shows up through demand for leading-edge logic (gate-all-around), high-bandwidth DRAM and advanced packaging tools; Semiconductor Systems grew 4% to $20.8B while China sales fell 16%, so AI-driven leading-edge demand offset a China slowdown.",
+   "customers": "Three customers made up about 20%, 15% and 11% of FY2026 revenue (two customers in FY2025). By region China was 27% ($9.33B), Taiwan 26% and Korea 18%.",
+   "ai_exposure": "AI drives demand for leading-edge logic, high-bandwidth DRAM and advanced packaging tools. FY2026 revenue rose 21% to $34.4B; Semiconductor Systems grew 22% and DRAM rose to 30% of that segment from 26%. Taiwan sales grew 29% while China's share fell to 27% from 30%.",
    "watch": [
     "DRAM/HBM and advanced packaging tool orders tied to AI memory buildout",
-    "China revenue share and any new export restrictions",
-    "AGS service growth and Semiconductor Systems operating margin (35.5% in FY2025)"
+    "China revenue share (27%) and new export rules",
+    "Semiconductor Systems operating margin (35.5% in FY2026, up from 32.2%) and backlog ($25.8B at year end)"
    ],
    "risks": [
     "US export controls further limiting sales to Chinese customers",
+    "Rising customer concentration: three customers were 46% of FY2026 revenue",
     "Cyclical pullback in wafer fab equipment spending if AI capex slows"
    ],
    "sources": [
     {
-     "title": "Applied Materials FY2025 Form 10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "title": "Applied Materials FY2026 Form 10-K (filed Dec 11, 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
      "tier": 1
     }
    ],
-   "notes": "FY2025 is the latest completed fiscal year; FY2026 ends late October 2026 and its 10-K is not yet filed. Market mix percentages apply to Semiconductor Systems only."
+   "notes": "Refreshed from the FY2026 10-K. The 10-K recasts FY2025 segments (Semiconductor Systems $21.44B, AGS $5.74B, Other $1.19B) versus the FY2025 10-K ($20.8B, $6.39B, $1.19B), so compare years using the new figures. Segments match fundamentals.json total revenue of $34.446B."
   },
   "LRCX": {
    "t": "LRCX",
@@ -2090,58 +2091,58 @@
   "CIEN": {
    "t": "CIEN",
    "name": "Ciena Corporation",
-   "fiscal_period": "FY2025 (ended Nov 1, 2025)",
+   "fiscal_period": "FY2026 (ended Oct 31, 2026)",
    "currency": "USD",
-   "revenue_total_b": 4.77,
+   "revenue_total_b": 6.466,
    "segment_basis": "Reported segments (Networking Platforms split into its two product lines)",
    "segments": [
     {
      "name": "Networking Platforms: Optical Networking",
-     "revenue_b": 3.25,
+     "revenue_b": 4.612,
      "what": "Optical transport systems and coherent modems that carry huge data loads over fiber between data centers and across telecom networks."
     },
     {
      "name": "Networking Platforms: Routing and Switching",
-     "revenue_b": 0.43,
+     "revenue_b": 0.632,
      "what": "Routers and switches for metro, access and edge networks."
     },
     {
      "name": "Platform Software and Services",
-     "revenue_b": 0.36,
+     "revenue_b": 0.384,
      "what": "Software that manages and runs Ciena networks, plus related services."
     },
     {
      "name": "Blue Planet Automation Software and Services",
-     "revenue_b": 0.12,
+     "revenue_b": 0.092,
      "what": "Network automation and orchestration software for operators."
     },
     {
      "name": "Global Services",
-     "revenue_b": 0.61,
+     "revenue_b": 0.746,
      "what": "Maintenance, installation and consulting services for network operators."
     }
    ],
    "how_it_makes_money": "Ciena sells optical networking gear that moves data over fiber, both long-haul and between data centers. Cloud providers and telecom carriers buy the hardware and then pay for software, maintenance and support. Hardware carries thinner margins than software, so mix matters.",
    "revenue_model": "Hardware sales + software and services",
-   "customers": "Top five customers were about 50% of FY2025 revenue; one cloud provider was $851.6M (17.9%) and AT&T $500.7M (10.5%).",
-   "ai_exposure": "AI data center traffic is lifting cloud provider demand for data center interconnect; Optical Networking grew 22.8% to $3.25B and the largest cloud customer's spend rose from $532M to $852M.",
+   "customers": "Top five customers were about 57% of FY2026 revenue (50% in FY2025). Cloud provider A bought $1.69B (about 26%) and cloud provider B $780M; no telecom carrier passed 10%.",
+   "ai_exposure": "AI data center traffic is the main driver: revenue rose 36% to $6.47B, Optical Networking grew 42% to $4.61B, and the largest cloud customer's spend roughly doubled from $852M to $1.69B. Networking Platforms segment profit rose 87% to $1.45B.",
    "watch": [
     "Cloud provider orders for data center interconnect and pluggable optics",
-    "Gross margin as product mix shifts toward cloud",
-    "Telecom carrier spending recovery"
+    "Customer concentration: one cloud provider is now about a quarter of revenue",
+    "Blue Planet, whose segment profit turned slightly negative in FY2026"
    ],
    "risks": [
-    "Concentration in a few cloud and telecom customers",
+    "Heavy dependence on two cloud customers whose capex plans can change quickly",
     "Competition from Nokia, Huawei and cheaper pluggable optics"
    ],
    "sources": [
     {
-     "title": "Ciena FY2025 Form 10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828025056698/cien-20251101.htm",
+     "title": "Ciena FY2026 Form 10-K (filed Dec 11, 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
      "tier": 1
     }
    ],
-   "notes": "FY2025 is the latest completed fiscal year; FY2026 ends around Oct 31, 2026. Networking Platforms total was $3.68B."
+   "notes": "Refreshed from the FY2026 10-K. Networking Platforms total was $5.24B. Segments match fundamentals.json total revenue of $6.466B."
   },
   "CRDO": {
    "t": "CRDO",
