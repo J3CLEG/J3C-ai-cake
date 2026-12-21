@@ -1268,43 +1268,44 @@
   "AVGO": {
    "t": "AVGO",
    "name": "Broadcom Inc.",
-   "fiscal_period": "FY2025 (ended Nov 2, 2025)",
+   "fiscal_period": "FY2026 (ended Nov 1, 2026)",
    "currency": "USD",
-   "revenue_total_b": 63.9,
+   "revenue_total_b": 106.5,
    "segment_basis": "Reported segments",
    "segments": [
     {
      "name": "Semiconductor solutions",
-     "revenue_b": 36.9,
-     "what": "Custom AI accelerators, Ethernet switching and networking chips, plus wireless, broadband and storage chips for hyperscalers, phone makers and equipment builders."
+     "revenue_b": 74.9,
+     "what": "Custom AI accelerators (XPUs) and racks built on them, Ethernet switching, NICs and optical parts for AI data centers, plus wireless, broadband and storage chips."
     },
     {
      "name": "Infrastructure software",
-     "revenue_b": 27.0,
-     "what": "VMware Cloud Foundation private cloud software and mainframe, security and other enterprise software sold to large companies."
+     "revenue_b": 31.6,
+     "what": "VMware Cloud Foundation private cloud software plus mainframe, security and other enterprise software sold on multi-year subscriptions."
     }
    ],
-   "how_it_makes_money": "Broadcom sells two things: chips (including custom AI chips it co-designs with big cloud companies) and enterprise software (mainly VMware). The chip side earns money on each unit shipped, while the software side sells multi-year licenses and subscriptions with very high margins. Overall gross margin was 68% in FY2025.",
+   "how_it_makes_money": "Broadcom sells two things: chips (above all custom AI chips it co-designs with big cloud companies and AI labs, plus AI networking) and enterprise software (mainly VMware). Chips earn money per unit shipped; software sells multi-year subscriptions at very high margins (81% segment operating margin in FY2026 vs 61% for chips). Overall gross margin was 69% in FY2026.",
    "revenue_model": "Hardware sales + software licenses/subscriptions",
-   "customers": "One customer was 32% of FY2025 revenue (all in semiconductors); the top five end customers were about 40%, and distributors handled 48% of sales.",
-   "ai_exposure": "AI shows up through custom AI accelerators and AI networking chips for hyperscalers and frontier model labs, which the company cites as the main driver of 22% semiconductor growth; the 10-K does not give a separate AI revenue dollar figure.",
+   "customers": "One distributor customer in semiconductors was 49% of FY2026 revenue (32% in FY2025) and 68% of receivables; the top five end customers were about 50% of revenue (40% a year earlier).",
+   "ai_exposure": "AI is the main driver: semiconductor revenue rose 103% to $74.9B on custom AI accelerators and AI networking, and now makes up 70% of sales. The 10-K gives no separate AI dollar figure; on the Q4 call AI chip revenue was $22.3B for the quarter.",
    "watch": [
-    "AI semiconductor revenue reported on the earnings call and new custom-chip customer wins",
-    "VMware software growth as the subscription transition matures",
-    "Customer concentration in the top account"
+    "AI semiconductor revenue on each call against the $26.0B Q1 FY27 guide",
+    "How fast customer concentration rises: one channel customer is now nearly half of revenue",
+    "VMware growth now that most new contracts no longer allow termination for convenience"
    ],
    "risks": [
-    "A large share of revenue rides on one or two hyperscale customers' custom chip programs",
+    "Very high concentration: a slowdown at one or two hyperscale custom-chip programs would hit revenue hard",
+    "Design wins may need customer financing, which the 10-K flags as added counterparty credit risk",
     "VMware customers pushing back on pricing or moving off the platform"
    ],
    "sources": [
     {
-     "title": "Broadcom FY2025 Form 10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+     "title": "Broadcom FY2026 Form 10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
      "tier": 1
     }
    ],
-   "notes": "AI revenue figures are given on earnings calls, not in the 10-K segment table, so none is listed here."
+   "notes": "Segments sum to $106.5B, matching the SEC total in fundamentals.json. Total debt fell to $57.2B from $65.1B. AI revenue figures come from earnings calls, not the 10-K segment table."
   },
   "AMD": {
    "t": "AMD",
@@ -2733,58 +2734,48 @@
   "HPE": {
    "t": "HPE",
    "name": "Hewlett Packard Enterprise Company",
-   "fiscal_period": "FY2025 (ended Oct 31, 2025)",
+   "fiscal_period": "FY2026 (ended Oct 31, 2026)",
    "currency": "USD",
-   "revenue_total_b": 34.3,
-   "segment_basis": "Reported segments",
+   "revenue_total_b": 46.7,
+   "segment_basis": "Reported segments (new structure from FY2026)",
    "segments": [
     {
-     "name": "Server",
-     "revenue_b": 17.6,
-     "what": "General-purpose and AI servers and supercomputers sold to enterprises, governments and service providers."
-    },
-    {
-     "name": "Hybrid Cloud",
-     "revenue_b": 5.54,
-     "what": "Storage, GreenLake cloud subscriptions and private cloud software for company data centers."
+     "name": "Cloud & AI",
+     "revenue_b": 34.3,
+     "what": "Servers including AI systems ($25.2B), storage and GreenLake ($5.0B), financial services ($3.6B) and other."
     },
     {
      "name": "Networking",
-     "revenue_b": 6.84,
-     "what": "Aruba and Juniper wired, wireless and data center networking gear and software."
-    },
-    {
-     "name": "Financial Services",
-     "revenue_b": 3.51,
-     "what": "Leasing and financing of IT equipment for customers."
+     "revenue_b": 11.3,
+     "what": "Aruba and Juniper campus, data center networking, security and routing gear and software."
     },
     {
      "name": "Corporate Investments and Other",
-     "revenue_b": 0.77,
-     "what": "Advisory services and other small businesses."
+     "revenue_b": 1.1,
+     "what": "Telco, Instant On, advisory services and other small businesses."
     }
    ],
-   "how_it_makes_money": "HPE sells servers, storage and networking gear to businesses, often bundled with multi-year support or GreenLake subscriptions, and lends customers money to buy it. Networking is the most profitable piece, while servers, including AI systems, bring the most revenue at thinner margins.",
+   "how_it_makes_money": "HPE sells servers, storage and networking gear to businesses, often bundled with multi-year support or GreenLake subscriptions, and lends customers money to buy it. Networking is the most profitable piece (22% operating margin); servers, including AI systems, bring the most revenue at thinner margins (Cloud & AI 15%).",
    "revenue_model": "Hardware sales + subscriptions + financing",
-   "customers": "Enterprises, governments and service providers, largely through distributors; one distributor was about 10% of FY2025 revenue.",
-   "ai_exposure": "AI shows up mainly in the Server segment, which grew 10.2% on higher selling prices, and in a significant AI systems backlog, though HPE did not give an AI revenue number in the 10-K. It targets sovereign and enterprise AI buyers more than hyperscalers.",
+   "customers": "Enterprises, governments and service providers, largely through distributors; one distributor was about 10% of FY2026 revenue.",
+   "ai_exposure": "AI shows up mainly in servers, which grew 40% to $25.2B, and in data center networking, which more than doubled to $1.5B. The 10-K cites significant backlog from AI systems and networking demand but gives no AI revenue number.",
    "watch": [
-    "Results under the new Cloud & AI segment that merges Server, Hybrid Cloud and Financial Services",
-    "Networking growth and margins with a full year of Juniper",
-    "AI systems orders and backlog conversion"
+    "AI server orders and backlog conversion, which the 10-K calls lumpy",
+    "Networking margins now that Juniper is fully in (routing revenue tripled)",
+    "GPU, memory and SSD costs, which the 10-K calls volatile"
    ],
    "risks": [
-    "Integrating Juniper while carrying higher debt",
-    "Lumpy AI deals and GPU supply shifts causing swings in revenue and inventory"
+    "Lumpy AI deals and component price swings causing revenue and margin volatility",
+    "Integrating Juniper while carrying higher debt"
    ],
    "sources": [
     {
-     "title": "Hewlett Packard Enterprise FY2025 Form 10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+     "title": "Hewlett Packard Enterprise FY2026 Form 10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
      "tier": 1
     }
    ],
-   "notes": "Amounts are external net revenue by segment (they sum to the $34.3B total). Juniper Networks was acquired July 2, 2025, so FY2025 includes only about four months of it. Starting FY2026, HPE combined Server, Hybrid Cloud and Financial Services into one Cloud & AI segment, so future reports will look different. HPE had a $1.6B impairment in Hybrid Cloud. FY2026 ends Oct 31, 2026 and is not yet reported."
+   "notes": "Segments sum to $46.7B, matching the SEC total in fundamentals.json. From FY2026 HPE merged Server, Hybrid Cloud and Financial Services into Cloud & AI and moved Telco and Instant On to Corporate Investments and Other; prior years were recast. FY2026 is the first full year with Juniper (acquired July 2, 2025)."
   },
   "VRT": {
    "t": "VRT",

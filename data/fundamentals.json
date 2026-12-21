@@ -1176,7 +1176,7 @@
   },
   "EQT": {
    "cik": "0000033213",
-   "entity": "EQT CORPORATION",
+   "entity": "EQT Corp",
    "stale": false,
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033213&type=10-K&dateb=&owner=include&count=40",
    "revenue": {
@@ -1746,29 +1746,23 @@
     "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-02",
-     "value": 63887000000,
+     "end": "2026-11-01",
+     "value": 106531000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-16"
     },
-    "ttm": {
-     "end": "2026-08-02",
-     "value": 89104000000
-    }
+    "ttm": null
    },
    "operating_income": {
     "tag": "us-gaap:OperatingIncomeLoss",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-02",
-     "value": 25484000000,
+     "end": "2026-11-01",
+     "value": 54742000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-16"
     },
-    "ttm": {
-     "end": "2026-08-02",
-     "value": 42814000000
-    }
+    "ttm": null
    },
    "net_income": {
     "tag": "us-gaap:NetIncomeLoss",
@@ -1785,45 +1779,36 @@
     "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-02",
-     "value": 27537000000,
+     "end": "2026-11-01",
+     "value": 47239000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-16"
     },
-    "ttm": {
-     "end": "2026-08-02",
-     "value": 40653000000
-    }
+    "ttm": null
    },
    "capex": {
     "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-02",
-     "value": 623000000,
+     "end": "2026-11-01",
+     "value": 1958000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-16"
     },
-    "ttm": {
-     "end": "2026-08-02",
-     "value": 1250000000
-    }
+    "ttm": null
    },
    "rnd": {
     "tag": "us-gaap:ResearchAndDevelopmentExpense",
     "currency": "USD",
     "fy": {
-     "end": "2025-11-02",
-     "value": 10977000000,
+     "end": "2026-11-01",
+     "value": 11826000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-16"
     },
-    "ttm": {
-     "end": "2026-08-02",
-     "value": 11836000000
-    }
+    "ttm": null
    },
-   "fcf_fy": 26914000000
+   "fcf_fy": 45281000000
   },
   "AMD": {
    "cik": "0000002488",
@@ -2252,7 +2237,7 @@
   },
   "MU": {
    "cik": "0000723125",
-   "entity": "Micron Technology,\u00a0Inc.",
+   "entity": "MICRON TECHNOLOGY INC",
    "stale": false,
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723125&type=10-K&dateb=&owner=include&count=40",
    "revenue": {
@@ -3434,7 +3419,7 @@
   },
   "ORCL": {
    "cik": "0001341439",
-   "entity": "ORACLE CORP",
+   "entity": "Oracle Corporation",
    "stale": false,
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=10-K&dateb=&owner=include&count=40",
    "revenue": {
@@ -3458,8 +3443,8 @@
      "filed": "2026-06-22"
     },
     "ttm": {
-     "end": "2026-08-31",
-     "value": 23056000000
+     "end": "2026-11-30",
+     "value": 25755000000
     }
    },
    "net_income": {
@@ -3472,8 +3457,8 @@
      "filed": "2026-06-22"
     },
     "ttm": {
-     "end": "2026-08-31",
-     "value": 18920000000
+     "end": "2026-11-30",
+     "value": 17743000000
     }
    },
    "operating_cash_flow": {
@@ -3486,8 +3471,8 @@
      "filed": "2026-06-22"
     },
     "ttm": {
-     "end": "2026-08-31",
-     "value": 46940000000
+     "end": "2026-11-30",
+     "value": 51281000000
     }
    },
    "capex": {
@@ -3500,8 +3485,8 @@
      "filed": "2026-06-22"
     },
     "ttm": {
-     "end": "2026-08-31",
-     "value": 75660000000
+     "end": "2026-11-30",
+     "value": 94452000000
     }
    },
    "rnd": {
@@ -3514,8 +3499,8 @@
      "filed": "2026-06-22"
     },
     "ttm": {
-     "end": "2026-08-31",
-     "value": 10183000000
+     "end": "2026-11-30",
+     "value": 10146000000
     }
    },
    "fcf_fy": -23686000000
@@ -3777,7 +3762,7 @@
   },
   "SMCI": {
    "cik": "0001375365",
-   "entity": "Super Micro Computer, Inc.",
+   "entity": "SUPER MICRO COMPUTER, INC.",
    "stale": false,
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001375365&type=10-K&dateb=&owner=include&count=40",
    "revenue": {
@@ -3875,87 +3860,69 @@
     "tag": "us-gaap:Revenues",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-31",
-     "value": 34296000000,
+     "end": "2026-10-31",
+     "value": 46739000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-14"
     },
-    "ttm": {
-     "end": "2026-07-31",
-     "value": 41871000000
-    }
+    "ttm": null
    },
    "operating_income": {
     "tag": "us-gaap:OperatingIncomeLoss",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-31",
-     "value": -437000000,
+     "end": "2026-10-31",
+     "value": 4564000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-14"
     },
-    "ttm": {
-     "end": "2026-07-31",
-     "value": 2602000000
-    }
+    "ttm": null
    },
    "net_income": {
     "tag": "us-gaap:NetIncomeLoss",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-31",
-     "value": 57000000,
+     "end": "2026-10-31",
+     "value": 4433000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-14"
     },
-    "ttm": {
-     "end": "2026-07-31",
-     "value": 2791000000
-    }
+    "ttm": null
    },
    "operating_cash_flow": {
     "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-31",
-     "value": 2919000000,
+     "end": "2026-10-31",
+     "value": 6566000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-14"
     },
-    "ttm": {
-     "end": "2026-07-31",
-     "value": 6694000000
-    }
+    "ttm": null
    },
    "capex": {
     "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-31",
-     "value": 2292000000,
+     "end": "2026-10-31",
+     "value": 2704000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-14"
     },
-    "ttm": {
-     "end": "2026-07-31",
-     "value": 2538000000
-    }
+    "ttm": null
    },
    "rnd": {
     "tag": "us-gaap:ResearchAndDevelopmentExpense",
     "currency": "USD",
     "fy": {
-     "end": "2025-10-31",
-     "value": 2518000000,
+     "end": "2026-10-31",
+     "value": 3887000000,
      "form": "10-K",
-     "filed": "2025-12-18"
+     "filed": "2026-12-14"
     },
-    "ttm": {
-     "end": "2026-07-31",
-     "value": 3705000000
-    }
+    "ttm": null
    },
-   "fcf_fy": 627000000
+   "fcf_fy": 3862000000
   },
   "VRT": {
    "cik": "0001674101",
@@ -5377,7 +5344,7 @@
   },
   "KKR": {
    "cik": "0001404912",
-   "entity": "KKR\u00a0&\u00a0CO.\u00a0INC.",
+   "entity": "KKR & Co. Inc.",
    "stale": false,
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001404912&type=10-K&dateb=&owner=include&count=40",
    "revenue": {
@@ -5952,5 +5919,5 @@
   "9984.T",
   "ALV.DE"
  ],
- "generated": "2026-12-13T23:55:33+00:00"
+ "generated": "2026-12-20T23:55:17+00:00"
 }

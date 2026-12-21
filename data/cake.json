@@ -2,7 +2,7 @@
   "meta": {
     "title": "J3C AI Cake",
     "seeded": "2026-10-15",
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "framework_origin": "Jensen Huang (NVIDIA): CSIS Dec 2025, Davos Jan 2026, NVIDIA blog 'AI Is a 5-Layer Cake' Mar 10, 2026",
     "disclaimer": "Personal learning tool. Education only, not investment advice. Figures carry a source tier; check the source before acting on any number.",
     "tiers": {
@@ -621,6 +621,81 @@
       "title": "Zacks via Yahoo: Oracle stock down 60%, can Dec. 14 earnings trigger a rebound? (Dec 11, 2026)",
       "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-down-60-dec-190000415.html",
       "tier": 3
+    },
+    "orcl_2q27": {
+      "title": "Oracle Q2 FY2027 earnings release (Dec 14, 2026)",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "tier": 1
+    },
+    "orcl_2q27_call": {
+      "title": "Investing.com: Oracle Q2 FY2027 earnings call transcript",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5086060",
+      "tier": 3
+    },
+    "x456_orcl_2q27": {
+      "title": "456x Research: Oracle capex jumps to $30.8B, RPO falls to $638B (Dec 2026)",
+      "url": "https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci",
+      "tier": 3
+    },
+    "mu_1q27": {
+      "title": "Micron Q1 FY2027 prepared remarks (Dec 17, 2026)",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+      "tier": 1
+    },
+    "avgo_10k_fy26": {
+      "title": "Broadcom FY2026 Form 10-K (filed Dec 16, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "tier": 1
+    },
+    "hpe_10k_fy26": {
+      "title": "Hewlett Packard Enterprise FY2026 Form 10-K (filed Dec 14, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+      "tier": 1
+    },
+    "crwv_8k_ddtl45": {
+      "title": "CoreWeave 8-K: $4.347B DDTL 4.5 credit agreement (filed Dec 14, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+      "tier": 1
+    },
+    "crwv_8k_equity": {
+      "title": "CoreWeave 8-K: $3B common stock and warrants offering (filed Dec 9, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+      "tier": 1
+    },
+    "pjm_cra_dec26": {
+      "title": "PJM Load Analysis Subcommittee: Charles River Associates review of data center forecast (Dec 18, 2026, draft)",
+      "url": "https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20261218/20261218-item-03---charles-river-associates-review-of-data-center-forecast-presentation.pdf",
+      "tier": 2
+    },
+    "ti_astra": {
+      "title": "Tech Insider: GPT-6.3 Astra keeps $8/$40 API price (Dec 12, 2026)",
+      "url": "https://tech-insider.org/gpt-6-3-astra-24-hour-persistent-mode-same-8-40-api-price/",
+      "tier": 3
+    },
+    "if_astra": {
+      "title": "InsiderFinance: OpenAI launches GPT-6.3 Astra at unchanged API prices (Dec 11, 2026)",
+      "url": "https://www.insiderfinance.io/news/openai-launches-gpt-6-3-astra-at-unchanged-api-prices",
+      "tier": 3
+    },
+    "lt_openai_rev": {
+      "title": "Latin Times: GPT-6.3 Astra, OpenAI revenue shortfall and IPO (Dec 13, 2026, citing WSJ)",
+      "url": "https://www.latintimes.com/openai-gpt-6-3-astra-revenue-shortfall-ipo-602636",
+      "tier": 3
+    },
+    "qr_ant_lockup": {
+      "title": "Quantumrun: Anthropic hits record as first 303M-share lockup expires (Dec 16, 2026)",
+      "url": "https://www.quantumrun.com/anthropic-shares-hit-record-high-as-first-303m-share-lock-up-expires-without-selloff/",
+      "tier": 3
+    },
+    "fwm_ant_lockup": {
+      "title": "FourWeekMBA: Anthropic rises 5.5% as 303M shares unlock (Dec 15, 2026)",
+      "url": "https://fourweekmba.com/ai-anthropic-rises-5-5-as-303m-shares-unlock-on-lockup-day/",
+      "tier": 3
+    },
+    "cb_nvda_rental": {
+      "title": "Crypto Briefing: Nebius slides as Nvidia reportedly weighs a rental model (Dec 11, 2026, citing TrendForce)",
+      "url": "https://cryptobriefing.com/nebius-shares-fall-nvidia-rental-model/",
+      "tier": 3
     }
   },
   "demand": {
@@ -1097,6 +1172,16 @@
         "text": "Amazon's trailing-twelve-month free cash flow was negative $42.4B at Q3 2026, versus about +$14.8B a year earlier (two reports of the release agree).",
         "source": "cr_amzn_3q26",
         "tier": 3
+      },
+      {
+        "text": "Oracle's November quarter (Q2 FY27) capex was $30.8B, up from $28.5B in August (10-Q, T1). Free cash flow was negative $24.4B in the quarter. Oracle reaffirmed FY27 capex of $90-95B and said the early spending was a timing shift, with 2H FY27 FCF about negative $5B and FCF positive in 2H FY28.",
+        "source": "orcl_2q27",
+        "tier": 1
+      },
+      {
+        "text": "Micron said it is sold out of HBM for calendar 2027 with pricing and volumes finalized. Q1 FY27 revenue was $63.6B (+366%) at an 87% gross margin; Q2 guide is $68B. First-half FY27 capex of about $24B came in below its prior plan.",
+        "source": "mu_1q27",
+        "tier": 1
       }
     ],
     "edgar_tags": [
@@ -1113,6 +1198,18 @@
   },
   "capital": {
     "facts": [
+      {
+        "text": "CoreWeave's contract-backed GPU loan is now on file: a $4.347B delayed-draw term loan at SOFR + 3.00%, signed Dec 11, maturing 2032, held in a subsidiary with only limited 'bad acts' recourse to the parent and a 1.15x debt-service covenant. Days earlier it sold $3B of stock and warrants at $60 (net $2.96B), with warrants struck at $95.",
+        "source": "crwv_8k_ddtl45",
+        "tier": 1,
+        "as_of": "2026-12-11"
+      },
+      {
+        "text": "Oracle raised $20B in its November quarter: about $10B of stock (86.2M shares at $116) and $10B of senior notes. It says it is now fully funded for its FY27-FY30 build, excluding refinancing, and has deferred about $110B of upfront outlays through $40B of customer prepayments, $45B of customer-provided hardware and $25B of vendor financing.",
+        "source": "orcl_2q27",
+        "tier": 1,
+        "as_of": "2026-12-14"
+      },
       {
         "text": "2025 data center M&A: 113 deals, more than $69B total value, a record.",
         "source": "sp_dc_2025",
@@ -1435,6 +1532,28 @@
         "date": "2026-11-23",
         "source": "zs_425_crwd",
         "tier": 1
+      },
+      {
+        "name": "Oracle $20B equity + notes raise",
+        "value_b": 20,
+        "type": "Equity + bonds",
+        "buyers": "Public markets (86.2M shares at $116; $10B senior notes)",
+        "layer": "infrastructure",
+        "buyer_type": "Public markets",
+        "date": "2026-12",
+        "source": "orcl_2q27",
+        "tier": 1
+      },
+      {
+        "name": "CoreWeave DDTL 4.5 (Meta contract GPU loan)",
+        "value_b": 4.347,
+        "type": "Private credit / project loan",
+        "buyers": "Morgan Stanley, MUFG lead; SOFR+3.00%, due 2032",
+        "layer": "capital",
+        "buyer_type": "Bank / private credit",
+        "date": "2026-12-11",
+        "source": "crwv_8k_ddtl45",
+        "tier": 1
       }
     ],
     "contested": [
@@ -1504,7 +1623,8 @@
         "values": [
           "$30B at ~$1.4T (Bloomberg, Sep 29)",
           "Up to $30B at $1.25T pre-money, led by Coatue and UAE investors (CNBC, Oct 22)",
-          "Target cut to $20B at $1.25T (FT, Oct 30); ~$11B first close Nov 6 with SoftBank and MGX (Bloomberg, Reuters via CellCog); CFO: 'the round is ongoing'"
+          "Target cut to $20B at $1.25T (FT, Oct 30); ~$11B first close Nov 6 with SoftBank and MGX (Bloomberg, Reuters via CellCog); CFO: 'the round is ongoing'",
+          "Dec 13: WSJ (via Latin Times) says annualized revenue stalled near $50B at end-November, ~20% short of plan, with a 1H 2027 IPO under consideration"
         ],
         "why": "Still talks plus a partial close, reported second-hand; no OpenAI statement. A smaller round at $1.25T is above the $852B March mark, so not a down round.",
         "source": "tc_openai_125",
@@ -1531,9 +1651,10 @@
       {
         "topic": "HBM supply gap 2027",
         "values": [
-          "Demand +91% to ~61.5B Gb vs ~54.6B Gb supply (UBS, via Techzine)"
+          "Demand +91% to ~61.5B Gb vs ~54.6B Gb supply (UBS, via Techzine)",
+          "Micron (T1, Dec 17): sold out of HBM for calendar 2027, pricing and volumes finalized"
         ],
-        "why": "Single broker estimate relayed second-hand. Fits SK hynix and ASML commentary, but not independently confirmed.",
+        "why": "The UBS size estimate is still single-source, but Micron's own call now confirms 2027 HBM is fully booked, so the direction is no longer in doubt; only the size of the gap is.",
         "source": "techzine_nvhbm",
         "tier": 3
       },
@@ -1657,9 +1778,10 @@
           "Pricing talk ~7-7.5% yield (TIKR, Dealroom) vs 3.25pp over a benchmark at 98.5-99 (Finimize)",
           "'Expected' investment-grade rating vs 'priced' investment-grade with up to $10B of bids (Stocktwits)",
           "Leads Morgan Stanley and MUFG; collateral is NVIDIA GPUs for the Meta contract (Dalton, Georgia)",
-          "Dec 6 update: priced at benchmark +3.00pp at 98.75, bids above $10B, SPV backed by a Meta contract worth up to $14.2B through 2031 (Stocktwits, again citing Bloomberg)"
+          "Dec 6 update: priced at benchmark +3.00pp at 98.75, bids above $10B, SPV backed by a Meta contract worth up to $14.2B through 2031 (Stocktwits, again citing Bloomberg)",
+          "Dec 14 8-K (T1): $4.347B delayed-draw at SOFR+3.00%, due Dec 2032, limited recourse to parent. Size and spread now confirmed; the 'investment-grade' label is still not in any filing"
         ],
-        "why": "Every account traces back to one Bloomberg report, so it counts as one source. No 8-K or press release, and no final pricing. If it priced investment-grade, contract-backed GPU debt is still open even while CoreWeave's own bonds yield 16-18%. Dec 6: CoreWeave's CFO confirmed strong demand on LinkedIn but still no 8-K; the issuer itself is rated junk by all three agencies.",
+        "why": "Size and pricing are now confirmed by CoreWeave's own 8-K, so they also sit in facts and deals. Only the rating claim remains unverified: the filing says nothing about a rating, and the parent stays junk-rated.",
         "source": "dealroom_crwv_loan",
         "tier": 3
       },
@@ -1684,6 +1806,34 @@
         ],
         "why": "The pause itself has two sources; the dollar figures and the NVIDIA guarantee talk rest on one. Nscale is private, so there is no filing. Watch whether NVIDIA's guarantee book grows next quarter.",
         "source": "beinsure_nscale",
+        "tier": 3
+      },
+      {
+        "topic": "OpenAI revenue shortfall (Dec 13)",
+        "values": [
+          "~$50B annualized at end-November, ~20% below internal target; business product 42% below quarterly target (WSJ via Latin Times)"
+        ],
+        "why": "One report relayed second-hand; no OpenAI statement. It measures a miss against internal targets, not a revenue decline. Matters for the AI revenue vs capex signal if confirmed.",
+        "source": "lt_openai_rev",
+        "tier": 3
+      },
+      {
+        "topic": "NVIDIA renting Vera Rubin systems to neoclouds",
+        "values": [
+          "NVIDIA may keep ownership of systems placed with some regional clouds and verify end users (TrendForce via Crypto Briefing, Dec 11); Nebius fell ~10-14%"
+        ],
+        "why": "Single trade-press report; no NVIDIA statement. If true, it would move GPU ownership risk from neocloud balance sheets toward NVIDIA, on top of its $118B of disclosed guarantees.",
+        "source": "cb_nvda_rental",
+        "tier": 3
+      },
+      {
+        "topic": "Oracle RPO, Nov quarter",
+        "values": [
+          "$638B at Nov 30 (release, T1)",
+          "Down ~$26B from ~$664B in August (456x Research; an analyst on the call)"
+        ],
+        "why": "Oracle gave no prior-quarter figure in the release. Management tied the drop to contracts removed under new US rules and said most was replaced, partly after quarter-end. Treat the sequential decline as a third-party calculation.",
+        "source": "x456_orcl_2q27",
         "tier": 3
       }
     ],
@@ -1803,28 +1953,28 @@
       ],
       "why": "Chips were the shortage in 2023 and 2024. Now buildings with GPUs on order wait on grid connections, turbines, and transformers."
     },
-    "assessment": "Late build-out, spending past cash flow, and credit swinging with sentiment. Capex still runs about $230B a quarter and nobody has cut. The week to Dec 4 was risk-on: Anthropic hit record highs about 50% above its IPO price, neoclouds rebounded 20-30%, and high-yield spreads fell back to 3.48%. The 10-year yield rose back above 5% (5.08%). The Nov 16 chip rule is now confirmed in the Federal Register and is costing Asian data center deals.",
+    "assessment": "Late build-out, spending past cash flow, and credit open only on strict terms. Capex still runs about $230B a quarter and nobody has cut: Oracle reaffirmed $90-95B on Dec 14 while burning $24.4B of free cash in one quarter. Suppliers are booked out (Micron HBM sold out for 2027). Neocloud money now comes ring-fenced (CoreWeave's contract-backed loan) or dilutive (equity with warrants), and NVIDIA's 10-Q flags partner funding delays. High-yield spreads 3.71%, 10-year 4.99%.",
     "signals": [
       {
         "name": "Capex guidance revisions",
         "status": "build",
-        "value": "Still rising: Q3 capex ~$230B/quarter (10-Qs); Broadcom guides Q1 AI chip revenue to $26.0B from $22.3B (8-K). Oracle reports Dec 14 against FY27 guidance of $90-95B. No cuts",
-        "source": "avgo_4q26",
+        "value": "Still rising, no cuts: Oracle reaffirmed FY27 capex of $90-95B on Dec 14 after a $30.8B quarter (10-Q). Q3 big-four capex ~$230B/quarter. Micron sold out of 2027 HBM; Broadcom guides AI chips to $26.0B",
+        "source": "orcl_2q27",
         "tier": 1
       },
       {
         "name": "AI revenue vs capex",
         "status": "watch",
-        "value": "Anthropic (~$81B run-rate per S-1/A) hit record highs near $126 on Dec 4, roughly $1.6T; NVIDIA Data Center revenue $107.6B in one quarter. Downstream revenue still well below ~$230B of quarterly hyperscaler capex",
+        "value": "Oracle OCI revenue $10.0B (+146%) and NVIDIA Data Center $107.6B a quarter, but a WSJ report (single source) says OpenAI's run-rate stalled near $50B, ~20% short of plan. Anthropic (~$81B run-rate per S-1/A) hit a record after its first lockup. Downstream revenue still well below ~$230B of quarterly capex",
         "source": "ant_s1a2",
         "tier": 1
       },
       {
         "name": "Hyperscaler free cash flow",
         "status": "bad",
-        "value": "Amazon trailing FCF -$42.4B at Q3 (from +$14.8B a year ago); Meta Q3 FCF -$2.1B (T1). Two of the big four now spend more than they generate",
-        "source": "cr_amzn_3q26",
-        "tier": 3
+        "value": "Oracle Q2 FY27 FCF -$24.4B (release, T1), H1 about -$30B; Amazon trailing FCF -$42.4B; Meta Q3 FCF -$2.1B. Oracle guides FCF positive only in 2H FY28",
+        "source": "orcl_2q27",
+        "tier": 1
       },
       {
         "name": "Data center debt issuance",
@@ -1836,21 +1986,21 @@
       {
         "name": "Neocloud leverage",
         "status": "bad",
-        "value": "NVIDIA's 10-Q (T1) now warns neocloud partners face delays in capital raising and shows $118B of guarantee exposure. Nscale paused its Anthropic campus in West Virginia pending financing (two T3). CoreWeave's ~$4.3B Meta-backed loan priced, but its own bonds yield ~16-18%. Q3: CoreWeave interest $846M vs $207M operating income",
+        "value": "NVIDIA's 10-Q warns of partner capital-raising delays ($118B guarantee exposure). CoreWeave did close $4.35B of contract-backed debt at SOFR+3.00% and $3B of equity at $60 with $95 warrants (8-Ks, T1): money is available, but only ring-fenced or dilutive. Nscale's Anthropic campus is paused; NVIDIA reportedly weighs renting Rubin systems to neoclouds (single source)",
         "source": "nvda_10q_3q27",
         "tier": 1
       },
       {
         "name": "High-yield credit spreads",
         "status": "warn",
-        "value": "3.76% on 2026-12-10 (FRED), up 28bp in a week from 3.48% and back above 3.50% as neocloud and chip stocks sold off on NVIDIA's financing warning",
+        "value": "3.71% on 2026-12-17 (FRED), down 5bp from 3.76% but still above 3.50%",
         "source": "fred_hy",
         "tier": 1
       },
       {
         "name": "10-year Treasury yield",
         "status": "watch",
-        "value": "4.93% on 2026-12-10 (FRED), back below 5% from 5.08%; eases the hurdle rate slightly",
+        "value": "4.99% on 2026-12-17 (FRED), up 6bp from 4.93%, just under 5%",
         "source": "fred_dgs10",
         "tier": 1
       }
@@ -2922,6 +3072,62 @@
       ],
       "a": 0,
       "why": "Hyperscalers paying cash keep chip orders flowing, while junk-rated neoclouds depend on credit markets. When the two diverge, the stress shows up first in the weakest borrowers. That is how late build-out turns into digestion."
+    },
+    {
+      "id": "q71",
+      "layer": "infrastructure",
+      "level": "Explain",
+      "q": "On Dec 14 Oracle reaffirmed $90-95B of FY27 capex but reported free cash flow of negative $24.4B for one quarter. How did it say it will pay for the build?",
+      "options": [
+        "A $20B stock-and-bond raise plus about $110B of outlays shifted to customers and vendors (prepayments, customer-supplied hardware, vendor financing)",
+        "By cutting its dividend to zero",
+        "From operating cash flow alone, which covered the capex",
+        "By selling its software business"
+      ],
+      "a": 0,
+      "why": "Oracle's release says it is 'fully funded' for FY27-FY30 after raising $20B and pushing about $110B of costs onto customers and suppliers. That is a form of vendor and customer financing, which the telecom-fiber bust showed can make demand look stronger than end-user cash flows alone would support."
+    },
+    {
+      "id": "q72",
+      "layer": "capital",
+      "level": "Analyze",
+      "q": "CoreWeave's new $4.347B loan sits in a subsidiary, is secured by GPUs for one customer contract, and has only limited 'bad acts' recourse to the parent. Why would lenders price it at SOFR + 3.00% while CoreWeave's own unsecured bonds yield about 15%?",
+      "options": [
+        "Lenders are underwriting the customer contract (Meta) and the collateral, not CoreWeave's overall balance sheet",
+        "SOFR loans are always cheaper than bonds",
+        "The loan is guaranteed by the US government",
+        "CoreWeave's credit rating was upgraded to AAA"
+      ],
+      "a": 0,
+      "why": "Project-style debt is repaid from one contract's cash flows and backed by its own assets. That makes it far safer than unsecured parent debt, which ranks behind it. Two prices for one company tell you where the market sees the risk: in the parent, not in the best contracts."
+    },
+    {
+      "id": "q73",
+      "layer": "chips",
+      "level": "Apply",
+      "q": "Micron said on Dec 17 that its 2027 HBM is sold out with prices and volumes fixed. Which layer's exit rule does that make less likely to trip in 2027?",
+      "options": [
+        "Chips: a sharp drop in GPU rental prices or memory-driven margin collapse, since 2027 supply is already contracted",
+        "Energy: utilities cutting load forecasts",
+        "Applications: net revenue retention below 110%",
+        "Models: open models matching frontier benchmarks"
+      ],
+      "a": 0,
+      "why": "Locked-in volumes and prices limit near-term downside for memory makers and signal that accelerator builds are planned through 2027. It does not prove end demand; contracts can still be renegotiated if a buyer's financing fails."
+    },
+    {
+      "id": "q74",
+      "layer": "models",
+      "level": "Predict",
+      "q": "OpenAI launched GPT-6.3 Astra on Dec 11 at the same $8/$40 per million tokens as the prior model. A WSJ report says its run-rate is ~20% below plan. What should you watch to tell whether the models layer is weakening?",
+      "options": [
+        "Whether token prices fall faster than usage grows for two quarters, and whether the next funding round or IPO comes at a lower valuation",
+        "Whether the model's name changes",
+        "The number of features in the launch post",
+        "Whether competitors also launch new models in December"
+      ],
+      "a": 0,
+      "why": "Those are the models layer's own exit rules. Holding prices steady is a sign of pricing power; a revenue miss against plan is a warning, but only a down round or prices outrunning usage would trip the rule."
     }
   ]
 }
