@@ -2,7 +2,7 @@
   "meta": {
     "title": "J3C AI Cake",
     "seeded": "2026-10-15",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-27",
     "framework_origin": "Jensen Huang (NVIDIA): CSIS Dec 2025, Davos Jan 2026, NVIDIA blog 'AI Is a 5-Layer Cake' Mar 10, 2026",
     "disclaimer": "Personal learning tool. Education only, not investment advice. Figures carry a source tier; check the source before acting on any number.",
     "tiers": {
@@ -695,6 +695,66 @@
     "cb_nvda_rental": {
       "title": "Crypto Briefing: Nebius slides as Nvidia reportedly weighs a rental model (Dec 11, 2026, citing TrendForce)",
       "url": "https://cryptobriefing.com/nebius-shares-fall-nvidia-rental-model/",
+      "tier": 3
+    },
+    "bxdc_close": {
+      "title": "Blackstone Digital Infrastructure Trust: completes acquisition of 75% of two AWS data center JVs (8-K Ex. 99.1, Dec 21, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526503991/d260172dex991.htm",
+      "tier": 1
+    },
+    "tk_s6088_house": {
+      "title": "TradingKey via NewsBreak: House passes chip control bill 331-0; NVDA, AMD fall ~5% (Dec 22, 2026)",
+      "url": "https://www.newsbreak.com/tradingkey-331884976/5084682110814-house-passes-chip-control-bill-nvidia-and-amd-fall-5-tsmc-and-broadcom-drop-over-3",
+      "tier": 3
+    },
+    "vlsi_wk_1227": {
+      "title": "VLSI Korea Weekly Silicon: 331-0 chip vote, 7-year memory deals, TSMC 97% (Dec 27, 2026)",
+      "url": "https://www.vlsi.kr/en/weekly-silicon-2026-12-27-en/",
+      "tier": 3
+    },
+    "aj_s6088_senate": {
+      "title": "Al Jazeera (with AP, Reuters): US Senate passes chip export controls (Dec 21, 2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+      "tier": 3
+    },
+    "fox_s6088": {
+      "title": "Fox Business: Trump says he won't sign AI chip export bill but will let it move forward (Dec 27, 2026)",
+      "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+      "tier": 3
+    },
+    "th_s6088": {
+      "title": "Townhall: Trump won't sign China chip bill, but won't veto it either (Dec 27, 2026)",
+      "url": "https://townhall.com/news/scott-mcclallen/2026/12/27/trump-wont-sign-china-chip-bill-but-he-wont-veto-it-either-n2688739",
+      "tier": 3
+    },
+    "cd_s6088": {
+      "title": "Chip Dispatch: S.6088 explained (Dec 24, 2026)",
+      "url": "https://chipdispatch.com/articles/trump-will-sign-s-6088-the-sweeping-us-chip-export-control-bill",
+      "tier": 3
+    },
+    "reu_truce": {
+      "title": "Reuters via Farm Progress: US, China to extend trade truce by six months, Bessent says (Dec 23, 2026)",
+      "url": "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says",
+      "tier": 2
+    },
+    "aj_truce": {
+      "title": "Al Jazeera: US and China extend trade truce by 6 months (Dec 24, 2026)",
+      "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+      "tier": 3
+    },
+    "aitc_prices": {
+      "title": "aitokencost.dev: AI API price changes log (updated Dec 27, 2026)",
+      "url": "https://aitokencost.dev/ai-api-price-changes/",
+      "tier": 3
+    },
+    "aicontroller_dec": {
+      "title": "The AI Controller: AI's December blitz, 5 frontier models (Dec 24, 2026)",
+      "url": "https://theaicontroller.substack.com/p/ais-december-blitz-5-frontier-models",
+      "tier": 3
+    },
+    "fxl_neocloud_1222": {
+      "title": "FX Leaders: CoreWeave, Nebius and SanDisk dive as the chip war heats up (Dec 22, 2026)",
+      "url": "https://www.fxleaders.com/news/2026/12/22/coreweave-crwv-nebius-and-sandisk-sndk-stock-dive-as-the-chip-war-heats-up/",
       "tier": 3
     }
   },
@@ -1431,6 +1491,36 @@
         "source": "tikr_nscale_pause",
         "tier": 3,
         "as_of": "2026-12-11"
+      },
+      {
+        "text": "Blackstone's BXDC closed its purchase of 75% of two AWS data center joint ventures on Dec 21: about $5B gross value at a 7.0% initial cap rate, with AWS leasing all of it back for 12 years plus two 10-year options and 2.75% annual rent bumps. Hyperscaler-leased buildings are being sold to retail-facing vehicles at bond-like yields.",
+        "source": "bxdc_close",
+        "tier": 1,
+        "as_of": "2026-12-21"
+      },
+      {
+        "text": "Congress passed S.6088, the Export Controls Modernization Act: Senate by unanimous consent Dec 20, House 331-0 Dec 21. It caps China and Macau shipments of covered AI chips at 50% of US shipments of the same chip, requires licenses for cloud or remote access above a compute threshold (rules within 60 days), adds location verification and raises civil penalties to $1.2M. Chip stocks fell ~4-5% on Dec 22 (SOX -4.57%).",
+        "source": "vlsi_wk_1227",
+        "tier": 3,
+        "as_of": "2026-12-22"
+      },
+      {
+        "text": "On Dec 27 President Trump said he \"will allow this misguided Legislation to move forward, but will not sign it\", so S.6088 is set to become law without a signature unless a pocket veto applies (two T3 reports; the 10-day clock runs to about Jan 1).",
+        "source": "fox_s6088",
+        "tier": 3,
+        "as_of": "2026-12-27"
+      },
+      {
+        "text": "The US and China extended their trade truce by six months, to July 10, 2027 (Bessent and Greer, Dec 23; Reuters and Al Jazeera). It does not cover the chip bill.",
+        "source": "reu_truce",
+        "tier": 2,
+        "as_of": "2026-12-23"
+      },
+      {
+        "text": "Anthropic launched Claude Opus 5.6 ($4/$20 per million tokens) and Sonnet 5.6 ($2/$10) on Dec 21 at unchanged prices; OpenAI doubled the price of its restricted GPT-6.2 Cyber model to $40/$200 (two independent T3 trackers).",
+        "source": "aitc_prices",
+        "tier": 3,
+        "as_of": "2026-12-21"
       }
     ],
     "deals": [
@@ -1501,14 +1591,14 @@
         "tier": 1
       },
       {
-        "name": "Blackstone BXDC–AWS powered-shell JVs (75%)",
+        "name": "Blackstone BXDC–AWS powered-shell JVs (75%, closed Dec 21)",
         "value_b": 5,
         "type": "JV stake / sale-leaseback",
         "buyers": "Blackstone Digital Infrastructure Trust",
         "layer": "infrastructure",
         "buyer_type": "Private equity",
-        "date": "2026-11-16",
-        "source": "bxdc_aws",
+        "date": "2026-12-21",
+        "source": "bxdc_close",
         "tier": 1
       },
       {
@@ -1835,6 +1925,36 @@
         "why": "Oracle gave no prior-quarter figure in the release. Management tied the drop to contracts removed under new US rules and said most was replaced, partly after quarter-end. Treat the sequential decline as a third-party calculation.",
         "source": "x456_orcl_2q27",
         "tier": 3
+      },
+      {
+        "topic": "S.6088: signed, unsigned or pocket-vetoed?",
+        "values": [
+          "Will sign it (NBC interview Dec 24, per Chip Dispatch and VLSI)",
+          "Will not sign but will let it move forward (Truth Social Dec 27, per Fox Business and Townhall)",
+          "Pocket veto possible only if Congress is adjourned so it cannot receive a return; no source addresses this"
+        ],
+        "why": "The Dec 27 statement supersedes Dec 24. Enactment date sets every clock (60-day cloud rule, 150-day allied tool alignment). Confirm on Congress.gov after Jan 1.",
+        "source": "fox_s6088",
+        "tier": 3
+      },
+      {
+        "topic": "Seven-year memory supply contracts",
+        "values": [
+          "Samsung and SK hynix extended maximum contract terms from five to seven years, volume locked to 2033 (reports Dec 23 via VLSI)",
+          "Samsung ~70% of capacity locked to 2030; SK hynix >50% of 2027-28 supply locked (reported)"
+        ],
+        "why": "One aggregator relaying Korean press; no company filing. If true, memory makers are trading upside for certainty, which is what suppliers do late in a cycle.",
+        "source": "vlsi_wk_1227",
+        "tier": 3
+      },
+      {
+        "topic": "Diversion of NVIDIA chips to China (December hearings)",
+        "values": [
+          "Congressional hearings examined how advanced NVIDIA chips reached China through a distributor (Megaspeed); Schumer said the bill targets NVIDIA (Al Jazeera with AP/Reuters)"
+        ],
+        "why": "Allegations come from hearings and press, not charges or filings. NVIDIA statement not found. Watch the next 10-Q risk factors.",
+        "source": "aj_s6088_senate",
+        "tier": 3
       }
     ],
     "groups": [
@@ -1953,12 +2073,12 @@
       ],
       "why": "Chips were the shortage in 2023 and 2024. Now buildings with GPUs on order wait on grid connections, turbines, and transformers."
     },
-    "assessment": "Late build-out, spending past cash flow, and credit open only on strict terms. Capex still runs about $230B a quarter and nobody has cut: Oracle reaffirmed $90-95B on Dec 14 while burning $24.4B of free cash in one quarter. Suppliers are booked out (Micron HBM sold out for 2027). Neocloud money now comes ring-fenced (CoreWeave's contract-backed loan) or dilutive (equity with warrants), and NVIDIA's 10-Q flags partner funding delays. High-yield spreads 3.71%, 10-year 4.99%.",
+    "assessment": "Late build-out, spending past cash flow, credit open only on strict terms, and now a policy shock. Capex still runs about $233B a quarter and nobody has cut. Congress passed S.6088 (cap on China AI chip shipments, cloud-access licensing); Trump said Dec 27 he will let it become law unsigned. Chips fell ~4.5% on Dec 22 then half-recovered after the trade truce was extended to July 10. High-yield spreads 3.55%, 10-year 5.02%.",
     "signals": [
       {
         "name": "Capex guidance revisions",
         "status": "build",
-        "value": "Still rising, no cuts: Oracle reaffirmed FY27 capex of $90-95B on Dec 14 after a $30.8B quarter (10-Q). Q3 big-four capex ~$230B/quarter. Micron sold out of 2027 HBM; Broadcom guides AI chips to $26.0B",
+        "value": "Still rising, no cuts (quiet holiday week; no guidance changes). Oracle reaffirmed FY27 $90-95B on Dec 14. Latest big-five quarter ~$233B (SEC). New risk: S.6088 caps China chip shipments, but NVIDIA guidance already excluded China",
         "source": "orcl_2q27",
         "tier": 1
       },
@@ -1979,7 +2099,7 @@
       {
         "name": "Data center debt issuance",
         "status": "warn",
-        "value": "~$182B in 2025, nearly double 2024 (S&P). New: Bloomberg reports lenders pausing Asian data center loans tied to Chinese tenants after the Nov 16 chip rule (single source, see contested). Dec: the BIS rule text is confirmed (CRS, T1); SemiAnalysis puts delayed or cancelled AI cloud business above $12.58B (single source)",
+        "value": "~$182B in 2025, nearly double 2024 (S&P). New: Bloomberg reports lenders pausing Asian data center loans tied to Chinese tenants after the Nov 16 chip rule (single source, see contested). Dec: the BIS rule text is confirmed (CRS, T1); SemiAnalysis puts delayed or cancelled AI cloud business above $12.58B (single source). Dec 21: Blackstone closed ~$5B of AWS-leased JVs at a 7.0% cap rate (8-K, T1): buyers still pay up for hyperscaler-backed leases",
         "source": "sp_dc_2025",
         "tier": 2
       },
@@ -1993,14 +2113,14 @@
       {
         "name": "High-yield credit spreads",
         "status": "warn",
-        "value": "3.71% on 2026-12-17 (FRED), down 5bp from 3.76% but still above 3.50%",
+        "value": "3.55% on 2026-12-23 (FRED), down 16bp from 3.71%; just above the 3.50% line, so stays warn",
         "source": "fred_hy",
         "tier": 1
       },
       {
         "name": "10-year Treasury yield",
-        "status": "watch",
-        "value": "4.99% on 2026-12-17 (FRED), up 6bp from 4.93%, just under 5%",
+        "status": "warn",
+        "value": "5.02% on 2026-12-22 (FRED), up 3bp and back above 5%: the cost of long-dated data center financing rises",
         "source": "fred_dgs10",
         "tier": 1
       }
@@ -3128,6 +3248,76 @@
       ],
       "a": 0,
       "why": "Those are the models layer's own exit rules. Holding prices steady is a sign of pricing power; a revenue miss against plan is a warning, but only a down round or prices outrunning usage would trip the rule."
+    },
+    {
+      "id": "q75",
+      "layer": "chips",
+      "level": "Explain",
+      "q": "S.6088, passed by Congress in December 2026, caps China and Macau shipments of covered AI chips at 50% of US shipments of the same chip. Why did NVIDIA stock recover much of its Dec 22 drop within a day?",
+      "options": [
+        "NVIDIA's guidance already excluded China data center sales, so the cap hit sentiment more than near-term revenue, and the trade truce extension eased wider fears",
+        "Congress repealed the bill the next day",
+        "NVIDIA announced it would stop selling to US customers",
+        "The bill only applies to phones"
+      ],
+      "a": 0,
+      "why": "Markets price changes to expected cash flow. When the revenue at risk is already out of guidance, a headline shock tends to fade unless it spreads (to equipment makers, allies or retaliation)."
+    },
+    {
+      "id": "q76",
+      "layer": "capital",
+      "level": "Apply",
+      "q": "Blackstone's BXDC bought 75% of AWS-leased data centers at a 7.0% cap rate with a 12-year lease and 2.75% yearly rent bumps. What is the investor mainly underwriting?",
+      "options": [
+        "Amazon's credit and willingness to renew, more than the buildings themselves",
+        "The price of GPUs inside the buildings",
+        "Retail foot traffic",
+        "The success of one AI model"
+      ],
+      "a": 0,
+      "why": "A single-tenant, long-lease building behaves like a bond of the tenant. The main risks are renewal after year 12 and what the building is worth if the tenant leaves."
+    },
+    {
+      "id": "q77",
+      "layer": "chips",
+      "level": "Analyze",
+      "q": "Samsung and SK hynix reportedly stretched memory contracts from five to seven years. What does that suggest about where the supplier thinks the cycle is?",
+      "options": [
+        "They want guaranteed volume now, accepting less upside later, which suppliers do when they fear the boom will not last",
+        "They expect prices to rise forever",
+        "They are leaving the memory business",
+        "It has no meaning"
+      ],
+      "a": 0,
+      "why": "Locking in long contracts trades future pricing power for certainty. It is rational near a peak; it also shifts risk to buyers if demand falls."
+    },
+    {
+      "id": "q78",
+      "layer": "models",
+      "level": "Recall",
+      "q": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Dec 21, 2026. What happened to their API prices versus the prior versions?",
+      "options": [
+        "Unchanged ($4/$20 and $2/$10 per million tokens)",
+        "Cut by 90%",
+        "Doubled",
+        "They became free"
+      ],
+      "a": 0,
+      "why": "Better models at the same price mean the cost per unit of capability falls, but list prices are not collapsing. The models-layer exit rule watches prices falling faster than usage."
+    },
+    {
+      "id": "q79",
+      "layer": "capital",
+      "level": "Predict",
+      "q": "The 10-year Treasury yield rose back above 5% in late December 2026. Which AI-cake businesses feel this most directly?",
+      "options": [
+        "Leveraged builders and owners of long-lived assets (neoclouds, data center REITs, utilities) whose financing costs and valuations track long rates",
+        "Companies with no debt and short-lived assets",
+        "Consumers buying chatbot subscriptions",
+        "Chip designers with net cash"
+      ],
+      "a": 0,
+      "why": "Long-lived assets are valued by discounting distant cash flows. Higher long rates lower those values and raise refinancing costs for borrowers."
     }
   ]
 }
