@@ -11,6 +11,7 @@ Education only, not investment advice. Personal use.
 | Cake | Tap any layer or plate item. Follow-the-dollar split, current bottleneck. |
 | Briefing | The weekly briefing, newest first, with every past week one tap away. |
 | Layers | Full brief per layer: money model, chokepoints, bull and bear, US vs China, exit rules, and a card for every public player (revenue, how it makes money, AI exposure, link to Investing.com for price and chart). |
+| Market map | 34 sub-markets across the five layers: who leads (with share), who is taking share and who is losing it, public and private, with sources and a confidence label. Also shown on each layer page. |
 | Capital & Deals | Capex guidance, actual capex from SEC filings, deals, contested numbers, plate players, data centers. |
 | Watchlist | 85 public names tagged by layer, with multi-layer mixes. Tap any ticker anywhere for its company page. |
 | Company pages | How the company makes money, revenue by business segment, SEC financials (fiscal year and last 12 months), AI exposure, customers, what to watch, risks, sources, and a three-question knowledge check. |
@@ -32,6 +33,7 @@ data/holdings.json          EXAMPLE positions only
 data/companies.json         company profiles and segment revenue from annual reports
 data/fundamentals.json      SEC financials per company (Tier 1)
 data/live.json              Tier 1 numbers from the weekly pull (SEC EDGAR, FRED)
+data/market_map.json        leaders and share-takers per sub-market, with sources
 data/briefings.json         weekly briefings bundled for the site (built by scripts/build_briefings.py)
 data/snapshots/             one dated copy per weekly pull
 briefings/                  weekly one-page briefings

@@ -1,0 +1,2701 @@
+{
+  "as_of": "2026-12-28",
+  "note": "Leaders and share-takers in each sub-market of the cake, public and private. Built from 2025-2026 research under the site's trust stack; 'single-source' and 'qualitative' entries are provisional. Refreshed when new share data is published.",
+  "sources": {
+    "ene_powermag_gt": {
+      "title": "POWER Magazine: Ansaldo bets on US gas turbine market amid equipment crunch (Sep 1, 2026)",
+      "url": "https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/",
+      "tier": 3
+    },
+    "ene_qq_gt": {
+      "title": "Tencent News: Gas turbine shortage intensifies as giants race to expand capacity (Sep 2, 2026)",
+      "url": "https://news.qq.com/rain/a/20260902A0012N00",
+      "tier": 3
+    },
+    "ene_gev_q3": {
+      "title": "Turbomachinery Magazine: GE Vernova Q3 2026 gas power backlog hits 122 GW; buys Trench (Oct 29, 2026)",
+      "url": "https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition",
+      "tier": 3
+    },
+    "ene_gev_q3_8k": {
+      "title": "GE Vernova: Form 8-K third quarter 2026 press release (Oct 28, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm",
+      "tier": 1
+    },
+    "ene_woodmac_gt": {
+      "title": "Power Engineering: Gas turbine prices climb 195% as supply crunch reshapes power development (Wood Mackenzie) (Apr 1, 2026)",
+      "url": "https://www.power-eng.com/gas/turbines/gas-turbine-prices-climb-195-as-supply-crunch-reshapes-power-development/",
+      "tier": 3
+    },
+    "ene_omterra": {
+      "title": "Turbomachinery Magazine: Siemens Energy becomes Omterra; SGT gas turbines renamed OGT (Dec 3, 2026)",
+      "url": "https://www.turbomachinerymag.com/view/siemens-energy-becomes-omterra-sgt-gas-turbines-renamed-ogt",
+      "tier": 3
+    },
+    "ene_delloro_dcpi": {
+      "title": "Dell'Oro Group: Data center physical infrastructure market 3Q 2026 grows 39% to $17.5B (Dec 17, 2026)",
+      "url": "https://www.delloro.com/newsroom/data-center-physical-infrastructure-market-3q-2026/",
+      "tier": 2
+    },
+    "ene_eaton_q3": {
+      "title": "Benzinga (via Webull): Eaton Q3 2026 earnings call transcript (Nov 3, 2026)",
+      "url": "https://www.webull.com/news/15860963807028224",
+      "tier": 3
+    },
+    "ene_schneider_q3": {
+      "title": "Utility Dive: Schneider Electric Q3 2026 data center demand (Oct 19, 2026)",
+      "url": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/",
+      "tier": 3
+    },
+    "ene_hitachi_toyo": {
+      "title": "Toyo Keizai: Hitachi's cash cow - the power business driving the group (Mar 16, 2026)",
+      "url": "https://toyokeizai.net/articles/-/937543",
+      "tier": 3
+    },
+    "ene_greentech_tx": {
+      "title": "GreentechLead: Transformer orders in 2026 - GE Vernova, Hitachi Energy and HD Hyundai Electric (Oct 14, 2026)",
+      "url": "https://greentechlead.com/power/transformer-orders-in-2026-ge-vernova-hitachi-energy-and-hd-hyundai-electric-capture-power-demand-55939",
+      "tier": 3
+    },
+    "ene_carnegie_nuc": {
+      "title": "Carnegie Endowment: Beyond the hype - assessing hyperscaler nuclear commitments (Jun 2, 2026)",
+      "url": "https://carnegieendowment.org/research/2026/06/beyond-the-hype-assessing-hyperscaler-nuclear-commitments-against-us-energy-realities",
+      "tier": 3
+    },
+    "ene_nnn_deals": {
+      "title": "Nuclear News Network: Nuclear power for data centers explained - every deal tracked (Oct 1, 2026)",
+      "url": "https://www.nuclearnewsnetwork.com/news/nuclear-power-data-centers-explained",
+      "tier": 3
+    },
+    "ene_powereng_uprate": {
+      "title": "Power Engineering: Constellation, Vistra uprate deals signal fastest path to new nuclear megawatts (Oct 7, 2026)",
+      "url": "https://www.power-eng.com/?p=136970",
+      "tier": 3
+    },
+    "ene_futurum_ceg": {
+      "title": "Futurum: Constellation's nuclear PPAs make it the grid backbone for AI (Nov 11, 2026)",
+      "url": "https://futurumgroup.com/insights/constellations-nuclear-ppas-make-it-the-grid-backbone-for-ai/",
+      "tier": 3
+    },
+    "ene_vistra_bv": {
+      "title": "Vistra: Vistra, Amazon and X-energy partner to advance 1-GW advanced nuclear project in PJM (Dec 21, 2026)",
+      "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+      "tier": 1
+    },
+    "ene_ans_comanche": {
+      "title": "ANS Nuclear Newswire: Texas commission approves Comanche Peak-Amazon agreement (Dec 18, 2026)",
+      "url": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
+      "tier": 3
+    },
+    "ene_dcd_meta_nuc": {
+      "title": "DatacenterDynamics: Meta secures up to 6.6GW of nuclear power from TerraPower, Oklo and Vistra (Jan 9, 2026)",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-secures-up-to-66gw-of-nuclear-power-from-terrapower-oklo-and-vistra/",
+      "tier": 3
+    },
+    "ene_dcd_duane": {
+      "title": "DatacenterDynamics: Google signs deal with NextEra to restart 615MW Duane Arnold (Oct 28, 2025)",
+      "url": "https://www.datacenterdynamics.com/en/news/google-signs-power-deal-with-nextenergy-to-restart-iowas-615mw-duane-arnold-nuclear-plant-for-ai-data-centers/",
+      "tier": 3
+    },
+    "ene_semi_btm": {
+      "title": "SemiAnalysis: What is so hard about behind-the-meter? (Sep 10, 2026)",
+      "url": "https://newsletter.semianalysis.com/p/what-is-so-hard-about-behind-the",
+      "tier": 3
+    },
+    "ene_bloom_q3": {
+      "title": "Bloom Energy: Form 8-K Q3 2026 financial results (Oct 22, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm",
+      "tier": 1
+    },
+    "ene_cat_q3": {
+      "title": "Turbomachinery Magazine: Caterpillar Q3 2026 record $78B backlog, power generation up 30% (Nov 16, 2026)",
+      "url": "https://www.turbomachinerymag.com/view/caterpillar-q3-2026-record-78-billion-backlog-power-generation-turbines",
+      "tier": 3
+    },
+    "ene_latitude_util": {
+      "title": "Latitude Media: Not all data center commitments are created equal (Jefferies data) (Apr 2, 2026)",
+      "url": "https://www.latitudemedia.com/news/not-all-data-center-commitments-are-created-equal/",
+      "tier": 3
+    },
+    "ene_dcd_dominion": {
+      "title": "DatacenterDynamics: Dominion adds more than 5GW of contracted data center load (Aug 3, 2026)",
+      "url": "https://www.datacenterdynamics.com/en/news/dominion-energy-adds-more-than-5gw-of-contracted-data-center-load-to-its-pipeline/",
+      "tier": 3
+    },
+    "ene_baxtel_dominion": {
+      "title": "Baxtel: Dominion Energy reports 54.9GW data center pipeline, up 13% since December (Nov 3, 2026)",
+      "url": "https://baxtel.com/posts/dominion-energy-reports-54-9gw-data-center-pipeline-up-13-since-december",
+      "tier": 3
+    },
+    "ene_pulse_aep": {
+      "title": "Pulse (citing Utility Dive): AEP contracted large-load pipeline doubles to 56 GW (Feb 13, 2026)",
+      "url": "https://www.pulse.bot/energy/news/aep-contracted-large-load-pipeline-doubles-to-56-gw-c952fbcc-3cab-4dee-bf53-23fca1c712d6",
+      "tier": 3
+    },
+    "ene_oncor_q3": {
+      "title": "Oncor: Oncor reports third quarter 2026 results (Nov 5, 2026)",
+      "url": "https://finviz.com/news/416930/oncor-reports-third-quarter-2026-results",
+      "tier": 1
+    },
+    "chi_nvda_q3fy27": {
+      "title": "Jon Peddie Research: Nvidia third-quarter revenue doubles to $115.8 billion (Nov 18, 2026)",
+      "url": "https://www.jonpeddie.com/news/nvidia-third-quarter-revenue-doubles-to-115-8-billion/",
+      "tier": 3
+    },
+    "chi_amd_q3_26": {
+      "title": "DQIndia: AMD's AI data-centre revenue nearly doubles to $8.5 billion (Nov 4, 2026)",
+      "url": "https://www.dqindia.com/news/amd-ai-data-centre-revenue-nearly-doubles-q3-2026-12782534",
+      "tier": 3
+    },
+    "chi_trendforce_aiserver_26": {
+      "title": "TrendForce: Global AI server shipments forecast to grow over 28% YoY in 2026, with rising share of ASIC-based systems (Jan 20, 2026)",
+      "url": "https://www.trendforce.com/presscenter/news/20260120-12887.html",
+      "tier": 2
+    },
+    "chi_cerebras_ipo": {
+      "title": "TechCrunch: Cerebras raises $5.5B, kicking off 2026's IPO season with a bang (May 14, 2026)",
+      "url": "https://techcrunch.com/2026/05/14/cerebras-raises-5-5b-kicking-off-2026s-ipo-season-with-a-bang",
+      "tier": 3
+    },
+    "chi_toms_asic_may26": {
+      "title": "Tom's Hardware: The custom AI ASIC state of play (May 2026) — Broadcom deals, Google TPUs, Meta MTIA & beyond (May 21, 2026)",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia?type=AI",
+      "tier": 3
+    },
+    "chi_counterpoint_asic": {
+      "title": "Counterpoint Research: AI Server Compute ASIC Shipments to Triple by 2027 (Jan 26, 2026)",
+      "url": "https://counterpointresearch.com/en/insights/AI-Server-Compute-ASIC-Shipments-to-Triple-by-2027",
+      "tier": 2
+    },
+    "chi_counterpoint_hbm_q3": {
+      "title": "Counterpoint Research: SK hynix Q3 HBM share 44%, down from 56% a year earlier (Dec 11, 2026)",
+      "url": "https://counterpointresearch.com/cn/insights/hbm-share-q3-2026",
+      "tier": 2
+    },
+    "chi_counterpoint_hbm_2027": {
+      "title": "Counterpoint Research: Samsung Electronics to lead 2027 HBM shipment share at 40%, ahead of SK hynix at 37% (Dec 21, 2026)",
+      "url": "https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead",
+      "tier": 2
+    },
+    "chi_trendforce_foundry_3q26": {
+      "title": "TrendForce: Global top ten foundry revenue rises 13.9% QoQ in 3Q26 (Dec 10, 2026)",
+      "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+      "tier": 2
+    },
+    "chi_counterpoint_foundry2_3q26": {
+      "title": "Counterpoint Research: Foundry 2.0 revenue reaches $109 billion in Q3 2026 as AI lifts the whole chain and TSMC captures most of the growth (Dec 23, 2026)",
+      "url": "https://counterpointresearch.com/en/insights/foundry-20-revenue-reaches-109-billion-in-as-ai-lifts-the-whole-chain-and-tsmc",
+      "tier": 2
+    },
+    "chi_trendforce_cowos_jun26": {
+      "title": "TrendForce: TSMC CoWoS supply-demand gap reportedly seen narrowing from 20% to 10% by end-2026 (Jun 15, 2026)",
+      "url": "https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026",
+      "tier": 2
+    },
+    "chi_trendforce_ase_jul26": {
+      "title": "TrendForce: ASE again raises 2026 capex to record US$10.5B, eyes 2x leading-edge advanced packaging revenue by 2027 (Jul 31, 2026)",
+      "url": "https://www.trendforce.com/news/2026/07/31/news-ase-again-raises-2026-capex-to-record-us10-5b-eyes-2x-leading-edge-advanced-packaging-revenue-by-2027/",
+      "tier": 2
+    },
+    "chi_techinsights_wfe_2025": {
+      "title": "TechInsights: Top IC manufacturing equipment suppliers in 2025 — market share, rankings and growth drivers (Jul 17, 2026)",
+      "url": "https://techinsights.com/blog/top-ic-manufacturing-equipment-suppliers-2025",
+      "tier": 3
+    },
+    "chi_trendforce_naura_feb26": {
+      "title": "TrendForce (citing Nikkei): Three Chinese chip toolmakers reportedly enter global top 20 as Naura rises to fifth by sales (Feb 2, 2026)",
+      "url": "https://www.trendforce.com/news/2026/02/02/news-three-chinese-chip-toolmakers-reportedly-enter-global-top-20-as-naura-rises-to-fifth-by-sales/",
+      "tier": 2
+    },
+    "chi_toms_china_tools_apr26": {
+      "title": "Tom's Hardware: Chinese chip tool makers posted record 2025 revenues while margins slipped (Apr 20, 2026)",
+      "url": "https://www.tomshardware.com/tech-industry/chinese-chip-tool-makers-posted-record-2025-revenues-while-margins-slipped",
+      "tier": 3
+    },
+    "chi_idc_ethernet_3q26": {
+      "title": "IDC: Ethernet switch market surges 51.4% to $22.3B in 3Q26 as AI infrastructure demand drives record datacenter spending (Dec 10, 2026)",
+      "url": "https://www.idc.com/resource-center/blog/ethernet-switch-market-surges-51-4-to-22-3b-in-3q26-as-ai-infrastructure-demand-drives-record-datacenter-spending/",
+      "tier": 2
+    },
+    "chi_delloro_backend_2q26": {
+      "title": "Dell'Oro Group: AI back-end networks switch sales surpass front-end networks for the first time in 2Q2026 (Sep 3, 2026)",
+      "url": "https://www.delloro.com/news/ai-back-end-networks-switch-sales-surpass-front-end-networks-for-the-first-time-in-2q2026/",
+      "tier": 2
+    },
+    "chi_comsoc_lightcounting_oct26": {
+      "title": "IEEE ComSoc Techblog: LightCounting — optical transceiver sales surge (Oct 2, 2026)",
+      "url": "https://techblog.comsoc.org/2026/10/02/light-counting-optical-transceiver-sales-surge-ieee-802-3-and-itu-t-optical-transport-standards-explained-uec-addendum/",
+      "tier": 3
+    },
+    "chi_pandaily_optics_aug26": {
+      "title": "Pandaily: China's optical module supply chain and the AI data center (Aug 21, 2026)",
+      "url": "https://pandaily.com/china-optical-module-supply-chain-ai-data-center-aug2026",
+      "tier": 3
+    },
+    "chi_photoncap_optics_apr26": {
+      "title": "PhotonCap: Chinese optical modules own 7 of the top 10 seats (Apr 18, 2026)",
+      "url": "https://photoncap.net/p/chinese-optical-modules-own-7-of",
+      "tier": 3
+    },
+    "chi_technode_idc_china_oct26": {
+      "title": "TechNode (citing IDC via Reuters): Nvidia's China AI chip share falls to 34% as Huawei reaches 28% (Oct 14, 2026)",
+      "url": "https://technode.com/2026-10-14/nvidias-china-ai-chip-share-falls-to-34-as-huawei-reaches-28/",
+      "tier": 3
+    },
+    "chi_scmp_trendforce_china_jun26": {
+      "title": "SCMP (citing TrendForce): Huawei and Cambricon lead China's AI server chip surge, piling pressure on Nvidia (Jun 25, 2026)",
+      "url": "https://www.scmp.com/tech/article/3358322/huawei-and-cambricon-lead-chinas-ai-server-chip-surge-piling-pressure-nvidia",
+      "tier": 2
+    },
+    "chi_sse_moorethreads_aug26": {
+      "title": "Global Times via SSE: Moore Threads posts 147.42% growth in H1 revenue (Aug 11, 2026)",
+      "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828576.shtml",
+      "tier": 3
+    },
+    "inf_synergy_cloud_q3_26": {
+      "title": "TechInsights/Synergy Research: Cloud Infrastructure Services Market - Q3 2026 Update (Oct 30, 2026)",
+      "url": "https://www.techinsights.com/node/61958",
+      "tier": 2
+    },
+    "inf_dck_cloud_q3_26": {
+      "title": "Data Center Knowledge: Cloud Revenue Hits $168B as AI Capacity Expands (Nov 3, 2026)",
+      "url": "https://datacenterknowledge.com/cloud/cloud-revenue-hits-168b-as-ai-capacity-expands",
+      "tier": 3
+    },
+    "inf_techtarget_cloud_q3_25": {
+      "title": "TechTarget: The big three grab two-thirds of $107B cloud market in Q3 [2025, Synergy data] (Nov 20, 2025)",
+      "url": "https://www.techtarget.com/searchcloudcomputing/news/366634757/The-big-three-grab-two-thirds-of-107B-cloud-market-in-Q3",
+      "tier": 3
+    },
+    "inf_aws_q3_26": {
+      "title": "Constellation Research: AWS Q3 revenue growth surges 39%, capex stings Amazon's cash flow (Oct 29, 2026)",
+      "url": "https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow",
+      "tier": 3
+    },
+    "inf_oracle_q2_fy27": {
+      "title": "StockAnalysis: Oracle revenue grows 38% to $22.1B, backlog slips from $664B to $638B (Dec 14, 2026)",
+      "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
+      "tier": 3
+    },
+    "inf_coreweave_q3_26": {
+      "title": "Pulse 2.0: CoreWeave Record Q3 Revenue Reaches $3.66 Billion As Backlog Grows To $132.5 Billion (Nov 11, 2026)",
+      "url": "https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/",
+      "tier": 3
+    },
+    "inf_nebius_q3_26": {
+      "title": "StockAnalysis: Nebius beats Q3 revenue estimates, shares fall as data center delays weigh on 2026 outlook (Nov 12, 2026)",
+      "url": "https://stockanalysis.com/news/nebius-q3-2026-earnings/",
+      "tier": 3
+    },
+    "inf_synergy_neocloud_apr26": {
+      "title": "Synergy Research: Neocloud Market Forecast to Approach $400B by 2031 (Apr 2, 2026)",
+      "url": "https://srgresearch.com/articles/neocloud-market-forecast-to-approach-400b-by-2031-driven-by-surging-ai-infrastructure-demand",
+      "tier": 2
+    },
+    "inf_lightwave_coloc_q3_26": {
+      "title": "Lightwave: Equinix, Digital Realty ride the hyperscaler colocation demand wave [Synergy Q3 2026] (Dec 22, 2026)",
+      "url": "https://www.lightwaveonline.com/home/news/55426855/equinix-digital-realty-ride-the-hyperscaler-colocation-demand-wave",
+      "tier": 3
+    },
+    "inf_dcd_coloc_q3_26": {
+      "title": "DatacenterDynamics: Global colocation revenues surpass $20bn in Q3 2026 [Synergy] (Dec 11, 2026)",
+      "url": "https://datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026",
+      "tier": 3
+    },
+    "inf_synergy_capacity_apr26": {
+      "title": "Synergy Research: Hyperscale Operators to Account for 67% of all Data Center Capacity by 2031 (Apr 7, 2026)",
+      "url": "https://www.srgresearch.com/articles/hyperscale-operators-to-account-for-67-of-all-data-center-capacity-by-2031",
+      "tier": 2
+    },
+    "inf_riot_anthropic_nov26": {
+      "title": "AI Weekly: Riot Platforms names Anthropic as $28B Corsicana tenant [from Riot Q3 10-Q] (Nov 12, 2026)",
+      "url": "https://aiweekly.co/alerts/riot-platforms-names-anthropic-as-28b-corsicana-tenant",
+      "tier": 3
+    },
+    "inf_idc_servers_q3_26": {
+      "title": "TechPowerUp: Server Revenue Nearly Doubles to a Record USD 227.6 Billion in Q3 2026 [IDC] (Dec 14, 2026)",
+      "url": "https://www.techpowerup.com/355819/server-revenue-nearly-doubles-to-a-record-usd-227-6-billion-in-q3-2026",
+      "tier": 3
+    },
+    "inf_dell_q3_fy27": {
+      "title": "Analytics India Magazine: Dell lifts FY27 outlook for third time as AI server backlog hits $132 billion (Nov 25, 2026)",
+      "url": "https://analyticsindiamag.com/ai-news/dell-lifts-fy27-outlook-for-third-time-as-ai-server-backlog-hits-132-billion",
+      "tier": 3
+    },
+    "inf_foxconn_q3_26": {
+      "title": "Focus Taiwan (CNA): Hon Hai Q3 2026 net profit up 34% (Nov 12, 2026)",
+      "url": "https://focustaiwan.tw/business/202611120018",
+      "tier": 3
+    },
+    "inf_wiwynn_q3_26": {
+      "title": "Futurum: Wiwynn's Record Q3 Confirms AI Infrastructure Is a Supercycle (Nov 11, 2026)",
+      "url": "https://futurumgroup.com/insights/wiwynns-record-q3-confirms-ai-infrastructure-is-a-supercycle/",
+      "tier": 3
+    },
+    "inf_delloro_dcpi_q3_26": {
+      "title": "Dell'Oro Group: Data Center Physical Infrastructure Market 3Q 2026 (Dec 17, 2026)",
+      "url": "https://www.delloro.com/newsroom/data-center-physical-infrastructure-market-3q-2026/",
+      "tier": 2
+    },
+    "inf_lightwave_delloro_jul25": {
+      "title": "Lightwave: Schneider Electric and Vertiv dominate the data center physical infrastructure market [Dell'Oro] (Jul 8, 2025)",
+      "url": "https://www.lightwaveonline.com/home/article/55301804/schneider-electric-and-vertiv-dominate-the-data-center-physical-infrastructure-market",
+      "tier": 3
+    },
+    "inf_vertiv_q3_26": {
+      "title": "Vertiv (PR Newswire via Finviz): Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% (Oct 28, 2026)",
+      "url": "https://finviz.com/news/409734/vertiv-reports-strong-third-quarter-2026-with-net-sales-growth-of-61-organic-orders-growth-over-100-and-diluted-eps-growth-of-91-adjusted-diluted-eps-growth-of-78-raises-full-year-2026-guidance-across-all-key-metrics",
+      "tier": 1
+    },
+    "inf_schneider_q3_26": {
+      "title": "Utility Dive: Schneider Electric data center earnings Q3 2026 (Oct 19, 2026)",
+      "url": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/",
+      "tier": 3
+    },
+    "inf_capex_q3_26": {
+      "title": "Datacentres.com: Hyperscalers hold 2026 capex plans after Q3 2026 earnings (Oct 2026)",
+      "url": "https://www.datacentres.com/news/hyperscaler-capex-guidance-q3-2026-earnings",
+      "tier": 3
+    },
+    "inf_alphabet_8k_jun26": {
+      "title": "Alphabet Inc.: Form 8-K Exhibit 99.1 (Jun 1, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000119312526257724/d83560dex991.htm",
+      "tier": 1
+    },
+    "inf_toms_capex_apr26": {
+      "title": "Tom's Hardware: Big Tech's AI spending plans reach $725 billion (Apr 30, 2026)",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion",
+      "tier": 3
+    },
+    "mod_menlo2026": {
+      "title": "Menlo Ventures: State of Generative AI in the Enterprise 2026 report (Nov 3, 2026)",
+      "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf",
+      "tier": 2
+    },
+    "mod_hpcwire_menlo": {
+      "title": "HPCwire/AIwire: Menlo Ventures: Enterprise AI spending hits $177B, up 5.4x in one year as agents take over (Nov 3, 2026)",
+      "url": "https://www.hpcwire.com/aiwire/2026/11/03/menlo-venturest-enterprise-ai-spending-hits-177b-up-5-4x-in-one-year-as-agents-take-over/",
+      "tier": 3
+    },
+    "mod_openrouter_soai": {
+      "title": "OpenRouter: State of AI 2026, a study of 3.1 quadrillion tokens (Dec 2026, data through Nov 30, 2026)",
+      "url": "https://openrouter.ai/zh-CN/state-of-ai",
+      "tier": 3
+    },
+    "mod_officechai_sw_nov": {
+      "title": "OfficeChai: Claude takes share from both ChatGPT and Gemini in generative AI traffic in November 2026, Similarweb data (Dec 10, 2026)",
+      "url": "https://officechai.com/ai/claude-takes-share-from-both-chatgpt-and-gemini-in-generative-ai-traffic-in-november-2026-similarweb-data/",
+      "tier": 3
+    },
+    "mod_cryptobriefing_sw": {
+      "title": "Crypto Briefing: ChatGPT's share of generative AI web traffic slips to 56%, down from 66% (Dec 15, 2026)",
+      "url": "https://cryptobriefing.com/chatgpt-generative-ai-web-traffic-share-56/",
+      "tier": 3
+    },
+    "mod_sej_sw_jan": {
+      "title": "Search Engine Journal: Google Gemini gains share as ChatGPT declines in Similarweb data (Jan 8, 2026)",
+      "url": "https://www.searchenginejournal.com/google-gemini-gains-share-as-chatgpt-declines-in-similarweb-data/564690/",
+      "tier": 3
+    },
+    "mod_komo_users": {
+      "title": "KOMO News: Google Gemini passes 1 billion monthly users as ChatGPT reaches 1 billion weekly users (Aug 11, 2026)",
+      "url": "https://komonews.com/news/nation-world/google-gemini-passes-1-billion-monthly-users-as-chatgpt-reaches-1-billion-weekly-users",
+      "tier": 3
+    },
+    "mod_equalocean_hf": {
+      "title": "EqualOcean: Chinese models account for 41% of Hugging Face downloads, overtaking US (Jul 31, 2026), citing Hugging Face Spring 2026 open-source report",
+      "url": "https://equalocean.com/news/2026073122070-chinese-models-account-41-hugging-face-downloads-overtaking-us/amp",
+      "tier": 3
+    },
+    "mod_interconnects_open": {
+      "title": "Interconnects (Nathan Lambert): 8 plots that explain the state of open models (Jan 7, 2026)",
+      "url": "https://www.interconnects.ai/p/8-plots-that-explain-the-state-of",
+      "tier": 3
+    },
+    "mod_technode_qm_h1": {
+      "title": "TechNode: QuestMobile: China's AI-native apps reach 499 million monthly active users (Jul 14, 2026)",
+      "url": "https://technode.com/2026/07/14/questmobile-chinas-ai-native-apps-reach-499-million-monthly-active-users/",
+      "tier": 3
+    },
+    "mod_fwmba_qm_q3": {
+      "title": "FourWeekMBA: ByteDance's Doubao hits 419M users; daily base 6x Qwen's (Nov 2026), citing QuestMobile Sep 2026 ranking",
+      "url": "https://fourweekmba.com/ai-bytedances-doubao-hits-419m-users-daily-base-6x-qwens/",
+      "tier": 3
+    },
+    "mod_36kr_qm_q3": {
+      "title": "36Kr Europe: QuestMobile Q3 2026 China AI app market report, AI-native apps 546M MAU (Nov 3, 2026)",
+      "url": "https://eu.36kr.com/en/p/4053377095390343",
+      "tier": 3
+    },
+    "mod_scmp_hk_ipos": {
+      "title": "SCMP: MiniMax and Zhipu's stellar Hong Kong IPOs supercharge China's AI ambitions (Jan 9, 2026)",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3339301/minimax-and-zhipus-stellar-hong-kong-ipos-supercharge-chinas-ai-ambitions",
+      "tier": 2
+    },
+    "mod_decoder_s1": {
+      "title": "The Decoder: Anthropic opens its books for Wall Street showing record revenue and mounting obligations (Oct 26, 2026)",
+      "url": "https://the-decoder.com/anthropic-opens-its-books-for-wall-street-showing-record-revenue-and-mounting-obligations/",
+      "tier": 3
+    },
+    "mod_aljazeera_ipo": {
+      "title": "Al Jazeera: Anthropic starts trading in the US after blockbuster IPO (Nov 19, 2026)",
+      "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo",
+      "tier": 3
+    },
+    "mod_axios_anthropic_rr": {
+      "title": "Axios: Anthropic's revenue run rate reportedly surpasses $65 billion pre-IPO (Aug 17, 2026)",
+      "url": "https://axios.com/2026/08/17/anthropic-revenue-run-rate-ipo-openai",
+      "tier": 3
+    },
+    "mod_bloomberglaw_openai": {
+      "title": "Bloomberg Law (citing FT): OpenAI's revenue run rate nears $50 billion, less than reported (Oct 8, 2026)",
+      "url": "https://news.bloomberglaw.com/states-of-play/openais-annualized-revenue-nears-50-billion-ft-says",
+      "tier": 2
+    },
+    "mod_axios_openai_70": {
+      "title": "Axios: Scoop: OpenAI's annual recurring revenue nears $70B (Sep 29, 2026)",
+      "url": "https://axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b",
+      "tier": 3
+    },
+    "mod_sacra_xai": {
+      "title": "Sacra: Why SpaceX acquired xAI (Feb 3, 2026)",
+      "url": "https://sacra.com/research/why-spacex-acquired-xai/",
+      "tier": 3
+    },
+    "app_menlo2026": {
+      "title": "Menlo Ventures: 2026: The State of Enterprise AI (Nov 3, 2026)",
+      "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+      "tier": 2
+    },
+    "app_jetbrains2026": {
+      "title": "JetBrains Research: AI coding agent adoption 2026, Developer Ecosystem Survey (Aug 18, 2026)",
+      "url": "https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/",
+      "tier": 3
+    },
+    "app_tc_cursor": {
+      "title": "TechCrunch: SpaceX to acquire Cursor for $60B in stock days after blockbuster IPO (Jun 16, 2026)",
+      "url": "https://techcrunch.com/2026/06/16/spacex-to-acquire-cursor-for-60b-in-stock-days-after-blockbuster-ipo/",
+      "tier": 3
+    },
+    "app_tnw_cursor_close": {
+      "title": "The Next Web: SpaceX has closed its $60bn Cursor deal (Aug 14, 2026)",
+      "url": "https://thenextweb.com/news/spacex-cursor-acquisition-completed-gpu-fleet",
+      "tier": 3
+    },
+    "app_bbg_cursor_close": {
+      "title": "Bloomberg: SpaceX Completes Its $60 Billion Cursor Acquisition (Aug 14, 2026)",
+      "url": "https://news.bloomberglaw.com/banking-law/spacex-completes-its-60-billion-cursor-acquisition",
+      "tier": 2
+    },
+    "app_msft_copilot_seats": {
+      "title": "UC Today: Microsoft 365 Copilot passes 30 million paid seats (Jul 30, 2026)",
+      "url": "https://www.uctoday.com/unified-communications/microsoft-365-copilot-passes-30-million-paid-seats-as-cloud-and-ai-growth-power-record-quarter",
+      "tier": 3
+    },
+    "app_crm_q3fy27": {
+      "title": "Salesforce: FY27 Q3 earnings release (Dec 2, 2026)",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+      "tier": 1
+    },
+    "app_similarweb_landscape": {
+      "title": "The Next Web: Similarweb 2026 generative AI landscape, AI search is fragmenting (Jul 31, 2026)",
+      "url": "https://thenextweb.com/news/similarweb-2026-generative-ai-landscape-ai-search-fragmentation",
+      "tier": 3
+    },
+    "app_decoder_traffic": {
+      "title": "The Decoder: ChatGPT claws back web traffic share to 55.5% (Similarweb data) (Sep 7, 2026)",
+      "url": "https://the-decoder.com/chatgpt-claws-back-web-traffic-share-to-55-5-percent-as-geminis-brief-comeback-fades/",
+      "tier": 3
+    },
+    "app_onelittleweb": {
+      "title": "SiliconANGLE: ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds (Dec 23, 2026)",
+      "url": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
+      "tier": 3
+    },
+    "app_tc_aioverviews": {
+      "title": "TechCrunch: Google's AI search is rapidly becoming the default, new data shows (Jul 27, 2026)",
+      "url": "https://techcrunch.com/2026/07/27/googles-ai-search-is-rapidly-becoming-the-default-new-data-shows/",
+      "tier": 3
+    },
+    "app_googl_q3": {
+      "title": "9to5Google: Alphabet Q3 2026 earnings (Oct 28, 2026)",
+      "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+      "tier": 3
+    },
+    "app_saastr_dbx": {
+      "title": "SaaStr: Databricks at $8B run-rate, 70% growth, $236B valuation, and Snowflake closing the gap (Dec 17, 2026)",
+      "url": "https://www.saastr.com/5-interesting-learnings-from-databricks-at-8-billion-in-run-rate-70-growth-a-236b-valuation-and-snowflake-closing-the-gap/",
+      "tier": 3
+    },
+    "app_pltr_q3": {
+      "title": "SiliconANGLE: Palantir beats Q3 forecasts as US commercial revenue overtakes government for first time (Nov 2, 2026)",
+      "url": "https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/",
+      "tier": 3
+    },
+    "app_magnific_video": {
+      "title": "Magnific/Freepik: One AI video model made 4 in 10 videos (Sep 20, 2026)",
+      "url": "https://www.magnific.com/blog/ai-video-models/",
+      "tier": 3
+    },
+    "app_scmp_kling": {
+      "title": "SCMP: Kuaishou beats estimates as Kling AI video generator's revenue jumps 300% (May 27, 2026)",
+      "url": "https://scmp.com/tech/article/3355027/kuaishou-beats-estimates-kling-ai-video-generators-revenue-jumps-300",
+      "tier": 3
+    },
+    "app_adbe_q4": {
+      "title": "Futurum: Adobe Q4 FY2026: AI adoption rises as monetization challenges persist (Dec 10, 2026)",
+      "url": "https://futurumgroup.com/insights/adobe-q4-fy-2026-ai-adoption-rises-as-monetization-challenges-persist/",
+      "tier": 3
+    },
+    "app_sierra_seriesf": {
+      "title": "Let's Data Science: Sierra raises $1.75B Series F at $30B valuation (Nov 23, 2026)",
+      "url": "https://letsdatascience.com/news/sierra-raises-175b-series-f-at-30b-valuation-83b0a54c",
+      "tier": 3
+    },
+    "app_crm_fin_close": {
+      "title": "Salesforce: Salesforce Completes Acquisition of Fin (formerly Intercom) (Sep 10, 2026)",
+      "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/",
+      "tier": 1
+    },
+    "app_dealroom_fin": {
+      "title": "Dealroom: Intercom wiped out $60M in revenue to rebuild around AI, and it's working (Mar 10, 2026)",
+      "url": "https://dealroom.co/news/126688-intercom-wiped-out-60m-in-revenue-to-rebuild-around-ai-and-it-s-working/",
+      "tier": 3
+    },
+    "app_waymo_yir": {
+      "title": "Waymo: 2026 year in review (Dec 22, 2026)",
+      "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+      "tier": 1
+    },
+    "app_axios_robotaxi": {
+      "title": "Axios: Robotaxi rankings show Waymo lead, China's rise (Jun 17, 2026)",
+      "url": "https://axios.com/2026/06/17/robotaxi-rankings-waymo-china",
+      "tier": 3
+    },
+    "app_equalocean_robotaxi": {
+      "title": "EqualOcean: Baidu's Apollo Go overtakes Waymo as Chinese robotaxi operators claim three of top five global spots (Jun 25, 2026)",
+      "url": "https://equalocean.com/news/2026062521966-baidus-apollo-go-overtakes-waymo-as-chinese-robotaxi-operators-claim-three-topWP29が自動運転",
+      "tier": 3
+    },
+    "app_bidu_q3": {
+      "title": "Baidu: Baidu Announces Third Quarter 2026 Results (Nov 16, 2026)",
+      "url": "https://prnewswire.com/news-releases/baidu-announces-third-quarter-2026-results-302940183.html",
+      "tier": 1
+    },
+    "app_tsla_sa": {
+      "title": "GCN: Tesla launches unsupervised robotaxi service in San Antonio, its 8th city (Nov 12, 2026)",
+      "url": "https://gcn.com/tesla-launches-unsupervised-robotaxi-service-san/23199/",
+      "tier": 3
+    }
+  },
+  "layers": {
+    "energy": [
+      {
+        "id": "gas-turbines",
+        "name": "Heavy-duty gas turbines",
+        "what": "Large gas turbines are the fastest way to add firm power for AI data centers, and the three big makers are sold out for years, so whoever has factory slots wins the build-out.",
+        "measure": "gas turbine backlog plus slot reservations (GW), plus Siemens Energy's self-reported share of >100 MW orders in one quarter",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "GE Vernova",
+            "ticker": "GEV",
+            "private": false,
+            "share": "#1 by backlog: 122 GW backlog + slot reservations",
+            "share_pct": null,
+            "note": "64 GW firm + 58 GW reservations at end Q3 2026; targets >=130 GW by year-end; Q3 orders included 55 heavy-duty and 57 aeroderivative units."
+          },
+          {
+            "name": "Siemens Energy (now branded Omterra)",
+            "ticker": "ENR.DE",
+            "private": false,
+            "share": "#2: ~95 GW backlog + reservations; says 42% of >100 MW market in fiscal Q3",
+            "share_pct": 42,
+            "note": "42% is company-reported for a single quarter (Apr-Jun 2026). Rebranded Omterra Dec 1, 2026; ticker unchanged for now."
+          },
+          {
+            "name": "Mitsubishi Heavy Industries (Mitsubishi Power)",
+            "ticker": "7011.T",
+            "private": false,
+            "share": "#3: 35 GW large-frame backlog (80 units)",
+            "share_pct": null,
+            "note": "Booked 4 GW in its Apr-Jun 2026 quarter; plans to double capacity by 2028."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Siemens Energy (Omterra)",
+            "ticker": "ENR.DE",
+            "private": false,
+            "why": "Booked 15 GW in its Apr-Jun 2026 quarter and claimed 42% of the >100 MW market, ahead of GE Vernova's 11 GW of new contracts in Jul-Sep."
+          },
+          {
+            "name": "Ansaldo Energia",
+            "ticker": null,
+            "private": true,
+            "why": "Small player pushing into the sold-out US market (e.g. 8-unit AE64.3A order, ~624 MW) while the big three have no slots before ~2030; no share figure available."
+          }
+        ],
+        "losing": [],
+        "confidence": "single-source",
+        "sources": [
+          "ene_powermag_gt",
+          "ene_qq_gt",
+          "ene_gev_q3",
+          "ene_gev_q3_8k",
+          "ene_woodmac_gt",
+          "ene_omterra"
+        ]
+      },
+      {
+        "id": "grid-equipment",
+        "name": "Grid and data center electrical equipment",
+        "what": "Transformers, switchgear, UPS and power distribution that connect AI data centers to the grid and feed the racks; lead times of years make this a key bottleneck.",
+        "measure": "qualitative (no public 2026 vendor share data found; full Dell'Oro/Omdia shares are paywalled); evidence is order growth",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Schneider Electric",
+            "ticker": "SU.PA",
+            "private": false,
+            "share": "top tier (qualitative)",
+            "share_pct": null,
+            "note": "Triple-digit data center demand growth again in Q3 2026; group organic growth 17%."
+          },
+          {
+            "name": "Eaton",
+            "ticker": "ETN",
+            "private": false,
+            "share": "top tier (qualitative)",
+            "share_pct": null,
+            "note": "Data center orders +101% (rolling 12 months), data center sales +65% in Q3 2026."
+          },
+          {
+            "name": "Hitachi Energy",
+            "ticker": "6501.T",
+            "private": false,
+            "share": "described as world's leading transformer maker (qualitative)",
+            "share_pct": null,
+            "note": "Unit of Hitachi; $47.6B backlog; #1 in HVDC; building a $528M Mississippi transformer plant."
+          },
+          {
+            "name": "Siemens Energy (Omterra) grid technologies",
+            "ticker": "ENR.DE",
+            "private": false,
+            "share": "major HV supplier (qualitative)",
+            "share_pct": null,
+            "note": "No vendor share found."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Eaton",
+            "ticker": "ETN",
+            "private": false,
+            "why": "Data center orders +101% and Americas electrical backlog +33% in Q3 2026; CEO says it is 'clearly gaining share' in Europe and Asia."
+          },
+          {
+            "name": "HD Hyundai Electric",
+            "ticker": "267260.KS",
+            "private": false,
+            "why": "Won a master supply deal worth up to KRW 1.12 trillion with an unnamed big tech company for US data center power equipment through 2028."
+          },
+          {
+            "name": "GE Vernova (Electrification)",
+            "ticker": "GEV",
+            "private": false,
+            "why": "Buying Trench Group (HV bushings, instrument transformers) for $9.0B, bringing ~$5B of backlog; closing expected late 2027."
+          }
+        ],
+        "losing": [],
+        "confidence": "qualitative",
+        "sources": [
+          "ene_delloro_dcpi",
+          "ene_eaton_q3",
+          "ene_schneider_q3",
+          "ene_hitachi_toyo",
+          "ene_greentech_tx",
+          "ene_gev_q3"
+        ]
+      },
+      {
+        "id": "clean-firm-ppas",
+        "name": "Nuclear power deals with hyperscalers (existing plants)",
+        "what": "Owners of existing nuclear plants sell 24/7 carbon-free power to Big Tech through long contracts, restarts and uprates, the fastest source of clean firm power for AI.",
+        "measure": "our tally of signed hyperscaler deals at existing US nuclear plants (GW; about 14.6 GW total), from company releases and deal trackers",
+        "as_of": "2026-12",
+        "leaders": [
+          {
+            "name": "Constellation Energy",
+            "ticker": "CEG",
+            "private": false,
+            "share": "~43% (~6.2 GW)",
+            "share_pct": 43,
+            "note": "Meta Clinton 1.12 GW, Microsoft Crane restart 0.84 GW, Google 3.59 GW (890 MW uprates + 2.7 GW existing load-following), Amazon Calvert Cliffs 0.69 GW."
+          },
+          {
+            "name": "Vistra",
+            "ticker": "VST",
+            "private": false,
+            "share": "~39% (~5.7 GW)",
+            "share_pct": 39,
+            "note": "Meta 2.6 GW (Jan 2026), Amazon Comanche Peak 1.2 GW (approved Dec 2026), Amazon Beaver Valley ~1.9 GW (Dec 21, 2026)."
+          },
+          {
+            "name": "Talen Energy",
+            "ticker": "TLN",
+            "private": false,
+            "share": "~13% (~1.9 GW)",
+            "share_pct": 13,
+            "note": "Amazon Susquehanna PPA up to 1.92 GW through 2042, delivering since Apr 2026."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Vistra",
+            "ticker": "VST",
+            "private": false,
+            "why": "Went from ~1.2 GW of hyperscaler nuclear contracts to ~5.7 GW in 2026 (Meta 2.6 GW in January, Amazon Beaver Valley ~1.9 GW in December), nearly matching Constellation."
+          },
+          {
+            "name": "Constellation Energy",
+            "ticker": "CEG",
+            "private": false,
+            "why": "Added Google's 3.59 GW deal (Oct 2026) and Amazon's 690 MW Calvert Cliffs PPA (Sep 2026) on top of its Meta and Microsoft deals."
+          },
+          {
+            "name": "NextEra Energy",
+            "ticker": "NEE",
+            "private": false,
+            "why": "Restarting the 615 MW Duane Arnold plant for Google under a 25-year PPA (DOE loan closed Sep 2026, target 2029); small but new entrant."
+          }
+        ],
+        "losing": [],
+        "confidence": "two-source",
+        "sources": [
+          "ene_carnegie_nuc",
+          "ene_nnn_deals",
+          "ene_powereng_uprate",
+          "ene_futurum_ceg",
+          "ene_vistra_bv",
+          "ene_ans_comanche",
+          "ene_dcd_meta_nuc",
+          "ene_dcd_duane"
+        ]
+      },
+      {
+        "id": "onsite-power",
+        "name": "On-site (behind-the-meter) power for data centers",
+        "what": "Power generated at the data center itself (engines, fuel cells, small turbines, batteries) so AI campuses can start years before a grid connection is ready.",
+        "measure": "share of behind-the-meter orders by technology/vendor (SemiAnalysis; ~75 GW firm orders); vendor growth from filings",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Caterpillar (incl. Solar Turbines)",
+            "ticker": "CAT",
+            "private": false,
+            "share": "leading recip engine + small turbine supplier (qualitative)",
+            "share_pct": null,
+            "note": "Power-generation sales +30% to $3.4B in Q3 2026; large recip output ~3x 2024; orders booked out to 2029-2030."
+          },
+          {
+            "name": "Bloom Energy",
+            "ticker": "BE",
+            "private": false,
+            "share": "~99% of fuel-cell bookings (~3.8 GW vs 0.03 GW for FuelCell Energy)",
+            "share_pct": 99,
+            "note": "Share is within fuel cells only, not all on-site power."
+          },
+          {
+            "name": "INNIO Jenbacher",
+            "ticker": null,
+            "private": true,
+            "share": "major recip engine supplier (qualitative)",
+            "share_pct": null,
+            "note": "OpenAI's Texas site uses 500+ J624 engines; plans to grow from 3.5 GW/yr (2025) to ~10 GW/yr by 2030."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Bloom Energy",
+            "ticker": "BE",
+            "private": false,
+            "why": "Q3 2026 revenue +138% to $1.24B and FY2026 guidance raised to ~122% growth; won deals such as Oracle's Project Jupiter (switched from turbines) and Nebius 328 MW."
+          },
+          {
+            "name": "Reciprocating engine makers (Caterpillar, INNIO, Wärtsilä, Cummins)",
+            "ticker": "CAT",
+            "private": false,
+            "why": "SemiAnalysis calls them the biggest winners: makers with multi-hundred-MW data center orders rose from 12 to 22 in a year, while big turbines are sold out past 2030."
+          },
+          {
+            "name": "VoltaGrid",
+            "ticker": null,
+            "private": true,
+            "why": "Energy-as-a-service provider that sells power rather than equipment, named by SemiAnalysis as a winner in behind-the-meter deployments (no share figure)."
+          }
+        ],
+        "losing": [
+          {
+            "name": "FuelCell Energy",
+            "ticker": "FCEL",
+            "private": false,
+            "why": "~0.03 GW of fuel-cell bookings vs ~3.8 GW for Bloom."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "ene_semi_btm",
+          "ene_bloom_q3",
+          "ene_cat_q3"
+        ]
+      },
+      {
+        "id": "advanced-nuclear",
+        "name": "Advanced nuclear / SMR developers",
+        "what": "Startups and reactor vendors building small modular and advanced reactors that hyperscalers back as long-term (2030s) firm clean power for AI.",
+        "measure": "announced hyperscaler-linked capacity (GW), mostly frameworks/options, not binding offtake; no new reactor delivers power before ~2030",
+        "as_of": "2026-12",
+        "leaders": [
+          {
+            "name": "X-energy",
+            "ticker": null,
+            "private": true,
+            "share": "largest pipeline: Amazon target >5 GW by 2039",
+            "share_pct": null,
+            "note": "Amazon-backed; Energy Northwest 320-960 MW; new 960 MW Xe-100 plant study at Vistra's Beaver Valley (Dec 2026)."
+          },
+          {
+            "name": "TerraPower",
+            "ticker": null,
+            "private": true,
+            "share": "up to 2.8 GW with Meta (8 Natrium units)",
+            "share_pct": null,
+            "note": "Framework signed Jan 2026; first units as early as 2032."
+          },
+          {
+            "name": "Oklo",
+            "ticker": "OKLO",
+            "private": false,
+            "share": "up to 1.2 GW with Meta (binding prepayment)",
+            "share_pct": null,
+            "note": "Pike County, Ohio campus; also non-binding 12 GW Switch framework."
+          },
+          {
+            "name": "Kairos Power",
+            "ticker": null,
+            "private": true,
+            "share": "up to 500 MW with Google",
+            "share_pct": null,
+            "note": "Hermes 2 (50 MW for Google via TVA) is the only new-build data-center reactor under construction (since Apr 2026)."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "X-energy",
+            "ticker": null,
+            "private": true,
+            "why": "Added a 960 MW, 12-unit Xe-100 project with Vistra and Amazon in Dec 2026 on top of its Amazon >5 GW program."
+          },
+          {
+            "name": "TerraPower",
+            "ticker": null,
+            "private": true,
+            "why": "Won Meta's 2.8 GW framework in Jan 2026, the largest single advanced-reactor deal with a hyperscaler."
+          },
+          {
+            "name": "Kairos Power",
+            "ticker": null,
+            "private": true,
+            "why": "First to move into construction for a data center buyer (Hermes 2 for Google, 2030 target)."
+          }
+        ],
+        "losing": [
+          {
+            "name": "NuScale Power",
+            "ticker": "SMR",
+            "private": false,
+            "why": "Its 1.85 GW Standard Power data center deal (2023) shows no visible progress per an Oct 2026 tracker, while rivals signed hyperscaler deals."
+          }
+        ],
+        "confidence": "qualitative",
+        "sources": [
+          "ene_carnegie_nuc",
+          "ene_nnn_deals",
+          "ene_dcd_meta_nuc",
+          "ene_vistra_bv"
+        ]
+      },
+      {
+        "id": "utilities-load",
+        "name": "US utilities with the biggest data center load",
+        "what": "Regulated utilities that must build the grid for AI data centers; signed large-load contracts drive their capital spending and earnings growth.",
+        "measure": "data center / large-load capacity each utility reports as contracted or in contracting stages (GW); definitions differ by utility",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "American Electric Power",
+            "ticker": "AEP",
+            "private": false,
+            "share": "~56 GW contracted large load by 2030",
+            "share_pct": null,
+            "note": "36 GW is in Texas (ERCOT), largely letters of intent rather than signed service agreements."
+          },
+          {
+            "name": "Dominion Energy",
+            "ticker": "D",
+            "private": false,
+            "share": "54.9 GW in contracting stages",
+            "share_pct": null,
+            "note": "12.2 GW signed service agreements, 9.8 GW construction letters, 32.8 GW detailed engineering (Virginia)."
+          },
+          {
+            "name": "Entergy",
+            "ticker": "ETR",
+            "private": false,
+            "share": "15.5 GW fully executed service agreements",
+            "share_pct": null,
+            "note": "Largest block of fully signed agreements in the Jefferies dataset."
+          },
+          {
+            "name": "Southern Company",
+            "ticker": "SO",
+            "private": false,
+            "share": "~10 GW contracted",
+            "share_pct": null,
+            "note": "Minimum 15-year terms with take-or-pay and collateral."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "American Electric Power",
+            "ticker": "AEP",
+            "private": false,
+            "why": "Contracted large load doubled from 28 GW to 56 GW in about four months (reported Feb 2026)."
+          },
+          {
+            "name": "Dominion Energy",
+            "ticker": "D",
+            "private": false,
+            "why": "Data center pipeline up 6.3 GW (13%) since end-2025 to 54.9 GW."
+          },
+          {
+            "name": "Oncor (Sempra)",
+            "ticker": "SRE",
+            "private": false,
+            "why": "About 293 GW of data center interconnection requests in its Texas queue at end Q3 2026; these are requests, not contracts."
+          }
+        ],
+        "losing": [],
+        "confidence": "single-source",
+        "sources": [
+          "ene_latitude_util",
+          "ene_pulse_aep",
+          "ene_dcd_dominion",
+          "ene_baxtel_dominion",
+          "ene_oncor_q3"
+        ]
+      }
+    ],
+    "chips": [
+      {
+        "id": "ai-accelerators",
+        "name": "Merchant AI accelerators (data center GPUs)",
+        "what": "Off-the-shelf chips (mostly GPUs) that train and run AI models; the single biggest line item in AI data center spending.",
+        "measure": "share of merchant data center AI accelerator revenue (qualitative; derived from company data center revenue)",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "NVIDIA",
+            "ticker": "NVDA",
+            "private": false,
+            "share": "#1, dominant (roughly 70-80%+ of AI accelerators by most estimates; no T2 share number found)",
+            "share_pct": null,
+            "note": "Data center revenue $107.6B in quarter ended Oct 25, 2026, up 110% YoY; about 93% of total sales."
+          },
+          {
+            "name": "AMD",
+            "ticker": "AMD",
+            "private": false,
+            "share": "#2 merchant GPU, distant",
+            "share_pct": null,
+            "note": "Q3 2026 data center segment revenue ~$8.5B (incl. EPYC CPUs), up ~97% YoY; Helios rack systems with Anthropic, Meta, Microsoft, OpenAI, Oracle."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "AMD",
+            "ticker": "AMD",
+            "private": false,
+            "why": "Data center revenue nearly doubled (+97% YoY to ~$8.5B in Q3 2026) as MI450/Helios ramped, but NVIDIA's data center revenue grew even faster (+110%), so AMD is gaining in absolute terms, not clearly in share."
+          },
+          {
+            "name": "Cerebras",
+            "ticker": "CBRS",
+            "private": false,
+            "why": "Wafer-scale inference chip maker IPO'd May 2026 raising ~$5.5B on a large OpenAI deal; a small but fast-growing inference alternative."
+          }
+        ],
+        "losing": [],
+        "confidence": "qualitative",
+        "sources": [
+          "chi_nvda_q3fy27",
+          "chi_amd_q3_26",
+          "chi_trendforce_aiserver_26",
+          "chi_cerebras_ipo"
+        ]
+      },
+      {
+        "id": "custom-asics",
+        "name": "Custom AI chips (ASICs / XPUs) for hyperscalers",
+        "what": "AI chips designed for one cloud giant (Google TPU, AWS Trainium, Meta MTIA, Microsoft Maia) with a chip-design partner, offering a cheaper alternative to NVIDIA GPUs.",
+        "measure": "share of custom AI ASIC design-partner market (Broadcom) and of AI server compute ASIC shipments (Google)",
+        "as_of": "2026-Q2",
+        "leaders": [
+          {
+            "name": "Broadcom",
+            "ticker": "AVGO",
+            "private": false,
+            "share": "#1 design partner; projected ~60% by 2027 (Counterpoint); Broadcom + Marvell ~95% combined (Tom's Hardware)",
+            "share_pct": 60,
+            "note": "Designs Google TPU and others; AI semiconductor revenue $8.4B in Q1 FY2026 (+106% YoY), $73B AI backlog."
+          },
+          {
+            "name": "Google (TPU)",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "#1 hyperscaler ASIC by shipments: 64% of AI server ASIC shipments in 2024, falling to ~52% by 2027 (Counterpoint)",
+            "share_pct": 64,
+            "note": "Now selling/renting TPUs externally (Anthropic up to 1M TPUs; Meta talks)."
+          },
+          {
+            "name": "AWS (Trainium)",
+            "ticker": "AMZN",
+            "private": false,
+            "share": "#2 hyperscaler ASIC: 36% of AI server ASIC shipments in 2024 (Counterpoint)",
+            "share_pct": 36,
+            "note": "More than 1M Trainium chips deployed (re:Invent 2025)."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Broadcom",
+            "ticker": "AVGO",
+            "private": false,
+            "why": "AI chip revenue doubled YoY (+106% to $8.4B in Q1 FY2026) and Counterpoint projects its design share rising to ~60% by 2027."
+          },
+          {
+            "name": "MediaTek",
+            "ticker": "2454.TW",
+            "private": false,
+            "why": "Won a Google TPU (v8x inference) design partnership, its entry into hyperscaler AI ASICs (Counterpoint, no share given)."
+          },
+          {
+            "name": "Alchip",
+            "ticker": "3661.TW",
+            "private": false,
+            "why": "Counterpoint says Alchip is set to regain position as AWS ASIC volumes ramp (no share number given)."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Marvell",
+            "ticker": "MRVL",
+            "private": false,
+            "why": "Counterpoint estimates Marvell's design-service share drops to ~8% by 2027 even as its shipments double, as Broadcom and others win more sockets."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "chi_counterpoint_asic",
+          "chi_toms_asic_may26",
+          "chi_trendforce_aiserver_26"
+        ]
+      },
+      {
+        "id": "hbm",
+        "name": "High-bandwidth memory (HBM)",
+        "what": "Stacked DRAM packaged next to every AI accelerator; memory bandwidth is often the limiting factor for AI chips.",
+        "measure": "share of HBM revenue (Q3 2026); 2026E shipment share as cross-check",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "SK hynix",
+            "ticker": "000660.KS",
+            "private": false,
+            "share": "44% of revenue (Q3 2026); 46% of 2026E shipments",
+            "share_pct": 44,
+            "note": "Still #1 but down from 56% a year earlier."
+          },
+          {
+            "name": "Samsung Electronics",
+            "ticker": "005930.KS",
+            "private": false,
+            "share": "35% of revenue (Q3 2026); 31% of 2026E shipments",
+            "share_pct": 35,
+            "note": "Up from 23% a year earlier; projected to lead 2027 shipments at 40%."
+          },
+          {
+            "name": "Micron",
+            "ticker": "MU",
+            "private": false,
+            "share": "21% of revenue (Q3 2026); 22% of 2026E shipments",
+            "share_pct": 21,
+            "note": "Flat YoY."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Samsung Electronics",
+            "ticker": "005930.KS",
+            "private": false,
+            "why": "HBM revenue share jumped 12 points YoY to 35% in Q3 2026 on HBM4 ramp; gap to SK hynix shrank from 33 to 9 points, and Counterpoint sees Samsung #1 in 2027 shipments (40% vs 37%)."
+          }
+        ],
+        "losing": [
+          {
+            "name": "SK hynix",
+            "ticker": "000660.KS",
+            "private": false,
+            "why": "Revenue share fell from 56% to 44% YoY (Q3 2026) as Samsung qualified HBM3E/HBM4; projected 37% of 2027 shipments."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "chi_counterpoint_hbm_q3",
+          "chi_counterpoint_hbm_2027"
+        ]
+      },
+      {
+        "id": "leading-edge-foundry",
+        "name": "Leading-edge foundry (3nm / 2nm)",
+        "what": "Contract chip factories that can make the most advanced transistors; virtually every AI accelerator is built on these nodes.",
+        "measure": "share of total foundry revenue (top-10 / pure-play); leading-edge share not separately published",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "TSMC",
+            "ticker": "TSM",
+            "private": false,
+            "share": "74% of top-10 foundry revenue (TrendForce); ~75% of pure-play (Counterpoint); near-monopoly at 3nm/2nm",
+            "share_pct": 74,
+            "note": "3Q26 revenue ~$46.7B, +16.2% QoQ, +41% YoY; N3 its largest node, N2 ramping with 2nm capacity to more than double in 2027."
+          },
+          {
+            "name": "Samsung Foundry",
+            "ticker": "005930.KS",
+            "private": false,
+            "share": "5.4% (#2)",
+            "share_pct": 5.4,
+            "note": "Growth from HBM4 base dies (4nm) and SF2 (2nm)."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "TSMC",
+            "ticker": "TSM",
+            "private": false,
+            "why": "Share expanded to a record 74% in 3Q26; revenue grew 16.2% QoQ vs 13.9% for the top-10 overall, taking most of the industry's growth."
+          },
+          {
+            "name": "Intel Foundry",
+            "ticker": "INTC",
+            "private": false,
+            "why": "External foundry revenue rose from $32M to $411M YoY in Q3 2026 (Counterpoint) — tiny base but the fastest-growing leading-edge alternative (18A, EMIB packaging)."
+          }
+        ],
+        "losing": [],
+        "confidence": "two-source",
+        "sources": [
+          "chi_trendforce_foundry_3q26",
+          "chi_counterpoint_foundry2_3q26"
+        ]
+      },
+      {
+        "id": "advanced-packaging",
+        "name": "Advanced packaging (CoWoS-class 2.5D/3D)",
+        "what": "Packaging that joins GPU dies and HBM stacks on one interposer; CoWoS capacity is the main bottleneck on how many AI chips can ship.",
+        "measure": "share of CoWoS-class wafer capacity (derived: TSMC 120-140k vs OSATs 50-60k wafers/month)",
+        "as_of": "2026",
+        "leaders": [
+          {
+            "name": "TSMC",
+            "ticker": "TSM",
+            "private": false,
+            "share": "~70% of CoWoS-class capacity (derived from TrendForce capacity figures)",
+            "share_pct": 70,
+            "note": "Record 120,000-140,000 wafers/month in 2026; industry total near 200,000."
+          },
+          {
+            "name": "ASE (incl. SPIL)",
+            "ticker": "ASX",
+            "private": false,
+            "share": "#1 OSAT in leading-edge packaging",
+            "share_pct": null,
+            "note": "LEAP (leading-edge advanced packaging) revenue already above $3.5B 2026 target; 2027 target raised to at least $7.5B."
+          },
+          {
+            "name": "Amkor",
+            "ticker": "AMKR",
+            "private": false,
+            "share": "#2 OSAT for 2.5D",
+            "share_pct": null,
+            "note": "Guides Q4 2026 computing revenue up 50%+ YoY on new 2.5D programs."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "ASE (incl. SPIL)",
+            "ticker": "ASX",
+            "private": false,
+            "why": "TSMC is outsourcing more CoWoS back-end work to SPIL/Amkor; ASE revenue +42% YoY in Q3 2026 vs +30% for the OSAT segment, and it plans to double LEAP revenue in 2027."
+          },
+          {
+            "name": "Amkor",
+            "ticker": "AMKR",
+            "private": false,
+            "why": "Picking up outsourced CoWoS and 2.5D programs; Q4 2026 computing revenue guided up more than 50% YoY."
+          }
+        ],
+        "losing": [],
+        "confidence": "single-source",
+        "sources": [
+          "chi_trendforce_cowos_jun26",
+          "chi_counterpoint_foundry2_3q26",
+          "chi_trendforce_ase_jul26"
+        ]
+      },
+      {
+        "id": "wafer-fab-equipment",
+        "name": "Wafer fab equipment (incl. EUV lithography)",
+        "what": "The machines that make chips (lithography, etch, deposition, inspection); every new AI fab starts as orders for these tools.",
+        "measure": "2025 revenue ranking of chip equipment suppliers (share % not published openly)",
+        "as_of": "2025",
+        "leaders": [
+          {
+            "name": "ASML",
+            "ticker": "ASML",
+            "private": false,
+            "share": "#1 ($27.5B 2025 revenue); sole EUV supplier",
+            "share_pct": null,
+            "note": "Total equipment market $136.2B in 2025 (+13%)."
+          },
+          {
+            "name": "Applied Materials",
+            "ticker": "AMAT",
+            "private": false,
+            "share": "#2",
+            "share_pct": null,
+            "note": "Deposition/etch leader."
+          },
+          {
+            "name": "Lam Research",
+            "ticker": "LRCX",
+            "private": false,
+            "share": "#3",
+            "share_pct": null,
+            "note": "Etch/deposition; HBM and gate-all-around beneficiary."
+          },
+          {
+            "name": "Tokyo Electron",
+            "ticker": "8035.T",
+            "private": false,
+            "share": "#4",
+            "share_pct": null,
+            "note": "KLA is #5 in TechInsights' ranking; Naura #5 in Nikkei's."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Naura Technology",
+            "ticker": "002371.SZ",
+            "private": false,
+            "why": "Rose from #8 in 2022 to #5 globally in 2025 by sales (Nikkei via TrendForce), with ~21% sales growth; Chinese tools went from ~25% to ~35% of equipment in Chinese fabs in 2025."
+          },
+          {
+            "name": "AMEC",
+            "ticker": "688012.SS",
+            "private": false,
+            "why": "2025 revenue up 36.6% to RMB 12.4B, ranked #13 globally, outgrowing the ~13% overall market."
+          }
+        ],
+        "losing": [],
+        "confidence": "qualitative",
+        "sources": [
+          "chi_techinsights_wfe_2025",
+          "chi_trendforce_naura_feb26",
+          "chi_toms_china_tools_apr26"
+        ]
+      },
+      {
+        "id": "ai-networking",
+        "name": "AI data center networking (switching)",
+        "what": "Switches that connect thousands of GPUs into one training/inference cluster; the network now sells more for AI back-end than for regular data center traffic.",
+        "measure": "share of data center Ethernet switch revenue (IDC 3Q26); AI back-end Ethernet ranking (Dell'Oro 2Q26)",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "NVIDIA (Spectrum-X / InfiniBand)",
+            "ticker": "NVDA",
+            "private": false,
+            "share": "20.3% of DC Ethernet switching (#1, IDC); #2 in AI back-end Ethernet (Dell'Oro)",
+            "share_pct": 20.3,
+            "note": "DC Ethernet revenue $3.1B, +203.5% YoY in 3Q26; also owns InfiniBand."
+          },
+          {
+            "name": "Arista Networks",
+            "ticker": "ANET",
+            "private": false,
+            "share": "18.5% of DC Ethernet switching (#2, IDC); #3 in AI back-end (Dell'Oro)",
+            "share_pct": 18.5,
+            "note": "Dell'Oro says Arista would be closer to the top if deferred AI revenue counted."
+          },
+          {
+            "name": "Cisco",
+            "ticker": "CSCO",
+            "private": false,
+            "share": "17.6% of DC Ethernet switching (#3, IDC)",
+            "share_pct": 17.6,
+            "note": "DC revenue $2.7B."
+          },
+          {
+            "name": "Celestica",
+            "ticker": "CLS",
+            "private": false,
+            "share": "#1 in AI back-end Ethernet switch sales (Dell'Oro, 2Q26)",
+            "share_pct": null,
+            "note": "White-box switches built for hyperscalers, typically on Broadcom silicon."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "NVIDIA (Spectrum-X)",
+            "ticker": "NVDA",
+            "private": false,
+            "why": "DC Ethernet switch revenue tripled (+203.5% YoY) to $3.1B in 3Q26 vs +73% for the market, making it #1 (IDC)."
+          },
+          {
+            "name": "Cisco",
+            "ticker": "CSCO",
+            "private": false,
+            "why": "Gained the most AI back-end Ethernet share of any vendor in 2Q26 (Dell'Oro)."
+          }
+        ],
+        "losing": [],
+        "confidence": "two-source",
+        "sources": [
+          "chi_idc_ethernet_3q26",
+          "chi_delloro_backend_2q26"
+        ]
+      },
+      {
+        "id": "optical-transceivers",
+        "name": "Optical transceivers (800G / 1.6T)",
+        "what": "Laser modules that carry data over fiber between GPU servers and switches; each AI GPU needs several, so volumes scale with clusters.",
+        "measure": "supplier ranking by optical module revenue (LightCounting ranking; % shares not published openly)",
+        "as_of": "2025",
+        "leaders": [
+          {
+            "name": "Innolight (Zhongji Innolight)",
+            "ticker": "300308.SZ",
+            "private": false,
+            "share": "#1 globally (LightCounting)",
+            "share_pct": null,
+            "note": "Q2 2026 revenue reported $3.3B, +192% YoY; Innolight + Eoptolink est. ~60% of NVIDIA's 800G volume (industry estimate)."
+          },
+          {
+            "name": "Eoptolink",
+            "ticker": "300502.SZ",
+            "private": false,
+            "share": "#2 globally (LightCounting)",
+            "share_pct": null,
+            "note": "Moved up from #3 in 2024."
+          },
+          {
+            "name": "Coherent",
+            "ticker": "COHR",
+            "private": false,
+            "share": "Top-3 non-Chinese module and laser supplier",
+            "share_pct": null,
+            "note": "Also supplies EML lasers and SiPh components."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Eoptolink",
+            "ticker": "300502.SZ",
+            "private": false,
+            "why": "Climbed to #2 in LightCounting's ranking (from #3 in 2024) with segment revenue up ~188% in 2025 and +109% YoY in Q2 2026."
+          },
+          {
+            "name": "Innolight (Zhongji Innolight)",
+            "ticker": "300308.SZ",
+            "private": false,
+            "why": "Q2 2026 revenue up 192% YoY vs LightCounting's ~120% market growth forecast for 2026, helped by 1.6T volume."
+          }
+        ],
+        "losing": [],
+        "confidence": "single-source",
+        "sources": [
+          "chi_pandaily_optics_aug26",
+          "chi_comsoc_lightcounting_oct26",
+          "chi_photoncap_optics_apr26"
+        ]
+      },
+      {
+        "id": "china-ai-chips",
+        "name": "China domestic AI accelerators",
+        "what": "Chinese-made AI chips filling the gap left by US export limits on NVIDIA; China is the second-largest AI compute market.",
+        "measure": "share of China data center AI accelerator shipments, 1H 2026 (IDC)",
+        "as_of": "2026-H1",
+        "leaders": [
+          {
+            "name": "NVIDIA",
+            "ticker": "NVDA",
+            "private": false,
+            "share": "34% (still #1 but falling)",
+            "share_pct": 34,
+            "note": "678,000 units, down 44% YoY."
+          },
+          {
+            "name": "Huawei (Ascend)",
+            "ticker": null,
+            "private": true,
+            "share": "28% (#2)",
+            "share_pct": 28,
+            "note": "572,000 units, up from 300,000+ a year earlier."
+          },
+          {
+            "name": "Alibaba T-Head",
+            "ticker": "BABA",
+            "private": false,
+            "share": "7%",
+            "share_pct": 7,
+            "note": "In-house chips."
+          },
+          {
+            "name": "Cambricon",
+            "ticker": "688256.SS",
+            "private": false,
+            "share": "5%",
+            "share_pct": 5,
+            "note": "Kunlunxin (Baidu) 4%, Hygon 3%."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Huawei (Ascend)",
+            "ticker": null,
+            "private": true,
+            "why": "Shipments up ~90% YoY to 572,000 in 1H 2026, lifting share to 28% (IDC); TrendForce sees Huawei + Cambricon at 56% of China AI server chips in 2026 vs 46% in 2025."
+          },
+          {
+            "name": "Cambricon",
+            "ticker": "688256.SS",
+            "private": false,
+            "why": "Named with Huawei as leading the domestic surge; the pair is forecast to rise from 46% (2025) to 56% (2026) of China AI server chips (TrendForce)."
+          },
+          {
+            "name": "Moore Threads",
+            "ticker": null,
+            "private": false,
+            "why": "H1 2026 revenue up 147% YoY (company results via SSE); nine of 11 Chinese suppliers IDC tracks grew shipments."
+          }
+        ],
+        "losing": [
+          {
+            "name": "NVIDIA",
+            "ticker": "NVDA",
+            "private": false,
+            "why": "China shipments fell 44% YoY to 678,000 in 1H 2026, share down to 34% (IDC); TrendForce sees all foreign vendors at 21% of China AI server chips in 2026 vs 34% in 2025."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "chi_technode_idc_china_oct26",
+          "chi_scmp_trendforce_china_jun26",
+          "chi_sse_moorethreads_aug26"
+        ]
+      }
+    ],
+    "infrastructure": [
+      {
+        "id": "public-cloud",
+        "name": "Public cloud infrastructure",
+        "what": "Renting compute, storage and AI accelerators on demand (IaaS/PaaS); most AI models are trained and served here.",
+        "measure": "share of worldwide cloud infrastructure services revenue (~$168B in Q3 2026, +55% y/y), Synergy Research",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Amazon Web Services (Amazon)",
+            "ticker": "AMZN",
+            "private": false,
+            "share": "26%",
+            "share_pct": 26,
+            "note": "Still #1; AWS revenue $46B in Q3 2026, +39% y/y, but growing slower than the market"
+          },
+          {
+            "name": "Microsoft Azure (Microsoft)",
+            "ticker": "MSFT",
+            "private": false,
+            "share": "19%",
+            "share_pct": 19,
+            "note": "#2; grew substantially faster than Amazon per Synergy"
+          },
+          {
+            "name": "Google Cloud (Alphabet)",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "16%",
+            "share_pct": 16,
+            "note": "#3; up from 13% in Q3 2025"
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Google Cloud (Alphabet)",
+            "ticker": "GOOGL",
+            "private": false,
+            "why": "Synergy share rose from 13% (Q3 2025) to 16% (Q3 2026), about +3 points in a year; cloud backlog was >$460B as of Q1 2026 per Alphabet's 8-K."
+          },
+          {
+            "name": "Oracle Cloud Infrastructure (Oracle)",
+            "ticker": "ORCL",
+            "private": false,
+            "why": "OCI revenue rose 146% y/y to $10.04B in the quarter to Nov 2026, about 3x the market's growth rate; Synergy names Oracle among the fastest-growing tier-two providers (it held ~3% in Q3 2025)."
+          },
+          {
+            "name": "CoreWeave",
+            "ticker": "CRWV",
+            "private": false,
+            "why": "Synergy lists CoreWeave and other neoclouds among the fastest-growing providers; Q3 2026 revenue +168% y/y against +55% for the market."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Amazon Web Services (Amazon)",
+            "ticker": "AMZN",
+            "private": false,
+            "why": "Synergy share fell from 29% (Q3 2025) to 26% (Q3 2026) even though AWS revenue grew 39%."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "inf_synergy_cloud_q3_26",
+          "inf_dck_cloud_q3_26",
+          "inf_techtarget_cloud_q3_25",
+          "inf_aws_q3_26",
+          "inf_oracle_q2_fy27",
+          "inf_alphabet_8k_jun26"
+        ]
+      },
+      {
+        "id": "neoclouds",
+        "name": "GPU clouds (neoclouds)",
+        "what": "Specialist clouds that rent large Nvidia GPU clusters to AI labs and hyperscalers, often under multi-year take-or-pay contracts.",
+        "measure": "quarterly revenue and contracted backlog (no published company-level share; Synergy put neocloud revenue at $9B in Q4 2025, +223% y/y)",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "CoreWeave",
+            "ticker": "CRWV",
+            "private": false,
+            "share": "#1 neocloud by revenue (qualitative)",
+            "share_pct": null,
+            "note": "Q3 2026 revenue $3.66B (+168% y/y); backlog $132.5B; FY2026 revenue guide $13.0-13.3B; Synergy calls it the most direct challenger to the hyperscalers"
+          },
+          {
+            "name": "Nebius",
+            "ticker": "NBIS",
+            "private": false,
+            "share": "#2 listed neocloud by revenue (qualitative)",
+            "share_pct": null,
+            "note": "Q3 2026 revenue $981M (+571% y/y; ~$325M of it one-time); 2027 revenue outlook $12-13B"
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Nebius",
+            "ticker": "NBIS",
+            "private": false,
+            "why": "Revenue +571% y/y in Q3 2026, the fastest growth of the listed neoclouds, with large Microsoft capacity contracts; caveat: third-party site delays pushed some capacity into H1 2027 and 2026 revenue to the low end of its $3.0-3.4B guide."
+          },
+          {
+            "name": "CoreWeave",
+            "ticker": "CRWV",
+            "private": false,
+            "why": "Added more than $1B of revenue quarter on quarter in Q3 2026, and backlog jumped about 27% to $132.5B; year-end run-rate guide $20-21B."
+          },
+          {
+            "name": "Crusoe",
+            "ticker": null,
+            "private": true,
+            "why": "Synergy names Crusoe alongside CoreWeave and Nebius among the fastest-growing providers in the Q3 2026 cloud data; no revenue figure is disclosed."
+          }
+        ],
+        "losing": [],
+        "confidence": "qualitative",
+        "sources": [
+          "inf_coreweave_q3_26",
+          "inf_nebius_q3_26",
+          "inf_synergy_neocloud_apr26",
+          "inf_synergy_cloud_q3_26",
+          "inf_dck_cloud_q3_26"
+        ]
+      },
+      {
+        "id": "data-center-operators",
+        "name": "Data center operators (colocation and leased capacity)",
+        "what": "Companies that build and lease the powered buildings that house AI servers; hyperscalers lease about half of their capacity instead of self-building.",
+        "measure": "share of worldwide colocation revenue ($20B in Q3 2026, +18% y/y), Synergy Research",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Equinix",
+            "ticker": "EQIX",
+            "private": false,
+            "share": "12%",
+            "share_pct": 12,
+            "note": "#1, including xScale hyperscale JVs; retail-interconnection heavy"
+          },
+          {
+            "name": "Digital Realty",
+            "ticker": "DLR",
+            "private": false,
+            "share": "11%",
+            "share_pct": 11,
+            "note": "#2, including JVs; wholesale/hyperscale heavy"
+          },
+          {
+            "name": "NTT Global Data Centers (NTT)",
+            "ticker": "9432.T",
+            "private": false,
+            "share": "5%",
+            "share_pct": 5,
+            "note": "#3; every other operator holds 2% or less (market very fragmented)"
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Riot Platforms",
+            "ticker": "RIOT",
+            "private": false,
+            "why": "A bitcoin miner turned AI landlord: per its Q3 2026 filing it leased its whole 910 MW Corsicana, Texas campus to Anthropic for about $28B over 15 years, after an earlier 191 MW, roughly $9.1B Anthropic lease."
+          },
+          {
+            "name": "Applied Digital",
+            "ticker": "APLD",
+            "private": false,
+            "why": "Synergy names it among the neocloud-oriented providers 'increasingly influencing the colocation market' as wholesale gains more than 1 point of share per quarter."
+          },
+          {
+            "name": "TeraWulf",
+            "ticker": "WULF",
+            "private": false,
+            "why": "Synergy names it among the fast-rising AI-focused landlords (with Core Scientific, Crusoe and Applied Digital), though none is yet in the top 20 by revenue."
+          }
+        ],
+        "losing": [],
+        "confidence": "single-source",
+        "sources": [
+          "inf_lightwave_coloc_q3_26",
+          "inf_dcd_coloc_q3_26",
+          "inf_synergy_capacity_apr26",
+          "inf_riot_anthropic_nov26"
+        ]
+      },
+      {
+        "id": "ai-servers",
+        "name": "AI servers and ODMs",
+        "what": "Companies that assemble GPU servers and full liquid-cooled racks (e.g. Nvidia GB300 NVL72) for clouds and enterprises.",
+        "measure": "share of worldwide server revenue ($227.6B in Q3 2026, +97% y/y; GPU servers $130.4B), IDC",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "ODM Direct (Foxconn/Hon Hai, Quanta, Wiwynn and other Taiwan contract makers selling straight to hyperscalers)",
+            "ticker": "2317.TW",
+            "private": false,
+            "share": "52.4% combined",
+            "share_pct": 52.4,
+            "note": "IDC groups the ODMs together ($119.3B); down from 60.5%. Foxconn is the largest by scale (cloud and networking = 54% of its NT$3.02T Q3 revenue); Quanta (2382.TW) and Wiwynn (6669.TW) follow"
+          },
+          {
+            "name": "Dell Technologies",
+            "ticker": "DELL",
+            "private": false,
+            "share": "14%",
+            "share_pct": 14,
+            "note": "#1 branded vendor; server revenue $32B (+244% y/y); AI server backlog $132.3B"
+          },
+          {
+            "name": "Supermicro",
+            "ticker": "SMCI",
+            "private": false,
+            "share": "#2 branded vendor (share not published)",
+            "share_pct": null,
+            "note": "Revenue +302% y/y per IDC"
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Dell Technologies",
+            "ticker": "DELL",
+            "private": false,
+            "why": "IDC server revenue +244% y/y vs +97% for the market; $60.2B of AI server orders in its Oct 2026 quarter, and its FY27 AI server revenue outlook was raised to $78B."
+          },
+          {
+            "name": "Supermicro",
+            "ticker": "SMCI",
+            "private": false,
+            "why": "IDC revenue +302% y/y in Q3 2026, the fastest of the top five vendors."
+          },
+          {
+            "name": "Wiwynn",
+            "ticker": "6669.TW",
+            "private": false,
+            "why": "Q3 2026 revenue NT$434.6B, +62.9% y/y, a record; AI servers are about half of revenue."
+          }
+        ],
+        "losing": [
+          {
+            "name": "ODM Direct group (Foxconn, Quanta, Wiwynn etc.)",
+            "ticker": null,
+            "private": false,
+            "why": "Combined IDC share fell from 60.5% to 52.4% as branded OEMs (Dell, Supermicro) grew faster, even though ODM revenue still rose strongly (Foxconn revenue +46% y/y)."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "inf_idc_servers_q3_26",
+          "inf_dell_q3_fy27",
+          "inf_foxconn_q3_26",
+          "inf_wiwynn_q3_26"
+        ]
+      },
+      {
+        "id": "power-cooling",
+        "name": "Data center power and cooling equipment",
+        "what": "UPS systems, switchgear, power distribution and thermal gear, including direct liquid cooling, that keep dense AI racks running.",
+        "measure": "share of data center physical infrastructure (DCPI) vendor revenue, Dell'Oro (market $17.5B in Q3 2026, +39% y/y)",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Schneider Electric",
+            "ticker": "SU.PA",
+            "private": false,
+            "share": "co-#1 (virtually tied with Vertiv; exact share not published)",
+            "share_pct": null,
+            "note": "Dell'Oro (2025): the top two are separated by about 0.1 point; data center orders grew by triple digits in 3 of the last 4 quarters to Q3 2026"
+          },
+          {
+            "name": "Vertiv",
+            "ticker": "VRT",
+            "private": false,
+            "share": "co-#1 (virtually tied with Schneider; exact share not published)",
+            "share_pct": null,
+            "note": "Q3 2026 net sales $4.31B (+61%); FY2026 guide $14.65B"
+          },
+          {
+            "name": "Eaton",
+            "ticker": "ETN",
+            "private": false,
+            "share": "top-tier power vendor (qualitative)",
+            "share_pct": null,
+            "note": "Named by Dell'Oro among vendors ramping capacity for new power architectures; no share figure found"
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Vertiv",
+            "ticker": "VRT",
+            "private": false,
+            "why": "Q3 2026 sales +61% (55% organic) vs +39% for the DCPI market, and organic orders more than doubled y/y; it raised full-year guidance."
+          }
+        ],
+        "losing": [],
+        "confidence": "qualitative",
+        "sources": [
+          "inf_delloro_dcpi_q3_26",
+          "inf_lightwave_delloro_jul25",
+          "inf_vertiv_q3_26",
+          "inf_schneider_q3_26"
+        ]
+      },
+      {
+        "id": "hyperscaler-capex",
+        "name": "Hyperscaler AI capex",
+        "what": "Capital spending by the biggest clouds on data centers, servers and chips; it is the money that funds every other layer of the cake.",
+        "measure": "share of combined 2026 capex guidance (midpoints) for Amazon, Alphabet, Microsoft, Meta and Oracle, about $822B in total; Oracle is its FY27 (Jun 2026-May 2027) and Microsoft is calendar 2026",
+        "as_of": "2026-Q4",
+        "leaders": [
+          {
+            "name": "Amazon",
+            "ticker": "AMZN",
+            "private": false,
+            "share": "~27% (~$220B)",
+            "share_pct": 26.7,
+            "note": "2026 cash capex guide ~$220B, held at Q3 earnings"
+          },
+          {
+            "name": "Alphabet",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "~24% ($195-205B)",
+            "share_pct": 24.3,
+            "note": "Q3 2026 capex $51.4B; expects 2027 capex to 'increase significantly'"
+          },
+          {
+            "name": "Microsoft",
+            "ticker": "MSFT",
+            "private": false,
+            "share": "~21% (~$170B calendar 2026)",
+            "share_pct": 20.7,
+            "note": "Fiscal Q1 2027 capex $45.2B; expects more than $50B in fiscal Q2"
+          },
+          {
+            "name": "Meta Platforms",
+            "ticker": "META",
+            "private": false,
+            "share": "~17% ($135-145B)",
+            "share_pct": 17.0,
+            "note": "Q3 2026 capex $34.9B; Oracle (ORCL) makes up the remaining ~11% (FY27 guide $90-95B)"
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Alphabet",
+            "ticker": "GOOGL",
+            "private": false,
+            "why": "2026 guide raised from $180-190B (June 8-K) to $195-205B, and the company flagged a significant further increase in 2027."
+          },
+          {
+            "name": "Oracle",
+            "ticker": "ORCL",
+            "private": false,
+            "why": "Spent $30.8B in the quarter to Nov 2026 (a ~$120B annual pace) on a $90-95B FY27 plan, backed by a $638B RPO backlog."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Microsoft",
+            "ticker": "MSFT",
+            "private": false,
+            "why": "Calendar-2026 capex is now about $170B, versus the ~$190B it signalled in April 2026; it cited delayed third-party capacity deliveries."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "inf_capex_q3_26",
+          "inf_alphabet_8k_jun26",
+          "inf_oracle_q2_fy27",
+          "inf_toms_capex_apr26",
+          "inf_aws_q3_26"
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "enterprise-llm-api",
+        "name": "Enterprise LLM API",
+        "what": "Businesses paying model makers per token to build AI into their products and workflows; the biggest pool of model revenue.",
+        "measure": "share of enterprise LLM API spend (Menlo Ventures enterprise survey)",
+        "as_of": "2026-09",
+        "leaders": [
+          {
+            "name": "Anthropic",
+            "ticker": "ANT",
+            "private": false,
+            "share": "~55%",
+            "share_pct": 55,
+            "note": "Up from 40% in 2025; #1 since 2025. Listed on Nasdaq Nov 19, 2026."
+          },
+          {
+            "name": "OpenAI",
+            "ticker": null,
+            "private": true,
+            "share": "~31%",
+            "share_pct": 31,
+            "note": "Up from 27%; Anthropic + OpenAI = 86% of enterprise API spend."
+          },
+          {
+            "name": "Google (Gemini)",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "~9%",
+            "share_pct": 9,
+            "note": "Down from 21% in 2025."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Anthropic",
+            "ticker": "ANT",
+            "private": false,
+            "why": "Gained ~15 share points in a year (40% to 55%) as frontier models took 63% of spend, up from 35%."
+          },
+          {
+            "name": "OpenAI",
+            "ticker": null,
+            "private": true,
+            "why": "Rose from 27% to 31% even as total enterprise AI spend grew 5.4x to ~$177B."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Google (Gemini)",
+            "ticker": "GOOGL",
+            "private": false,
+            "why": "Enterprise API spend share fell from 21% to 9% between the 2025 and 2026 Menlo surveys."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "mod_menlo2026",
+          "mod_hpcwire_menlo"
+        ]
+      },
+      {
+        "id": "consumer-assistants",
+        "name": "Consumer AI assistants",
+        "what": "Chat apps people use directly (ChatGPT, Gemini, Claude and others); the main consumer gateway to AI models.",
+        "measure": "share of global generative-AI chatbot website visits (Similarweb, web only, excludes apps)",
+        "as_of": "2026-11",
+        "leaders": [
+          {
+            "name": "OpenAI (ChatGPT)",
+            "ticker": null,
+            "private": true,
+            "share": "55.6%",
+            "share_pct": 55.6,
+            "note": "Down from ~64.5% in Jan 2026 and ~86% in early 2025. Passed 1B weekly users in Jul 2026."
+          },
+          {
+            "name": "Google (Gemini)",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "23.6%",
+            "share_pct": 23.6,
+            "note": "Up from ~21.5% in Jan 2026; Gemini app passed 1B monthly users in Aug 2026."
+          },
+          {
+            "name": "Anthropic (Claude)",
+            "ticker": "ANT",
+            "private": false,
+            "share": "13.2%",
+            "share_pct": 13.2,
+            "note": "Up from 2.0% in Jan 2026."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Anthropic (Claude)",
+            "ticker": "ANT",
+            "private": false,
+            "why": "Web share rose from 2.0% (Jan 2026) to 13.2% (Nov 2026), gaining 1.6 points in November alone while ChatGPT and Gemini both slipped."
+          },
+          {
+            "name": "Google (Gemini)",
+            "ticker": "GOOGL",
+            "private": false,
+            "why": "Share roughly quadrupled from ~5% to ~21% over 2025 and reached 23.6% by Nov 2026 (peaked at 24.4% in Oct)."
+          }
+        ],
+        "losing": [
+          {
+            "name": "OpenAI (ChatGPT)",
+            "ticker": null,
+            "private": true,
+            "why": "Web traffic share fell from ~86% (early 2025) to 66% (Dec 2025) to 55.6% (Nov 2026), though still #1 by far."
+          }
+        ],
+        "confidence": "two-source",
+        "sources": [
+          "mod_officechai_sw_nov",
+          "mod_cryptobriefing_sw",
+          "mod_sej_sw_jan",
+          "mod_komo_users"
+        ]
+      },
+      {
+        "id": "coding-models",
+        "name": "AI coding models",
+        "what": "Models that power coding agents and IDE assistants; coding is the largest single paid use of AI models.",
+        "measure": "share of coding spend/tokens on OpenRouter (developer marketplace); Menlo share of $34B coding app market",
+        "as_of": "2026-11",
+        "leaders": [
+          {
+            "name": "Anthropic (Claude / Claude Code)",
+            "ticker": "ANT",
+            "private": false,
+            "share": "~39% of OpenRouter coding spend",
+            "share_pct": 39,
+            "note": "Week of Nov 9, 2026. Claude Code + OpenAI Codex together = 70% ($24B) of the $34B enterprise coding market (Menlo)."
+          },
+          {
+            "name": "OpenAI (Codex / GPT)",
+            "ticker": null,
+            "private": true,
+            "share": "#2; part of 70% Claude Code + Codex combined",
+            "share_pct": null,
+            "note": "Menlo does not split the 70% between Anthropic and OpenAI."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "DeepSeek",
+            "ticker": null,
+            "private": true,
+            "why": "Share of OpenRouter programming tokens rose from 3% to 36% over the year (peak 38% week of Nov 9, 2026)."
+          },
+          {
+            "name": "Moonshot AI (Kimi)",
+            "ticker": null,
+            "private": true,
+            "why": "With Z.ai and DeepSeek, took 34% of OpenRouter coding spend in week of Nov 9, 2026, up from 4% a year earlier."
+          },
+          {
+            "name": "Zhipu / Z.ai (GLM)",
+            "ticker": null,
+            "private": false,
+            "why": "Part of the Chinese open-weight trio whose coding spend share rose from 4% to 34%; HK-listed Jan 2026 (stock code not verified)."
+          }
+        ],
+        "losing": [],
+        "confidence": "single-source",
+        "sources": [
+          "mod_openrouter_soai",
+          "mod_menlo2026"
+        ]
+      },
+      {
+        "id": "open-weight-models",
+        "name": "Open-weight models",
+        "what": "Models whose weights anyone can download and run; they set the price floor for AI and are dominated by Chinese labs.",
+        "measure": "mixed: Hugging Face downloads/derivatives, OpenRouter open-weight token share, Menlo open-source enterprise spend",
+        "as_of": "2026-11",
+        "leaders": [
+          {
+            "name": "Alibaba (Qwen)",
+            "ticker": "BABA",
+            "private": false,
+            "share": "#1 by downloads and derivatives",
+            "share_pct": null,
+            "note": "113,000+ Alibaba derivatives on Hugging Face (200,000+ Qwen-tagged), more than Google and Meta combined; but only 3% of enterprise open-source spend."
+          },
+          {
+            "name": "DeepSeek",
+            "ticker": null,
+            "private": true,
+            "share": "~65% of OpenRouter open-weight tokens (Nov 2026)",
+            "share_pct": 65,
+            "note": "46% over the full year; #2 creator by downloads."
+          },
+          {
+            "name": "Moonshot AI (Kimi)",
+            "ticker": null,
+            "private": true,
+            "share": "~61% of enterprise open-source spend",
+            "share_pct": 61,
+            "note": "Menlo: Chinese models = 89% of open-source spend (Kimi 61%, DeepSeek 15%, GLM 11%, Qwen 3%)."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "DeepSeek",
+            "ticker": null,
+            "private": true,
+            "why": "Open-weight token share on OpenRouter rose from 46% full-year average to 65% by November 2026."
+          },
+          {
+            "name": "Moonshot AI (Kimi)",
+            "ticker": null,
+            "private": true,
+            "why": "Leads enterprise open-source spend at 61% (Menlo) even though only ~4% of OpenRouter open-weight tokens, showing paid enterprise traction."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Meta (Llama)",
+            "ticker": "META",
+            "private": false,
+            "why": "Overtaken by Qwen in downloads, no longer being updated (Interconnects), and only 7% of enterprise open-source spend (Menlo)."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "mod_equalocean_hf",
+          "mod_openrouter_soai",
+          "mod_menlo2026",
+          "mod_interconnects_open"
+        ]
+      },
+      {
+        "id": "china-labs",
+        "name": "Chinese AI assistants and labs",
+        "what": "China's domestic model makers and their chat apps, a separate market walled off from US models.",
+        "measure": "monthly active users of AI-native apps in China (QuestMobile)",
+        "as_of": "2026-09",
+        "leaders": [
+          {
+            "name": "ByteDance (Doubao)",
+            "ticker": null,
+            "private": true,
+            "share": "#1, 419M MAU (~77% reach of 546M AI-native app users)",
+            "share_pct": null,
+            "note": "181M DAU, about 6x Qwen's. Up from 382M MAU in May 2026."
+          },
+          {
+            "name": "Alibaba (Qwen app)",
+            "ticker": "BABA",
+            "private": false,
+            "share": "#2, 158M MAU",
+            "share_pct": null,
+            "note": "Down from 167M in May 2026, after strongest growth in Q1 2026."
+          },
+          {
+            "name": "DeepSeek",
+            "ticker": null,
+            "private": true,
+            "share": "#3, 123M MAU",
+            "share_pct": null,
+            "note": "Down from 130M in May 2026, but engagement per user rose in Q3."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "ByteDance (Doubao)",
+            "ticker": null,
+            "private": true,
+            "why": "MAU grew from 382M (May) to 419M (Sep 2026) while Qwen and DeepSeek apps both shrank; total AI-native app users grew 82% YoY to 546M."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Alibaba (Qwen app)",
+            "ticker": "BABA",
+            "private": false,
+            "why": "App MAU slipped from 167M (May) to 158M (Sep 2026) per QuestMobile."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "mod_technode_qm_h1",
+          "mod_fwmba_qm_q3",
+          "mod_36kr_qm_q3",
+          "mod_scmp_hk_ipos"
+        ]
+      },
+      {
+        "id": "frontier-lab-revenue",
+        "name": "Frontier lab revenue and valuation",
+        "what": "Revenue and valuation of the top model makers, a proxy for who captures model spending.",
+        "measure": "annualized revenue run-rate and latest valuation (no share percentages)",
+        "as_of": "2026-Q4",
+        "leaders": [
+          {
+            "name": "Anthropic",
+            "ticker": "ANT",
+            "private": false,
+            "share": "#1 by revenue; run-rate >$65B (Aug 2026)",
+            "share_pct": null,
+            "note": "S-1: Q2 2026 revenue $11.6B, H1 2026 $16.3B vs $4.6B for all of 2025. IPO Nov 19, 2026 on Nasdaq at $83, raised ~$81B, ~$2T valuation."
+          },
+          {
+            "name": "OpenAI",
+            "ticker": null,
+            "private": true,
+            "share": "#2; run-rate ~$50B (FT, Oct 2026)",
+            "share_pct": null,
+            "note": "Axios reported ARR near $70B (Sep 2026); FT says ~$50B. Last private valuation ~$852B."
+          },
+          {
+            "name": "Google (Gemini)",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "no standalone revenue disclosed",
+            "share_pct": null,
+            "note": "Gemini app >1B monthly users (Aug 2026)."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Anthropic",
+            "ticker": "ANT",
+            "private": false,
+            "why": "Quarterly revenue up ~30x from $376M (Q1 2025) to $11.6B (Q2 2026); passed OpenAI in revenue and valuation, with ~900% net revenue retention."
+          }
+        ],
+        "losing": [],
+        "confidence": "two-source",
+        "sources": [
+          "mod_decoder_s1",
+          "mod_aljazeera_ipo",
+          "mod_axios_anthropic_rr",
+          "mod_bloomberglaw_openai",
+          "mod_axios_openai_70",
+          "mod_sacra_xai"
+        ]
+      }
+    ],
+    "applications": [
+      {
+        "id": "ai-coding-tools",
+        "name": "AI coding tools and agents",
+        "what": "Tools that write, review and run code for developers; the biggest and fastest-growing paid AI application today ($34B of 2026 enterprise spend per Menlo).",
+        "measure": "share of 2026 enterprise AI coding spend (Menlo) and share of professional developers using each tool at work (JetBrains survey, May-Jul 2026)",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Anthropic (Claude Code)",
+            "ticker": "ANT",
+            "private": false,
+            "share": "#1; 39% of developers use it at work",
+            "share_pct": 39,
+            "note": "Most-used tool for 31% of developers; Claude Code plus OpenAI Codex together take ~70% ($24B) of enterprise coding spend per Menlo."
+          },
+          {
+            "name": "Microsoft (GitHub Copilot)",
+            "ticker": "MSFT",
+            "private": false,
+            "share": "21% of developers at work",
+            "share_pct": 21,
+            "note": "Still the best-known tool (79% awareness) but usage fell from 29% a year earlier."
+          },
+          {
+            "name": "OpenAI (Codex)",
+            "ticker": null,
+            "private": true,
+            "share": "16% of developers at work",
+            "share_pct": 16,
+            "note": "Part of the ~70% frontier-lab share of coding spend with Claude Code."
+          },
+          {
+            "name": "SpaceX (Cursor)",
+            "ticker": null,
+            "private": false,
+            "share": "12% of developers at work",
+            "share_pct": 12,
+            "note": "SpaceX agreed to buy Cursor for $60B in stock in June 2026; the deal closed Aug 14, 2026."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Anthropic (Claude Code)",
+            "ticker": "ANT",
+            "private": false,
+            "why": "Use at work rose from 18% (Jan 2026) to 39% (mid-2026), 47% in the US; frontier-lab tools went from ~$1B to $24B of coding spend in a year."
+          },
+          {
+            "name": "OpenAI (Codex)",
+            "ticker": null,
+            "private": true,
+            "why": "Use at work rose about fivefold, from 3% in January to 16% by mid-2026; awareness went from 27% to 65%."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Microsoft (GitHub Copilot)",
+            "ticker": "MSFT",
+            "private": false,
+            "why": "Use at work fell from 29% to 21% year over year; Menlo names it as an incumbent that AI-native rivals beat on product speed."
+          },
+          {
+            "name": "SpaceX (Cursor)",
+            "ticker": null,
+            "private": false,
+            "why": "Use at work fell from 18% to 12% between January and mid-2026, even as awareness rose.",
+            "note": ""
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "app_jetbrains2026",
+          "app_menlo2026",
+          "app_tc_cursor",
+          "app_tnw_cursor_close",
+          "app_bbg_cursor_close"
+        ]
+      },
+      {
+        "id": "enterprise-copilots-agents",
+        "name": "Enterprise copilots and agent platforms",
+        "what": "Workplace AI assistants and agent platforms sold per seat or per use to companies; the second-largest AI application market ($25B of 2026 spend per Menlo).",
+        "measure": "share of 2026 enterprise chatbot and workplace-assistant spend (Menlo), plus company-reported seats and usage",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Frontier-lab enterprise apps (ChatGPT Enterprise, Claude for Work, Gemini Enterprise)",
+            "ticker": null,
+            "private": true,
+            "share": "~62% combined ($15.5B of $25B)",
+            "share_pct": 62,
+            "note": "Menlo groups the three; no split by vendor. OpenAI and Anthropic are private; Gemini is GOOGL."
+          },
+          {
+            "name": "Microsoft (Microsoft 365 Copilot)",
+            "ticker": "MSFT",
+            "private": false,
+            "share": "#1 seat-based suite; 30M+ paid seats",
+            "share_pct": null,
+            "note": "Passed 30M paid seats in Q4 FY26 (Jun 2026 quarter); net seat additions more than doubled QoQ."
+          },
+          {
+            "name": "ServiceNow",
+            "ticker": "NOW",
+            "private": false,
+            "share": "dominant in IT workflows",
+            "share_pct": null,
+            "note": "Menlo: incumbents keep 91% of AI spend in the IT category, led by ServiceNow."
+          },
+          {
+            "name": "Salesforce (Agentforce)",
+            "ticker": "CRM",
+            "private": false,
+            "share": "#1 in CRM agents (qualitative)",
+            "share_pct": null,
+            "note": "Stopped reporting Agentforce ARR in Q3 FY27; reported 7.2B agentic work units in the quarter (15.2B to date)."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Anthropic (Claude for Work)",
+            "ticker": "ANT",
+            "private": false,
+            "why": "Claude's US monthly active users rose 349% YoY (Similarweb, Jun 2025-May 2026); Anthropic's share of enterprise LLM API spend rose from 40% to 55% (Menlo)."
+          },
+          {
+            "name": "Microsoft (Microsoft 365 Copilot)",
+            "ticker": "MSFT",
+            "private": false,
+            "why": "Net paid-seat additions more than doubled QoQ in the Jun 2026 quarter; customers with 50K+ seats grew more than 7x YoY."
+          }
+        ],
+        "losing": [],
+        "confidence": "single-source",
+        "sources": [
+          "app_menlo2026",
+          "app_msft_copilot_seats",
+          "app_crm_q3fy27",
+          "app_similarweb_landscape"
+        ]
+      },
+      {
+        "id": "ai-search",
+        "name": "AI search and answer engines",
+        "what": "Chatbots and AI answers that replace or sit on top of web search; decides who controls the internet's front door and the $200B+ search ad market.",
+        "measure": "share of generative-AI chatbot website visits (Similarweb, web only; apps excluded)",
+        "as_of": "2026-08",
+        "leaders": [
+          {
+            "name": "OpenAI (ChatGPT)",
+            "ticker": null,
+            "private": true,
+            "share": "55.5%",
+            "share_pct": 55.5,
+            "note": "Down from 73.3% a year earlier. OneLittleWeb puts ChatGPT at ~36% of all AI-tool visits (Nov 2025-Oct 2026), a wider denominator."
+          },
+          {
+            "name": "Alphabet (Google Gemini, AI Overviews, AI Mode)",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "25.6% of chatbot web visits; still dominant in classic search",
+            "share_pct": 25.6,
+            "note": "AI Overviews appear in 43% of Google searches (up from 15%); the Gemini app reached 1B users (Q3 2026 call)."
+          },
+          {
+            "name": "Anthropic (Claude)",
+            "ticker": "ANT",
+            "private": false,
+            "share": "9.3%",
+            "share_pct": 9.3,
+            "note": "Up from 1.9% a year earlier."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Alphabet (Gemini)",
+            "ticker": "GOOGL",
+            "private": false,
+            "why": "Roughly doubled its chatbot web-visit share in a year to 25.6%; OneLittleWeb shows Gemini visits up 353% YoY, moving from 4th to 2nd."
+          },
+          {
+            "name": "Anthropic (Claude)",
+            "ticker": "ANT",
+            "private": false,
+            "why": "Web-visit share rose about fivefold (1.9% to 9.3%); OneLittleWeb shows visits up 508% YoY, moving from 10th to 4th."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Perplexity",
+            "ticker": null,
+            "private": true,
+            "why": "Only 0.9% of chatbot web visits (Similarweb, Aug 2026); OneLittleWeb shows its monthly visits falling from 176M to 97M over the year."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "app_decoder_traffic",
+          "app_onelittleweb",
+          "app_tc_aioverviews",
+          "app_googl_q3",
+          "app_similarweb_landscape"
+        ]
+      },
+      {
+        "id": "data-ai-platforms",
+        "name": "Data and AI platforms",
+        "what": "Platforms where companies store, prepare and govern data and build AI on it; AI apps are only as good as the data they can reach.",
+        "measure": "revenue scale and growth (no vendor market-share figure found); Menlo says incumbents hold 88% of data-science AI spend",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Databricks",
+            "ticker": null,
+            "private": true,
+            "share": "#1 by growth and scale (qualitative)",
+            "share_pct": null,
+            "note": "Passed an $8B revenue run-rate, up 70%+ YoY; raising at a $236B valuation (Dec 2026)."
+          },
+          {
+            "name": "Snowflake",
+            "ticker": "SNOW",
+            "private": false,
+            "share": "#2 (qualitative)",
+            "share_pct": null,
+            "note": "Product revenue was $1.68B last quarter, up 45%, its fourth straight quarter of acceleration; net revenue retention 129%."
+          },
+          {
+            "name": "Palantir",
+            "ticker": "PLTR",
+            "private": false,
+            "share": "leader in AI decision platforms (qualitative)",
+            "share_pct": null,
+            "note": "Q3 2026 revenue $2.313B, up 96%."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Palantir",
+            "ticker": "PLTR",
+            "private": false,
+            "why": "US commercial revenue $984M in Q3 2026, up 148% YoY, overtaking US government revenue for the first time."
+          },
+          {
+            "name": "Snowflake",
+            "ticker": "SNOW",
+            "private": false,
+            "why": "Narrowing the growth gap with Databricks from 43 points (July) to 25 points (October) as product revenue growth sped up to 45%."
+          }
+        ],
+        "losing": [],
+        "confidence": "qualitative",
+        "sources": [
+          "app_saastr_dbx",
+          "app_pltr_q3",
+          "app_menlo2026"
+        ]
+      },
+      {
+        "id": "creative-media-ai",
+        "name": "Creative and media AI (image and video)",
+        "what": "AI that generates images and video for marketing, entertainment and creators; one of the most compute-hungry consumer and prosumer uses of AI.",
+        "measure": "share of AI videos generated on Freepik/Magnific's multi-model video tool (one platform's usage, Nov 2025-Aug 2026), plus company revenue",
+        "as_of": "2026-08",
+        "leaders": [
+          {
+            "name": "Kuaishou (Kling)",
+            "ticker": "1024.HK",
+            "private": false,
+            "share": "64.3% of videos (Kling 2.5 model alone 39.9%)",
+            "share_pct": 64.3,
+            "note": "Kling had a ~$500M ARR run-rate in Q1 2026, with revenue up 300%+."
+          },
+          {
+            "name": "ByteDance (Seedance)",
+            "ticker": null,
+            "private": true,
+            "share": "17.1%",
+            "share_pct": 17.1,
+            "note": "#2 on the platform."
+          },
+          {
+            "name": "Alphabet (Google Veo)",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "5.5%",
+            "share_pct": 5.5,
+            "note": "Leading Western model on the platform; MiniMax Hailuo (7.5%) also ranks above it."
+          },
+          {
+            "name": "Adobe (Firefly)",
+            "ticker": "ADBE",
+            "private": false,
+            "share": "#1 in professional creative suites (qualitative)",
+            "share_pct": null,
+            "note": "AI-first revenue more than tripled to $450M+ in FY26; free creative products reach 140M+ MAU."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Kuaishou (Kling)",
+            "ticker": "1024.HK",
+            "private": false,
+            "why": "First in every month of the Freepik/Magnific data; Kling revenue up 300%+ YoY in Q1 2026, at a ~$500M run-rate."
+          },
+          {
+            "name": "ByteDance (Seedance)",
+            "ticker": null,
+            "private": true,
+            "why": "Second with 17.1% of videos generated, ahead of all US models combined on the platform."
+          }
+        ],
+        "losing": [
+          {
+            "name": "Alphabet (Google Veo)",
+            "ticker": "GOOGL",
+            "private": false,
+            "why": "Share of videos on the platform fell from 8.2% (Nov 2025) to 3.5% (Aug 2026); OpenAI Sora (0.26%) and Runway (0.40%) are marginal."
+          },
+          {
+            "name": "Adobe",
+            "ticker": "ADBE",
+            "private": false,
+            "why": "Guides FY27 ending ARR growth to about 3% (from 9.5%), even as AI-first revenue grows, which suggests AI-native tools are pulling buyers away."
+          }
+        ],
+        "confidence": "single-source",
+        "sources": [
+          "app_magnific_video",
+          "app_scmp_kling",
+          "app_adbe_q4"
+        ]
+      },
+      {
+        "id": "customer-service-ai",
+        "name": "Customer service AI agents",
+        "what": "AI agents that resolve customer support chats and calls end to end; one of the clearest cases of AI replacing labor ($2.7B of 2026 spend, up 4.3x per Menlo).",
+        "measure": "company-reported ARR against Menlo's $2.7B 2026 category spend (no published vendor share)",
+        "as_of": "2026-Q3",
+        "leaders": [
+          {
+            "name": "Sierra",
+            "ticker": null,
+            "private": true,
+            "share": "#1 AI-native vendor; $400M+ ARR",
+            "share_pct": null,
+            "note": "Serves almost 50% of the Fortune 50; $30B valuation (Nov 2026). ARR is a company claim."
+          },
+          {
+            "name": "Salesforce (Agentforce Service + Fin, formerly Intercom)",
+            "ticker": "CRM",
+            "private": false,
+            "share": "largest incumbent (qualitative)",
+            "share_pct": null,
+            "note": "Completed its acquisition of Fin (formerly Intercom) on Sep 10, 2026: 30,000+ customers, 76% average resolution rate; Fin was nearing $100M revenue in March 2026."
+          },
+          {
+            "name": "Decagon",
+            "ticker": null,
+            "private": true,
+            "share": "#2 AI-native (qualitative)",
+            "share_pct": null,
+            "note": "Valued at $4.5B in 2026, up from $1.5B in late 2025; no reliable 2026 ARR found."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Sierra",
+            "ticker": null,
+            "private": true,
+            "why": "Doubled ARR to $400M+ in about five months and added $150M+ of ARR in Q3 2026 alone, far faster than the category's 4.3x growth."
+          },
+          {
+            "name": "Decagon",
+            "ticker": null,
+            "private": true,
+            "why": "Valuation tripled from $1.5B (late 2025) to $4.5B (2026); Menlo names it with Sierra as the category leaders."
+          }
+        ],
+        "losing": [],
+        "confidence": "qualitative",
+        "sources": [
+          "app_menlo2026",
+          "app_sierra_seriesf",
+          "app_crm_fin_close",
+          "app_dealroom_fin"
+        ]
+      },
+      {
+        "id": "autonomy-robotaxi",
+        "name": "Robotaxis and autonomous driving",
+        "what": "Driverless ride-hailing, the largest real-world physical AI application; it shows whether AI can safely replace drivers at scale.",
+        "measure": "paid driverless rides per week and fleet size (no global ride-share percentage published)",
+        "as_of": "2026-12",
+        "leaders": [
+          {
+            "name": "Alphabet (Waymo)",
+            "ticker": "GOOGL",
+            "private": false,
+            "share": "#1 in US, dominant; 925K+ rides/week",
+            "share_pct": null,
+            "note": "7,000+ vehicles in 15 US cities (Dec 22, 2026); 420M+ lifetime driverless miles."
+          },
+          {
+            "name": "Baidu (Apollo Go)",
+            "ticker": "BIDU",
+            "private": false,
+            "share": "#1 in China; ranked #1 globally in one June 2026 index",
+            "share_pct": null,
+            "note": "30 cities worldwide (Oct 2026); 390M+ autonomous km. Coverage of the same AUTNMY index conflicts: Axios has Waymo #1, EqualOcean has Apollo Go #1."
+          },
+          {
+            "name": "Pony.ai",
+            "ticker": "PONY",
+            "private": false,
+            "share": "#3 (index rank)",
+            "share_pct": null,
+            "note": "1,700+ robotaxis by May 2026; 3,500 targeted for year end."
+          },
+          {
+            "name": "WeRide",
+            "ticker": "WRD",
+            "private": false,
+            "share": "#4 (index rank)",
+            "share_pct": null,
+            "note": "~1,300 vehicles, ~300 outside China; 2,600 targeted by Dec 2026."
+          }
+        ],
+        "gainers": [
+          {
+            "name": "Alphabet (Waymo)",
+            "ticker": "GOOGL",
+            "private": false,
+            "why": "Weekly rides grew from ~500K (Jun 2026) to 925K+ (Dec 2026); fleet doubled from 3,500 to 7,000+ and cities tripled from 5 to 15 in 2026."
+          },
+          {
+            "name": "Baidu (Apollo Go)",
+            "ticker": "BIDU",
+            "private": false,
+            "why": "Fully driverless rides in Shenzhen rose ~170% QoQ in Q3 2026; footprint reached 30 cities worldwide by Oct 2026."
+          },
+          {
+            "name": "Tesla",
+            "ticker": "TSLA",
+            "private": false,
+            "why": "Expanded unsupervised robotaxi service from 3 to 8 US markets by Nov 2026, though the fleet is still small and undisclosed (~500 per a June estimate)."
+          }
+        ],
+        "losing": [],
+        "confidence": "qualitative",
+        "sources": [
+          "app_waymo_yir",
+          "app_axios_robotaxi",
+          "app_equalocean_robotaxi",
+          "app_bidu_q3",
+          "app_tsla_sa"
+        ]
+      }
+    ]
+  }
+}

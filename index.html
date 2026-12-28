@@ -110,6 +110,9 @@ ul.ticks { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
 .tier.t2 { color: var(--infrastructure); }
 .tier.t3 { color: var(--warn); }
 .brief h3 { margin: 12px 0 0; font-size: 1.15rem; } .brief p, .brief ul, .brief ol { margin: 0; } .brief a { overflow-wrap: anywhere; }
+.mm-row { display: grid; gap: 4px; padding: 8px 0; border-top: 1px dashed var(--line); } .mm-row:first-child { border-top: 0; padding-top: 2px; } .mm-row p { margin: 0; }
+.mm-top { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; } .mm-top .num { margin-left: auto; text-align: right; }
+.mm details summary { cursor: pointer; color: var(--muted); }
 .fact { display: grid; gap: 4px; padding: 10px 0; border-top: 1px dashed var(--line); }
 .fact:first-child { border-top: 0; padding-top: 0; }
 .fact .meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: .78rem; color: var(--muted); }
@@ -275,6 +278,7 @@ footer { border-top: 1px solid var(--line); padding-block: 18px 30px; color: var
       <a href="#cake">Cake</a>
       <a href="#briefing">Briefing</a>
       <a href="#layers">Layers</a>
+      <a href="#map">Market map</a>
       <a href="#capital">Capital &amp; Deals</a>
       <a href="#watchlist">Watchlist</a>
       <a href="#portfolio">My Portfolio</a>
