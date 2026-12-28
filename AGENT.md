@@ -6,7 +6,7 @@ Every change goes through a pull request. Once `scripts/validate.py` passes, the
 
 ## 1. Get set up
 1. Clone `J3CLEG/j3c-ai-cake` and work on a new branch `weekly/YYYY-MM-DD`.
-2. Read `data/cake.json`, `data/watchlist.json`, `data/companies.json`, `data/live.json`, `data/checks.json`, and the most recent file in `briefings/`. Run `python3 scripts/fetch_fundamentals.py` to refresh SEC financials.
+2. The "Refresh data" GitHub Action may already have committed fresh SEC and FRED numbers to `main` during the week; pull `main` first. Read `data/cake.json`, `data/watchlist.json`, `data/companies.json`, `data/live.json`, `data/checks.json`, and the most recent file in `briefings/`. Run `python3 scripts/fetch_fundamentals.py` to refresh SEC financials.
 3. If an open pull request from the GitHub Action exists (`data/weekly-*`), read its FLAG and ERROR lines.
 
 ## 2. Research the past 7 days
@@ -45,6 +45,7 @@ Earnings seasons (mid-January to February, mid-April to May, mid-July to August,
 - `market_map.json`: leaders and share-takers for each sub-market of every layer (public and private). When the week brings new share data (Synergy, IDC, TrendForce, Counterpoint, Dell'Oro, Menlo, company filings) or a clear share shift (a big win, an acquisition, a new #1), update that segment: shares, `gainers`, `losing`, `as_of`, `confidence` and sources. The trust stack applies: `two-source` only when two independent sources agree; otherwise `single-source` or `qualitative`. Never fill shares from memory. Name any segment you changed in the briefing.
 - `watchlist.json`: add, rename, or remove tickers for IPOs, acquisitions, and delistings. Set `as_of`.
 - Run `python3 scripts/validate.py`. Fix every problem before committing.
+- Run `python3 scripts/stamp_version.py` last, so open copies of the site reload after the merge.
 - Never add personal holdings or account details to the repo.
 
 ## 5. Write the briefing

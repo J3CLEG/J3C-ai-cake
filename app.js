@@ -56,6 +56,14 @@
   function invLink(t) { return `<a class="small" href="${esc(invUrl(t))}" target="_blank" rel="noopener">Price &amp; chart on Investing.com ↗</a>`; }
   function tkLink(t) { const w = WL[t]; return `<a class="tk tklink" href="#c-${esc(t)}" title="${esc(w ? w.name + " — " + w.role : t)}">${esc(t)}</a>`; }
 
+  // ---------- auto-update ----------
+  // version.json is restamped whenever data or the site changes. Reopening the app reloads it if the build moved.
+  let BUILD = null;
+  async function checkBuild() {
+    try { const r = await fetch("version.json", { cache: "no-store" }); if (!r.ok) return; const v = (await r.json()).build; if (BUILD && v && v !== BUILD) location.reload(); BUILD = v || BUILD; } catch (e) {}
+  }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkBuild(); });
+
   // ---------- boot ----------
   async function boot() {
     try {
@@ -65,6 +73,7 @@
       try { const r = await fetch("data/live.json", { cache: "no-store" }); if (r.ok) LIVE = await r.json(); } catch (e) { LIVE = null; }
       try { const r = await fetch("data/companies.json", { cache: "no-store" }); if (r.ok) CO = (await r.json()).items || {}; } catch (e) { CO = {}; }
       try { const r = await fetch("data/fundamentals.json", { cache: "no-store" }); if (r.ok) FUND = (await r.json()).items || {}; } catch (e) { FUND = {}; }
+      checkBuild();
       try { const r = await fetch("data/market_map.json", { cache: "no-store" }); if (r.ok) MM = await r.json(); } catch (e) { MM = null; }
       try { const r = await fetch("data/briefings.json", { cache: "no-store" }); if (r.ok) BRIEFS = (await r.json()).items || []; } catch (e) { BRIEFS = []; }
     } catch (e) {
@@ -89,12 +98,12 @@
     if (!silent) route();
   }
 
-  const VIEWS = { company: viewCompany, cake: viewCake, briefing: viewBriefing, map: viewMap, layers: viewLayers, capital: viewCapital, watchlist: viewWatchlist, portfolio: viewPortfolio, cycle: viewCycle, train: viewTrain };
+  const VIEWS = { today: viewToday, company: viewCompany, cake: viewCake, briefing: viewBriefing, map: viewMap, layers: viewLayers, capital: viewCapital, watchlist: viewWatchlist, portfolio: viewPortfolio, cycle: viewCycle, train: viewTrain };
   function route() {
-    let h = (location.hash || "#cake").slice(1);
+    let h = (location.hash || "#today").slice(1);
     if (ALL_LAYERS.includes(h) && h !== "capital") { state.layerSel = h; h = "layers"; }
     if (h.startsWith("c-") && WL[h.slice(2)]) { state.company = h.slice(2); h = "company"; }
-    if (!VIEWS[h]) h = "cake";
+    if (!VIEWS[h]) h = "today";
     document.querySelectorAll("#tabs a").forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === "#" + (h === "company" ? "watchlist" : h) ? "page" : "false"));
     $("#main").innerHTML = `<div class="view">${VIEWS[h]()}</div>`;
     window.scrollTo(0, 0);
@@ -231,6 +240,44 @@
         <p class="small muted">Sorted by revenue. Switch to Analyst for AI exposure and customers. Prices open on Investing.com in a new tab. Education only, not investment advice.</p>
         <div class="grid2">${rows.map(card).join("")}</div>
       </section>`;
+  }
+
+  // ---------- TODAY (phone-first front page) ----------
+  function mdSection(src, title) {
+    const m = src.split(/\n(?=## )/).find((x) => x.startsWith("## " + title));
+    return m ? m.replace(/^## .*\n/, "").trim() : "";
+  }
+  function viewToday() {
+    const b = BRIEFS[0], cy = D.cycle;
+    const week = b ? mdSection(b.md, "The week in one paragraph") : "";
+    // First two sentences: split only at . ! ? followed by a space and a capital letter, not after a lone initial (S. or U.).
+    const sents = []; { let st = 0, m; const re = /[.!?](\*\*)?\s+(?=[A-Z*])/g; while ((m = re.exec(week)) && sents.length < 2) { const pre = week.slice(st, m.index); if (/(^|\s)[A-Z]$/.test(pre)) continue; sents.push(week.slice(st, m.index + m[0].length).trim()); st = m.index + m[0].length; } if (!sents.length && week) sents.push(week); }
+    const lead = sents.join(" ");
+    const exitTxt = b ? mdSection(b.md, "Exit rules tripped") : "";
+    const exitLine = (exitTxt.split("\n")[0] || "").replace(/\*\*/g, "");
+    const watch = b ? mdSection(b.md, "Three predictions to log").split("\n").filter((l) => /^\d+\.\s/.test(l)).map((l) => l.replace(/^\d+\.\s*/, "")) : [];
+    const hy = LIVE && LIVE.fred && LIVE.fred.BAMLH0A0HYM2, ty = LIVE && LIVE.fred && LIVE.fred.DGS10;
+    let capex = 0; if (LIVE && LIVE.edgar) Object.values(LIVE.edgar).forEach((x) => { const ks = Object.keys(x.capex || {}).sort(); if (ks.length) capex += x.capex[ks[ks.length - 1]].value; });
+    const gain = {};
+    if (MM) Object.keys(MM.layers).forEach((lid) => MM.layers[lid].forEach((g) => g.gainers.forEach((x) => { const k = x.name.replace(/\s*\(.*\)$/, ""); (gain[k] = gain[k] || { x, n: 0, segs: [] }).n++; gain[k].segs.push(g.name); })));
+    const top = Object.entries(gain).sort((a, c) => c[1].n - a[1].n).slice(0, 5);
+    const stat = (v, k) => `<div class="stat"><span class="v num" style="font-size:1.6rem">${v}</span><span class="k">${k}</span></div>`;
+    return `<section class="section">
+        <span class="eyebrow">Today · ${b ? "week of " + esc(b.date) : "no briefing yet"}</span>
+        <h2 class="lead">${lead ? mdInline(lead) : "The AI five-layer cake, updated every Sunday"}</h2>
+        ${b ? `<a href="#briefing">Read the full briefing →</a>` : ""}
+      </section>
+      <div class="stats two">
+        ${stat(esc(cy.stages[cy.current_stage]) + ` <span class="small muted">${Math.round(cy.position * 100)}%</span>`, "Cycle stage")}
+        ${hy ? stat(hy.value.toFixed(2) + "%", "High-yield spread, " + esc(hy.date)) : ""}
+        ${ty ? stat(ty.value.toFixed(2) + "%", "10-year Treasury, " + esc(ty.date)) : ""}
+        ${capex ? stat("$" + Math.round(capex / 1e9) + "B", "Big-five capex, latest quarter (SEC)") : ""}
+      </div>
+      ${exitLine ? `<div class="panel"><span class="eyebrow">Exit rules</span><p style="margin:0"><b>${mdInline(exitLine)}</b></p></div>` : ""}
+      <div class="panel"><span class="eyebrow">Cycle signals</span><div>${cy.signals.map((sg) => `<div class="mm-row"><div class="mm-top"><b>${esc(sg.name)}</b><span class="status ${esc(sg.status)}" style="margin-left:auto">${esc(sg.status)}</span></div></div>`).join("")}</div><a class="small" href="#cycle">Cycle clock →</a></div>
+      ${top.length ? `<div class="panel"><span class="eyebrow" style="color:var(--good)">Taking share now ↑</span><div>${top.map(([k, v]) => `<div class="mm-row"><div class="mm-top">${coTag(v.x)}<b>${esc(k)}</b><span class="small muted">${v.n} market${v.n > 1 ? "s" : ""}</span></div><p class="small muted">${v.segs.map(esc).join(" · ")}</p></div>`).join("")}</div><a class="small" href="#map">Market map →</a></div>` : ""}
+      ${watch.length ? `<div class="panel"><span class="eyebrow">What to watch</span><ul class="ticks">${watch.map((w) => `<li>${mdInline(w)}</li>`).join("")}</ul></div>` : ""}
+      <p class="small muted">Numbers refresh on their own each weekday; the written briefing updates every Sunday evening. Education only, not investment advice.</p>`;
   }
 
   // ---------- MARKET MAP ----------
