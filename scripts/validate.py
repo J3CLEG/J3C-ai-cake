@@ -66,6 +66,36 @@ if cake and wl:
         if r["guide_low"] > r["guide_high"]:
             problems.append(f"{r['company']} guidance low > high")
 
+mm = load("market_map.json")
+if mm:
+    LAYERS = {"energy", "chips", "infrastructure", "models", "applications"}
+    for lid, segs in mm["layers"].items():
+        if lid not in LAYERS:
+            problems.append(f"market_map: unknown layer {lid}")
+        seen = set()
+        for g in segs:
+            where = f"market_map {lid}/{g.get('id')}"
+            if g.get("id") in seen:
+                problems.append(f"{where}: duplicate segment id")
+            seen.add(g.get("id"))
+            for k in ("name", "what", "measure", "as_of", "leaders", "gainers", "confidence", "sources"):
+                if not g.get(k):
+                    problems.append(f"{where}: missing {k}")
+            if g.get("confidence") not in ("two-source", "single-source", "qualitative"):
+                problems.append(f"{where}: bad confidence {g.get('confidence')}")
+            for k in g.get("sources", []):
+                if k not in mm["sources"]:
+                    problems.append(f"{where}: source key '{k}' not defined")
+            for grp in ("leaders", "gainers", "losing"):
+                for x in g.get(grp) or []:
+                    if not x.get("name") or "private" not in x:
+                        problems.append(f"{where}: {grp} entry missing name or private flag")
+                    if x.get("share_pct") is not None and not 0 <= x["share_pct"] <= 100:
+                        problems.append(f"{where}: share_pct out of range for {x.get('name')}")
+    for k, v in mm["sources"].items():
+        if not str(v.get("url", "")).startswith("http") or v.get("tier") not in (1, 2, 3):
+            problems.append(f"market_map source {k}: bad url or tier")
+
 co = load("companies.json")
 if co and wl:
     for i in wl["items"]:

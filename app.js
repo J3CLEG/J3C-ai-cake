@@ -12,9 +12,10 @@
   let D = null, W = null, H = null;          // cake, watchlist, example holdings
   let LIVE = null;                            // data/live.json from the weekly Tier 1 pull (optional)
   let CO = {}, FUND = {};                     // researched company profiles; SEC financials
+  let MM = null;                              // data/market_map.json: leaders and share-takers per sub-market
   let BRIEFS = [];                            // data/briefings.json: weekly briefings, newest first
   let WL = {};                                // ticker -> watchlist item
-  let state = { mode: "simple", sel: "energy", layerSel: "energy", wlFilter: "all", wlQuery: "", train: "quiz", brief: 0 };
+  let state = { mode: "simple", sel: "energy", layerSel: "energy", wlFilter: "all", wlQuery: "", train: "quiz", brief: 0, mapL: "all" };
   let store = loadStore();
 
   // ---------- utilities ----------
@@ -64,6 +65,7 @@
       try { const r = await fetch("data/live.json", { cache: "no-store" }); if (r.ok) LIVE = await r.json(); } catch (e) { LIVE = null; }
       try { const r = await fetch("data/companies.json", { cache: "no-store" }); if (r.ok) CO = (await r.json()).items || {}; } catch (e) { CO = {}; }
       try { const r = await fetch("data/fundamentals.json", { cache: "no-store" }); if (r.ok) FUND = (await r.json()).items || {}; } catch (e) { FUND = {}; }
+      try { const r = await fetch("data/market_map.json", { cache: "no-store" }); if (r.ok) MM = await r.json(); } catch (e) { MM = null; }
       try { const r = await fetch("data/briefings.json", { cache: "no-store" }); if (r.ok) BRIEFS = (await r.json()).items || []; } catch (e) { BRIEFS = []; }
     } catch (e) {
       $("#main").innerHTML = `<div class="panel"><h3>Data did not load</h3><p>The page could not read its data files (${esc(e.message)}). If you opened index.html straight from your computer, serve the folder instead (for example <span class="mono">python3 -m http.server</span>) or use the hosted site.</p></div>`;
@@ -87,7 +89,7 @@
     if (!silent) route();
   }
 
-  const VIEWS = { company: viewCompany, cake: viewCake, briefing: viewBriefing, layers: viewLayers, capital: viewCapital, watchlist: viewWatchlist, portfolio: viewPortfolio, cycle: viewCycle, train: viewTrain };
+  const VIEWS = { company: viewCompany, cake: viewCake, briefing: viewBriefing, map: viewMap, layers: viewLayers, capital: viewCapital, watchlist: viewWatchlist, portfolio: viewPortfolio, cycle: viewCycle, train: viewTrain };
   function route() {
     let h = (location.hash || "#cake").slice(1);
     if (ALL_LAYERS.includes(h) && h !== "capital") { state.layerSel = h; h = "layers"; }
@@ -193,6 +195,7 @@
       </div>
       <div class="panel analyst-only"><span class="eyebrow">My exit rules for this layer</span><ul class="ticks">${l.exit_rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ul><p class="small muted">Written in advance. The weekly agent flags any that trip.</p></div>
       ${facts.length ? `<div class="panel"><span class="eyebrow">Verified facts</span>${factList(facts)}</div>` : ""}
+      ${MM && MM.layers[l.id] ? `<section class="section"><span class="eyebrow">Market map</span><h3>Who leads ${esc(l.name)}, and who is taking share</h3><p class="small muted">${MM.layers[l.id].length} sub-markets. <a href="#map">See the whole cake →</a></p><div class="grid2">${MM.layers[l.id].map((g) => segCard(g, l.id)).join("")}</div></section>` : ""}
       ${playersSection(l)}
       <section class="section">
         <span class="eyebrow">The plate under every layer</span>
@@ -229,6 +232,51 @@
         <div class="grid2">${rows.map(card).join("")}</div>
       </section>`;
   }
+
+  // ---------- MARKET MAP ----------
+  const CONF = { "two-source": ["build", "two sources agree"], "single-source": ["warn", "single source"], qualitative: ["pending", "no published share; ranked by evidence"] };
+  function coTag(x) {
+    if (x.ticker && WL[x.ticker]) return tkLink(x.ticker);
+    if (x.ticker) return `<a class="tk" href="https://www.investing.com/search/?q=${encodeURIComponent(x.ticker.includes(".") ? x.name : x.ticker)}" target="_blank" rel="noopener" title="Not on the watchlist; opens Investing.com">${esc(x.ticker)} ↗</a>`;
+    return `<span class="tk" title="${x.private ? "Private company" : "Public, ticker not confirmed"}">${x.private ? "private" : "public"}</span>`;
+  }
+  function mmSrc(k) { const s = MM.sources[k]; return s ? `<a class="tier t${s.tier}" href="${esc(s.url)}" target="_blank" rel="noopener">T${s.tier} · ${esc(s.title)}</a>` : ""; }
+  function segCard(g, lid) {
+    const c = CONF[g.confidence] || CONF.qualitative;
+    const max = Math.max(1, ...g.leaders.map((x) => x.share_pct || 0));
+    return `<div class="panel mm" style="--c:${cvar(lid)}">
+      <div class="chips"><span class="pill" style="--c:${cvar(lid)}">${esc(LNAME[lid])}</span><span class="status ${c[0]}" title="${esc(c[1])}">${esc(g.confidence)}</span><span class="small muted mono">${esc(g.as_of)}</span></div>
+      <h3 style="margin:0">${esc(g.name)}</h3>
+      <p class="small" style="margin:0">${esc(g.what)}</p>
+      <span class="eyebrow">Leaders · ${esc(g.measure)}</span>
+      <div>${g.leaders.map((x) => `<div class="mm-row"><div class="mm-top">${coTag(x)}<b>${esc(x.name)}</b><span class="num small">${esc(x.share)}</span></div>${x.share_pct != null ? `<div class="seg-track"><div style="width:${Math.max(2, (x.share_pct / max) * 100)}%"></div></div>` : ""}${x.note ? `<p class="small muted analyst-only">${esc(x.note)}</p>` : ""}</div>`).join("")}</div>
+      <span class="eyebrow" style="color:var(--good)">Taking share ↑</span>
+      <div>${g.gainers.map((x) => `<div class="mm-row"><div class="mm-top">${coTag(x)}<b>${esc(x.name)}</b></div><p class="small">${esc(x.why)}</p></div>`).join("")}</div>
+      ${(g.losing || []).length ? `<span class="eyebrow" style="color:var(--bad)">Losing share ↓</span><div>${g.losing.map((x) => `<div class="mm-row"><div class="mm-top">${coTag(x)}<b>${esc(x.name)}</b></div><p class="small">${esc(x.why)}</p></div>`).join("")}</div>` : ""}
+      <details class="small"><summary>Sources (${g.sources.length})</summary><div class="fact meta" style="display:grid;gap:4px">${g.sources.map(mmSrc).join("")}</div></details>
+    </div>`;
+  }
+  function viewMap() {
+    if (!MM) return `<section class="section"><h2>Market map</h2><p class="lede">The market map has not loaded.</p></section>`;
+    const ids = Object.keys(MM.layers);
+    const sel = ids.includes(state.mapL) ? [state.mapL] : ids;
+    const gain = {};
+    ids.forEach((lid) => MM.layers[lid].forEach((g) => g.gainers.forEach((x) => { const k = x.name.replace(/\s*\(.*\)$/, ""); (gain[k] = gain[k] || { x, n: 0, segs: [] }).n++; gain[k].segs.push(g.name); })));
+    const top = Object.entries(gain).sort((a, b) => b[1].n - a[1].n).slice(0, 8);
+    const nSeg = ids.reduce((s2, l) => s2 + MM.layers[l].length, 0);
+    return `<section class="section">
+        <span class="eyebrow">Market map · as of ${esc(MM.as_of)}</span>
+        <h2>Who leads each part of the cake, and who is taking share</h2>
+        <p class="lede">${nSeg} sub-markets across the five layers, public and private. Only leaders and the companies gaining ground, not every player.</p>
+        <p class="small muted">${esc(MM.note)} Education only, not investment advice.</p>
+        <div class="chips" role="group" aria-label="Filter by layer"><button type="button" class="chip" data-ml="all" aria-pressed="${state.mapL === "all"}">All layers</button>${ids.map((l) => `<button type="button" class="chip" style="--c:${cvar(l)}" data-ml="${l}" aria-pressed="${state.mapL === l}"><span class="dot"></span>${esc(LNAME[l])}</button>`).join("")}</div>
+      </section>
+      ${state.mapL === "all" ? `<div class="panel"><span class="eyebrow">Taking share in more than one market</span><div>${top.filter((e) => e[1].n > 1).map(([k, v]) => `<div class="mm-row"><div class="mm-top">${coTag(v.x)}<b>${esc(k)}</b><span class="small muted">${v.n} markets</span></div><p class="small muted">${v.segs.map(esc).join(" · ")}</p></div>`).join("") || `<p class="small muted">No company is gaining in more than one sub-market.</p>`}</div></div>` : ""}
+      ${sel.map((lid) => `<section class="section"><h3 style="color:${cvar(lid)}">${esc(LNAME[lid])}</h3><div class="grid2">${MM.layers[lid].map((g) => segCard(g, lid)).join("")}</div></section>`).join("")}`;
+  }
+  HOOKS.map = function () {
+    document.querySelectorAll("[data-ml]").forEach((b) => b.addEventListener("click", () => { state.mapL = b.dataset.ml; route(); }));
+  };
 
   // ---------- BRIEFING ----------
   // Tiny Markdown renderer for our own briefings: headings, bullets, paragraphs, bold, italics, links. Escapes first.
