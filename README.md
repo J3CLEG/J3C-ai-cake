@@ -43,7 +43,7 @@ AGENT.md                    standing rules for the weekly Claude run
 
 1. **Sunday ~5:15 pm ET** — GitHub Action pulls SEC capex and depreciation plus FRED credit spreads, runs the sanity checks, and opens a pull request.
 2. **Sunday evening** — a Claude scheduled task follows `AGENT.md`: researches the week, applies the trust stack, adds facts, deals, and quiz questions, writes the briefing, and opens a pull request.
-3. **You** — review and merge. Nothing reaches the live site without your merge.
+3. **Auto-merge** — once the data checks pass, the weekly run merges its own pull request and the site updates. You get the briefing on your phone and can revert any week.
 
 One-time setup for the Action:
 - Settings → Secrets and variables → Actions → New secret `SEC_USER_AGENT` with a value like `J3C AI Cake you@example.com` (SEC asks for a contact).
