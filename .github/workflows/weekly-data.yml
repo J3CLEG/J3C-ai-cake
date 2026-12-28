@@ -1,8 +1,12 @@
-name: Weekly Tier 1 data
+name: Refresh data
 
-# Sundays 21:15 UTC (about 5:15 pm Eastern), ahead of the Claude weekly briefing.
+# Keeps the site's Tier 1 numbers (SEC EDGAR capex and financials, FRED spreads) fresh on its own,
+# the same way the Inflation Monitor's "Rebuild site" Action does.
+# Weekdays 22:15 UTC (after US markets close) and Sundays 21:15 UTC (ahead of the Claude weekly briefing).
+# Clean runs commit straight to main, which redeploys GitHub Pages. Runs with FLAG or ERROR lines open a pull request instead.
 on:
   schedule:
+    - cron: "15 22 * * 1-5"
     - cron: "15 21 * * 0"
   workflow_dispatch: {}
 
@@ -10,8 +14,12 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
 jobs:
-  pull:
+  refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,31 +30,34 @@ jobs:
 
       - name: Pull SEC and FRED data with sanity checks
         env:
-          # SEC asks for a contact in the User-Agent. Set a repo secret SEC_USER_AGENT like "J3C AI Cake you@example.com".
+          # SEC asks for a contact in the User-Agent. Repo secret SEC_USER_AGENT, like "J3C AI Cake you@example.com".
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: |
           python3 scripts/fetch_tier1.py | tee run.log
           python3 scripts/fetch_fundamentals.py | tail -3 | tee -a run.log
+          python3 scripts/validate.py | tee -a run.log
+          # Keep one dated snapshot per week (Sundays), not one per day.
+          if [ "$(date -u +%u)" != "7" ]; then git checkout -- data/snapshots 2>/dev/null || true; git clean -fq data/snapshots; fi
 
-      - name: Open a pull request for review
+      - name: Commit to main, or open a pull request if anything was flagged
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- data; then echo "No data changes"; exit 0; fi
-          BR="data/weekly-$(date -u +%F)"
+          if git diff --quiet -- data && [ -z "$(git ls-files --others --exclude-standard data)" ]; then echo "No data changes"; exit 0; fi
+          python3 scripts/stamp_version.py
           git config user.name "j3c-ai-cake-bot"
           git config user.email "j3c-ai-cake-bot@users.noreply.github.com"
-          git switch -c "$BR"
-          git add data
-          git commit -m "Weekly Tier 1 data $(date -u +%F)"
-          git push -u origin "$BR"
-          {
-            echo "Automated weekly pull from SEC EDGAR and FRED (Tier 1)."
-            echo
-            echo '```'
-            cat run.log
-            echo '```'
-            echo
-            echo "Merge if there are no FLAG or ERROR lines you disagree with. Flags mean a number moved more than the trust rules allow; check the filing first."
-          } > body.md
-          gh pr create --title "Weekly Tier 1 data $(date -u +%F)" --body-file body.md --base main --head "$BR"
+          FLAGS=$(python3 -c "import json;c=json.load(open('data/checks.json'));print(len(c.get('flags',[]))+len(c.get('errors',[])))")
+          git add data version.json
+          if [ "$FLAGS" = "0" ]; then
+            git commit -m "Refresh data $(date -u +%F)"
+            git push origin HEAD:main
+            echo "Committed to main"
+          else
+            BR="data/refresh-$(date -u +%F)"
+            git switch -c "$BR"
+            git commit -m "Weekly Tier 1 data $(date -u +%F)"
+            git push -u origin "$BR"
+            { echo "Automated data pull from SEC EDGAR and FRED (Tier 1). It found FLAG or ERROR lines, so it was not committed to main."; echo; echo '```'; cat run.log; echo '```'; echo; echo "Flags mean a number moved more than the trust rules allow; check the filing first. The Sunday Claude run reviews this."; } > body.md
+            gh pr create --title "Weekly Tier 1 data $(date -u +%F)" --body-file body.md --base main --head "$BR"
+          fi

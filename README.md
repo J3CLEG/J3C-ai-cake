@@ -8,6 +8,7 @@ Education only, not investment advice. Personal use.
 
 | Tab | What it does |
 | --- | --- |
+| Today | Phone-first front page: this week's headline, cycle stage, credit spreads, latest capex, exit rules, signals, who is taking share, what to watch. |
 | Cake | Tap any layer or plate item. Follow-the-dollar split, current bottleneck. |
 | Briefing | The weekly briefing, newest first, with every past week one tap away. |
 | Layers | Full brief per layer: money model, chokepoints, bull and bear, US vs China, exit rules, and a card for every public player (revenue, how it makes money, AI exposure, link to Investing.com for price and chart). |
@@ -40,32 +41,26 @@ briefings/                  weekly one-page briefings
 scripts/fetch_tier1.py      weekly SEC and FRED pull with sanity checks
 scripts/fetch_fundamentals.py  weekly SEC financials for every company
 scripts/validate.py         data checks run before every commit
+scripts/stamp_version.py    writes version.json so open apps reload after an update
+scripts/build_briefings.py  bundles briefings into data/briefings.json
+manifest.webmanifest, icon-*.png  home-screen app name and icons
 AGENT.md                    standing rules for the weekly Claude run
 ```
 
-## Weekly updates
+## How it updates (mirrors the Inflation Monitor)
 
-1. **Sunday ~5:15 pm ET** — GitHub Action pulls SEC capex and depreciation plus FRED credit spreads, runs the sanity checks, and opens a pull request.
-2. **Sunday evening** — a Claude scheduled task follows `AGENT.md`: researches the week, applies the trust stack, adds facts, deals, and quiz questions, writes the briefing, and opens a pull request.
-3. **Auto-merge** — once the data checks pass, the weekly run merges its own pull request and the site updates. You get the briefing on your phone and can revert any week.
+- **Numbers update on their own.** The "Refresh data" GitHub Action runs every weekday at 22:15 UTC and Sundays at 21:15 UTC. It pulls SEC capex and financials and FRED spreads, runs the checks and, if nothing is flagged, commits straight to `main` and restamps `version.json`. If something is flagged, it opens a "Weekly Tier 1 data" pull request instead.
+- **The briefing updates every Sunday evening.** A Claude scheduled task follows `AGENT.md`: it researches the week, applies the trust stack, updates facts, deals, market map and quiz questions, writes the briefing, opens a pull request and merges it once the checks pass.
+- **The app refreshes itself.** When you reopen it, the page checks `version.json` and reloads if anything changed.
 
-One-time setup for the Action:
-- Settings → Secrets and variables → Actions → New secret `SEC_USER_AGENT` with a value like `J3C AI Cake you@example.com` (SEC asks for a contact).
-- Settings → Actions → General → Workflow permissions → tick **Allow GitHub Actions to create and approve pull requests**.
+One-time setup for the Action: a repo secret `SEC_USER_AGENT` (like `J3C AI Cake you@example.com`) and Settings → Actions → General → Workflow permissions → Read and write.
 
-## Private hosting (Cloudflare, free)
+## Website and phone app (GitHub Pages)
 
-GitHub Pages from a private repo still publishes a public website, so host it on Cloudflare instead:
+Like the Inflation Monitor, the site is served by GitHub Pages straight from `main` (no build step):
 
-1. Create a free account at cloudflare.com.
-2. Workers & Pages → Create → Pages → Connect to Git → choose `J3CLEG/j3c-ai-cake`. Build command: none. Output directory: `/`.
-3. Zero Trust → Access → Applications → Add → Self-hosted. Point it at your `*.pages.dev` address and allow only your email address.
+1. Settings → Pages → Build and deployment → Source: **Deploy from a branch** → Branch: **main**, folder **/ (root)** → Save.
+2. After a minute the site is at **https://j3cleg.github.io/j3c-ai-cake/**. Every commit to `main` redeploys it.
+3. On iPhone, open it in Safari → Share → **Add to Home Screen**. It opens full-screen like an app (icon and name come from `manifest.webmanifest`).
 
-Every merge to `main` redeploys automatically.
-
-## Run locally
-
-```
-python3 -m http.server 8000
-```
-then open http://localhost:8000. Opening `index.html` directly from disk will not load the data files.
+Note: a GitHub Pages site is public to anyone who has the link, even from a private repo. Nothing personal is in the repo: your positions, quiz answers and predictions stay in your browser. A private copy is also kept at https://claude.ai/artifact/FxCuiEwGXfdnig5k8Cfhbi and refreshed by the Sunday run.
