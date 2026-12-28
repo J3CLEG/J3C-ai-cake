@@ -2,7 +2,7 @@
 
 These are the standing rules for the weekly Claude run that keeps the J3C AI Cake site current.
 The run happens Sunday evening, after the GitHub Action has pulled Tier 1 numbers (SEC, FRED).
-Jay reviews every change as a pull request. Nothing goes straight to `main`.
+Every change goes through a pull request. Once `scripts/validate.py` passes, the run merges its own pull request so the site updates automatically; Jay reads the briefing and can revert any week.
 
 ## 1. Get set up
 1. Clone `J3CLEG/j3c-ai-cake` and work on a new branch `weekly/YYYY-MM-DD`.
@@ -59,4 +59,5 @@ Create `briefings/YYYY-MM-DD.md`, one page, plain language:
 
 ## 6. Deliver
 Commit (`Weekly update YYYY-MM-DD`), push the branch, and open a pull request titled `Weekly update YYYY-MM-DD` whose body is the briefing.
+If `validate.py` reported `data ok` and the pull request shows no merge conflict, merge it (merge commit) so `main` and the live site update. Never push directly to `main`. If validation fails or the merge is refused, leave the pull request open and say why in the briefing message.
 If the push or pull request fails, put the briefing text in your final message so it is not lost.
