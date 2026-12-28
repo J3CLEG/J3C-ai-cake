@@ -47,7 +47,7 @@ Earnings seasons (mid-January to February, mid-April to May, mid-July to August,
 - Never add personal holdings or account details to the repo.
 
 ## 5. Write the briefing
-Create `briefings/YYYY-MM-DD.md`, one page, plain language:
+Create `briefings/YYYY-MM-DD.md`, one page, plain language, then run `python3 scripts/build_briefings.py` so the site's Briefing tab (`data/briefings.json`) shows it:
 1. **The week in one paragraph.**
 2. **By layer:** energy, chips, infrastructure, models, applications, capital. One to three bullets each; skip quiet layers.
 3. **Money in vs money out:** latest actual capex from `live.json` vs revenue signals.

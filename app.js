@@ -12,8 +12,9 @@
   let D = null, W = null, H = null;          // cake, watchlist, example holdings
   let LIVE = null;                            // data/live.json from the weekly Tier 1 pull (optional)
   let CO = {}, FUND = {};                     // researched company profiles; SEC financials
+  let BRIEFS = [];                            // data/briefings.json: weekly briefings, newest first
   let WL = {};                                // ticker -> watchlist item
-  let state = { mode: "simple", sel: "energy", layerSel: "energy", wlFilter: "all", wlQuery: "", train: "quiz" };
+  let state = { mode: "simple", sel: "energy", layerSel: "energy", wlFilter: "all", wlQuery: "", train: "quiz", brief: 0 };
   let store = loadStore();
 
   // ---------- utilities ----------
@@ -49,6 +50,9 @@
     return `<div class="chips">${list.map((t) => tkLink(t)).join("")}</div>`;
   }
   const layerById = (id) => D.layers.find((l) => l.id === id);
+  // Investing.com has no public API; link out to its search for the ticker (or the name for non-US listings).
+  function invUrl(t) { const w = WL[t]; const q = t.includes(".") && w ? w.name : t; return "https://www.investing.com/search/?q=" + encodeURIComponent(q); }
+  function invLink(t) { return `<a class="small" href="${esc(invUrl(t))}" target="_blank" rel="noopener">Price &amp; chart on Investing.com ↗</a>`; }
   function tkLink(t) { const w = WL[t]; return `<a class="tk tklink" href="#c-${esc(t)}" title="${esc(w ? w.name + " — " + w.role : t)}">${esc(t)}</a>`; }
 
   // ---------- boot ----------
@@ -60,6 +64,7 @@
       try { const r = await fetch("data/live.json", { cache: "no-store" }); if (r.ok) LIVE = await r.json(); } catch (e) { LIVE = null; }
       try { const r = await fetch("data/companies.json", { cache: "no-store" }); if (r.ok) CO = (await r.json()).items || {}; } catch (e) { CO = {}; }
       try { const r = await fetch("data/fundamentals.json", { cache: "no-store" }); if (r.ok) FUND = (await r.json()).items || {}; } catch (e) { FUND = {}; }
+      try { const r = await fetch("data/briefings.json", { cache: "no-store" }); if (r.ok) BRIEFS = (await r.json()).items || []; } catch (e) { BRIEFS = []; }
     } catch (e) {
       $("#main").innerHTML = `<div class="panel"><h3>Data did not load</h3><p>The page could not read its data files (${esc(e.message)}). If you opened index.html straight from your computer, serve the folder instead (for example <span class="mono">python3 -m http.server</span>) or use the hosted site.</p></div>`;
       return;
@@ -82,7 +87,7 @@
     if (!silent) route();
   }
 
-  const VIEWS = { company: viewCompany, cake: viewCake, layers: viewLayers, capital: viewCapital, watchlist: viewWatchlist, portfolio: viewPortfolio, cycle: viewCycle, train: viewTrain };
+  const VIEWS = { company: viewCompany, cake: viewCake, briefing: viewBriefing, layers: viewLayers, capital: viewCapital, watchlist: viewWatchlist, portfolio: viewPortfolio, cycle: viewCycle, train: viewTrain };
   function route() {
     let h = (location.hash || "#cake").slice(1);
     if (ALL_LAYERS.includes(h) && h !== "capital") { state.layerSel = h; h = "layers"; }
@@ -179,7 +184,7 @@
       <div class="grid2">
         <div class="panel"><span class="eyebrow">How it makes money</span><p>${esc(l.money)}</p></div>
         <div class="panel"><span class="eyebrow">Chokepoints</span><ul class="ticks">${l.chokepoints.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></div>
-        <div class="panel"><span class="eyebrow">Public players</span>${tickerChips(l.players_public)}<span class="eyebrow">Private players</span><ul class="ticks">${l.players_private.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
+        <div class="panel"><span class="eyebrow">Private players</span><ul class="ticks">${l.players_private.map((p) => `<li>${esc(p)}</li>`).join("")}</ul><button type="button" class="chip" data-jump="players-${l.id}">Public players in detail ↓</button></div>
         <div class="panel"><span class="eyebrow">Numbers to watch</span><ul class="ticks">${l.metrics.map((m) => `<li>${esc(m)}</li>`).join("")}</ul><span class="eyebrow">US vs China</span><p>${esc(l.us_china)}</p></div>
       </div>
       <div class="grid2">
@@ -188,13 +193,82 @@
       </div>
       <div class="panel analyst-only"><span class="eyebrow">My exit rules for this layer</span><ul class="ticks">${l.exit_rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ul><p class="small muted">Written in advance. The weekly agent flags any that trip.</p></div>
       ${facts.length ? `<div class="panel"><span class="eyebrow">Verified facts</span>${factList(facts)}</div>` : ""}
+      ${playersSection(l)}
       <section class="section">
         <span class="eyebrow">The plate under every layer</span>
         <div class="grid3">${D.plate.map((p) => `<div class="panel"><h3>${esc(p.name)}</h3><p class="simple-only">${esc(p.simple)}</p><p class="analyst-only">${esc(p.analyst)}</p></div>`).join("")}</div>
       </section>
       <p><a href="#train">Test yourself on ${esc(l.name)} →</a></p>`;
   }
+  // Public players of a layer: primary names first (largest revenue first), then names that are partly in this layer.
+  function revOf(t) {
+    const f = FUND[t], c = CO[t];
+    if (f && f.revenue && f.revenue.currency === "USD") { const r = f.revenue.ttm || f.revenue.fy; if (r && r.value) return { v: r.value / 1e9, cur: "USD", lbl: f.revenue.ttm ? "revenue, last 12 months (SEC)" : "revenue, last fiscal year (SEC)" }; }
+    if (c && c.revenue_total_b) return { v: +c.revenue_total_b, cur: c.currency, lbl: "revenue, " + c.fiscal_period };
+    return null;
+  }
+  function playersSection(l) {
+    const share = (i) => (i.mix ? i.mix[l.id] || 0 : i.layer === l.id ? 1 : 0);
+    const rows = W.items.filter((i) => share(i) > 0).map((i) => ({ i, s: share(i), primary: i.layer === l.id, r: revOf(i.t) }));
+    rows.sort((a, b) => (b.primary - a.primary) || ((b.r && b.r.cur === "USD" ? b.r.v : 0) - (a.r && a.r.cur === "USD" ? a.r.v : 0)));
+    const card = ({ i, s, primary, r }) => {
+      const c = CO[i.t];
+      return `<div class="panel" style="--c:${cvar(l.id)}">
+        <div class="chips">${tkLink(i.t)}<span class="small muted">${esc(i.region)}</span>${primary ? "" : `<span class="pill" style="--c:${cvar(l.id)}">${Math.round(s * 100)}% in this layer</span>`}${i.speculative ? `<span class="status warn">speculative</span>` : ""}</div>
+        <h3 style="margin:0">${esc(c ? c.name : i.name)}</h3>
+        <p class="small muted" style="margin:0">${esc(i.role)}</p>
+        ${r ? `<p style="margin:0"><b class="num">${fmtB(r.v, r.cur)}</b> <span class="small muted">${esc(r.lbl)}</span></p>` : ""}
+        ${c ? `<p class="small simple-only" style="margin:0">${esc(c.how_it_makes_money)}</p><p class="small analyst-only" style="margin:0"><b>AI exposure:</b> ${esc(c.ai_exposure)}</p>${c.customers ? `<p class="small analyst-only muted" style="margin:0"><b>Customers:</b> ${esc(c.customers)}</p>` : ""}` : ""}
+        <div class="chips"><a class="small" href="#c-${esc(i.t)}">Company page →</a>${invLink(i.t)}</div>
+      </div>`;
+    };
+    return `<section class="section" id="players-${l.id}">
+        <span class="eyebrow">Who plays in ${esc(l.name)}</span>
+        <h3>${rows.filter((x) => x.primary).length} main public players, ${rows.filter((x) => !x.primary).length} more with part of their business here</h3>
+        <p class="small muted">Sorted by revenue. Switch to Analyst for AI exposure and customers. Prices open on Investing.com in a new tab. Education only, not investment advice.</p>
+        <div class="grid2">${rows.map(card).join("")}</div>
+      </section>`;
+  }
+
+  // ---------- BRIEFING ----------
+  // Tiny Markdown renderer for our own briefings: headings, bullets, paragraphs, bold, italics, links. Escapes first.
+  function mdInline(t) {
+    return esc(t)
+      .replace(/\[([^\]]+)\]\(([^)]*)\)/g, (m, txt, url) => { const u = url.replace(/[`\s]/g, ""); return /^https?:\/\//.test(u) ? `<a href="${u}" target="_blank" rel="noopener">${txt}</a>` : txt; })
+      .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+      .replace(/(^|[\s(])\*([^*]+)\*/g, "$1<i>$2</i>")
+      .replace(/`([^`]+)`/g, '<span class="mono">$1</span>');
+  }
+  function md(src) {
+    const out = []; let list = null, para = [];
+    const flushP = () => { if (para.length) { out.push(`<p>${mdInline(para.join(" "))}</p>`); para = []; } };
+    const flushL = () => { if (list) { out.push(`<${list.t} class="ticks">${list.items.map((x) => `<li>${mdInline(x)}</li>`).join("")}</${list.t}>`); list = null; } };
+    for (const line of src.split("\n")) {
+      const h = line.match(/^(#{1,3})\s+(.*)/), ul = line.match(/^\s*[-*]\s+(.*)/), ol = line.match(/^\s*\d+\.\s+(.*)/);
+      if (h) { flushP(); flushL(); const n = h[1].length; if (n > 1) out.push(`<h${n + 1}>${mdInline(h[2])}</h${n + 1}>`); }
+      else if (ul || ol) { flushP(); const t = ul ? "ul" : "ol"; if (!list || list.t !== t) { flushL(); list = { t, items: [] }; } list.items.push((ul || ol)[1]); }
+      else if (/^\s*(---)?\s*$/.test(line)) { flushP(); flushL(); }
+      else { flushL(); para.push(line.trim()); }
+    }
+    flushP(); flushL();
+    return out.join("");
+  }
+  function viewBriefing() {
+    if (!BRIEFS.length) return `<section class="section"><h2>Weekly briefing</h2><p class="lede">No briefings yet. The weekly run adds one every Sunday evening.</p></section>`;
+    const i = Math.min(state.brief, BRIEFS.length - 1), b = BRIEFS[i];
+    return `<section class="section">
+        <span class="eyebrow">Weekly briefing · ${esc(b.date)}${i === 0 ? " · latest" : ""}</span>
+        <div class="chips" role="group" aria-label="Choose a week">${BRIEFS.map((x, k) => `<button type="button" class="chip" data-brief="${k}" aria-pressed="${k === i}">${esc(x.date)}</button>`).join("")}</div>
+      </section>
+      <article class="panel brief">${md(b.md.replace(/^# .*\n/, ""))}</article>
+      <p class="small muted">Updated automatically each Sunday evening after the weekly research run. Education only, not investment advice.</p>`;
+  }
+  HOOKS.briefing = function () {
+    document.querySelectorAll("[data-brief]").forEach((b) => b.addEventListener("click", () => { state.brief = +b.dataset.brief; route(); }));
+  };
+
   HOOKS.layers = function () {
+    document.querySelectorAll("[data-jump]").forEach((b) => b.addEventListener("click", () => { const t = document.getElementById(b.dataset.jump); if (t) t.scrollIntoView({ behavior: "smooth" }); }));
     document.querySelectorAll("[data-layer]").forEach((b) => b.addEventListener("click", () => { state.layerSel = b.dataset.layer; history.replaceState(null, "", "#" + b.dataset.layer); route(); }));
   };
 
@@ -311,6 +385,7 @@
         <h2>${esc(c ? c.name : w.name)}</h2>
         <div class="chips">${Object.keys(mix).sort((a, b) => mix[b] - mix[a]).map((k) => `<a class="pill" style="--c:${cvar(k)};text-decoration:none" href="#${k === "capital" ? "capital" : k}">${esc(LNAME[k])}${Object.keys(mix).length > 1 ? " " + Math.round(mix[k] * 100) + "%" : ""}</a>`).join("")}${w.speculative ? `<span class="status warn">speculative</span>` : ""}</div>
         <p class="lede">${esc(w.role)}</p>
+        ${invLink(t)}
       </section>`;
     if (!c) return head + `<div class="panel"><p>No profile yet. The weekly agent adds one from the company's next annual report.</p></div>`;
     const pos = segPos(c).slice().sort((a, b) => b.revenue_b - a.revenue_b);
