@@ -1,13 +1,13 @@
 {
- "run": "2026-12-28",
+ "run": "2026-12-29",
  "ok": [
   "AMZN: latest capex 2026-09-30 = $77.3B (10-Q filed 2026-10-30)",
   "MSFT: latest capex 2026-09-30 = $39.4B (10-Q filed 2026-10-28)",
   "GOOGL: latest capex 2026-09-30 = $51.4B (10-Q filed 2026-10-29)",
   "META: latest capex 2026-09-30 = $33.9B (10-Q filed 2026-10-22)",
   "ORCL: latest capex 2026-11-30 = $30.8B (10-Q filed 2026-12-15)",
-  "BAMLH0A0HYM2: 3.55 on 2026-12-23",
-  "DGS10: 5.02 on 2026-12-22"
+  "BAMLH0A0HYM2: 3.53 on 2026-12-24",
+  "DGS10: 5.04 on 2026-12-24"
  ],
  "flags": [],
  "errors": []
