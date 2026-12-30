@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:13:41+00:00",
+ "generated": "2026-12-30T02:41:56+00:00",
  "tier": 1,
  "edgar": {
   "AMZN": {
@@ -535,13 +535,13 @@
  },
  "fred": {
   "BAMLH0A0HYM2": {
-   "date": "2026-12-24",
-   "value": 3.53,
+   "date": "2026-12-28",
+   "value": 3.52,
    "label": "US high-yield option-adjusted spread (%)",
    "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
   },
   "DGS10": {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "value": 5.04,
    "label": "10-year Treasury yield (%)",
    "source": "https://fred.stlouisfed.org/series/DGS10"
