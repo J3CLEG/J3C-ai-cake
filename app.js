@@ -104,7 +104,8 @@
     if (ALL_LAYERS.includes(h) && h !== "capital") { state.layerSel = h; h = "layers"; }
     if (h.startsWith("c-") && WL[h.slice(2)]) { state.company = h.slice(2); h = "company"; }
     if (!VIEWS[h]) h = "today";
-    document.querySelectorAll("#tabs a").forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === "#" + (h === "company" ? "watchlist" : h) ? "page" : "false"));
+    document.querySelectorAll("#tabs a, #dock a, #more a").forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === "#" + (h === "company" ? "watchlist" : h) ? "page" : "false"));
+    const mb = $("#more-btn"); if (mb) mb.setAttribute("aria-current", document.querySelector("#more a[aria-current=page]") ? "page" : "false");
     $("#main").innerHTML = `<div class="view">${VIEWS[h]()}</div>`;
     window.scrollTo(0, 0);
     const hook = HOOKS[h]; if (hook) hook();
