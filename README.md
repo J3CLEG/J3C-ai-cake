@@ -62,5 +62,8 @@ Like the Inflation Monitor, the site is served by GitHub Pages straight from `ma
 1. Settings → Pages → Build and deployment → Source: **Deploy from a branch** → Branch: **main**, folder **/ (root)** → Save.
 2. After a minute the site is at **https://j3cleg.github.io/j3c-ai-cake/**. Every commit to `main` redeploys it.
 3. On iPhone, open it in Safari → Share → **Add to Home Screen**. It opens full-screen like an app (icon and name come from `manifest.webmanifest`).
+4. On Android, open it in Chrome → menu → **Add to Home screen** (or **Install app**).
+
+On a phone (screens up to 700px wide) the site uses an app layout: a bottom tab bar (Today, Cake, Briefing, Watchlist, More) replaces the scrolling tab strip, the header is one row, and buttons are sized for thumbs. Wider screens keep the tab strip.
 
 Note: a GitHub Pages site is public to anyone who has the link, even from a private repo. Nothing personal is in the repo: your positions, quiz answers and predictions stay in your browser. A private copy is also kept at https://claude.ai/artifact/FxCuiEwGXfdnig5k8Cfhbi and refreshed by the Sunday run.

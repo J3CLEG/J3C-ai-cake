@@ -12,6 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="AI Cake">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Personal learning tool: the AI five-layer cake, the capital plate beneath it, deal flow, portfolio map, and mastery training.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -264,6 +265,44 @@ footer { border-top: 1px solid var(--line); padding-block: 18px 30px; color: var
 .loading { padding: 40px 0; color: var(--muted); }
 [data-mode="simple"] .analyst-only { display: none; }
 [data-mode="analyst"] .simple-only { display: none; }
+/* Phone app layout: a bottom tab bar replaces the scrolling tab strip, the header shrinks to one row, and tap targets grow. */
+.dock, .sheet, .sheet-back { display: none; }
+@media (pointer: coarse) {
+  .chip, .plate button, .drill-row .pick button, .dirs button, .mode button { min-height: 36px; }
+  .chip, .plate button { padding-inline: 13px; }
+  .tk { padding: 6px 10px; display: inline-block; }
+  .btn, .opt, .iconbtn { min-height: 44px; }
+  .mm details summary { padding-block: 8px; }
+}
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  input, select, textarea { font-size: 16px; } /* stops iOS zooming the page when a field gets focus */
+  .top .wrap { padding-block: 6px; gap: 8px; flex-wrap: nowrap; }
+  .brand b { font-size: 1.25rem; white-space: nowrap; }
+  .top .verified { display: none; }
+  nav.tabs { display: none; }
+  main { padding-block: 16px 24px; }
+  h2 { font-size: 1.6rem; }
+  .detail { position: static; }
+  .plate { margin: 0; }
+  .stat .v { font-size: 1.8rem; }
+  th, td { padding: 8px 10px; }
+  footer { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+  .toast { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); max-width: calc(100vw - 32px); }
+
+  .dock { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; background: var(--surface); border-top: 1px solid var(--line); padding: 0 max(4px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(4px, env(safe-area-inset-left, 0px)); }
+  .dock a, .dock button { display: grid; justify-items: center; align-content: center; gap: 3px; min-height: 56px; padding: 6px 2px; border: 0; background: transparent; cursor: pointer; text-decoration: none; color: var(--muted); font-family: var(--f-display); font-weight: 600; font-size: .86rem; letter-spacing: .03em; -webkit-tap-highlight-color: transparent; }
+  .dock svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .dock [aria-current="page"], .dock button[aria-expanded="true"] { color: var(--ink); box-shadow: inset 0 3px 0 var(--ink); }
+
+  .sheet-back:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 13; background: rgba(0, 0, 0, .4); }
+  .sheet:not([hidden]) { display: grid; gap: 4px; position: fixed; left: 0; right: 0; bottom: calc(56px + env(safe-area-inset-bottom, 0px)); z-index: 14; background: var(--surface); border-top: 1px solid var(--line); border-radius: 14px 14px 0 0; padding: 14px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)); max-height: 70vh; overflow-y: auto; }
+  .sheet a { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); font-family: var(--f-display); font-weight: 600; font-size: 1.15rem; letter-spacing: .03em; }
+  .sheet a[aria-current="page"] { box-shadow: inset 4px 0 0 var(--ink); padding-left: 12px; }
+  .sheet a::after { content: "\203A"; color: var(--muted); }
+  .sheet .verified { display: block; padding-top: 8px; }
+}
+@media (max-width: 360px) { .dock a, .dock button { font-size: .78rem; } .mode button { padding-inline: 9px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
 </head>
@@ -306,6 +345,36 @@ footer { border-top: 1px solid var(--line); padding-block: 18px 30px; color: var
   <div class="wrap" id="foot">Personal learning tool. Education only, not investment advice.</div>
 </footer>
 
+<nav class="dock" id="dock" aria-label="Sections">
+  <a href="#today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Today</a>
+  <a href="#cake"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12M5 10h14M4 14h16M3 18h18"/></svg>Cake</a>
+  <a href="#briefing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></svg>Briefing</a>
+  <a href="#watchlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-7"/></svg>Watchlist</a>
+  <button type="button" id="more-btn" aria-expanded="false" aria-controls="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</button>
+</nav>
+<div class="sheet-back" id="more-back" hidden></div>
+<div class="sheet" id="more" hidden>
+  <a href="#layers">Layers</a>
+  <a href="#map">Market map</a>
+  <a href="#capital">Capital &amp; Deals</a>
+  <a href="#portfolio">My Portfolio</a>
+  <a href="#cycle">Cycle</a>
+  <a href="#train">Train</a>
+  <span class="verified mono" id="verified-more"></span>
+</div>
+
+<script>
+// Phone "More" sheet: the six sections that don't fit in the bottom bar.
+(function () {
+  var btn = document.getElementById("more-btn"), sheet = document.getElementById("more"), back = document.getElementById("more-back");
+  function set(open) { sheet.hidden = back.hidden = !open; btn.setAttribute("aria-expanded", String(open)); if (open) { var v = document.getElementById("verified"); document.getElementById("verified-more").textContent = v ? v.textContent : ""; } }
+  btn.addEventListener("click", function () { set(sheet.hidden); });
+  back.addEventListener("click", function () { set(false); });
+  sheet.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  window.addEventListener("hashchange", function () { set(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+})();
+</script>
 <script src="app.js"></script>
 </body>
 </html>
